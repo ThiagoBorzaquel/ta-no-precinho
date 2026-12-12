@@ -412,10 +412,10 @@ function ordenarTabela(coluna) {
 let dados = { top: [], blue: [], mid: [], small: [] };
 try {
     dados = {
-        top:   [{"ticker": "PSSA3", "empresa": "PORTO SEGURO", "desconto": 100.0}, {"ticker": "VTRU3", "empresa": "VITRUEDUCA", "desconto": 88.2}, {"ticker": "JHSF3", "empresa": "JHSF PART ED", "desconto": 80.1}, {"ticker": "IGTI3", "empresa": "IGUATEMI S.A", "desconto": 77.6}, {"ticker": "CEAB3", "empresa": "CEA MODAS", "desconto": 77.2}],
+        top:   [{"ticker": "PSSA3", "empresa": "PORTO SEGURO", "desconto": 100.0}, {"ticker": "VTRU3", "empresa": "VITRUEDUCA", "desconto": 88.2}, {"ticker": "JHSF3", "empresa": "JHSF PART ED", "desconto": 80.1}, {"ticker": "CEAB3", "empresa": "CEA MODAS", "desconto": 77.2}, {"ticker": "BRSR6", "empresa": "BANRISUL B", "desconto": 77.1}],
         blue:  [{"ticker": "PETR4", "empresa": "PETROBRAS", "desconto": 75.9}, {"ticker": "PETR3", "empresa": "PETROBRAS", "desconto": 72.8}, {"ticker": "BBSE3", "empresa": "BBSEGURIDADE", "desconto": 50.5}, {"ticker": "SUZB3", "empresa": "SUZANO S.A.", "desconto": 49.6}, {"ticker": "ITSA3", "empresa": "ITAUSA EJ", "desconto": 48.1}],
         mid:   [{"ticker": "PSSA3", "empresa": "PORTO SEGURO", "desconto": 100.0}, {"ticker": "VBBR3", "empresa": "VIBRA", "desconto": 64.1}, {"ticker": "ISAE4", "empresa": "ISA ENERGIA EJ", "desconto": 61.5}, {"ticker": "UGPA3", "empresa": "ULTRAPAR", "desconto": 59.1}, {"ticker": "CMIG4", "empresa": "CEMIG", "desconto": 54.9}],
-        small: [{"ticker": "VTRU3", "empresa": "VITRUEDUCA", "desconto": 88.2}, {"ticker": "JHSF3", "empresa": "JHSF PART ED", "desconto": 80.1}, {"ticker": "IGTI3", "empresa": "IGUATEMI S.A", "desconto": 77.6}, {"ticker": "CEAB3", "empresa": "CEA MODAS", "desconto": 77.2}, {"ticker": "BRSR6", "empresa": "BANRISUL B", "desconto": 77.1}]
+        small: [{"ticker": "VTRU3", "empresa": "VITRUEDUCA", "desconto": 88.2}, {"ticker": "JHSF3", "empresa": "JHSF PART ED", "desconto": 80.1}, {"ticker": "CEAB3", "empresa": "CEA MODAS", "desconto": 77.2}, {"ticker": "BRSR6", "empresa": "BANRISUL B", "desconto": 77.1}, {"ticker": "IGTI3", "empresa": "IGUATEMI S.A", "desconto": 76.5}]
     };
 } catch(e) {
     console.error("Erro ao carregar dados dos gráficos:", e);
@@ -836,66 +836,6 @@ Small Caps
 
 </tr>
 
-<tr onclick="window.location='acoes/IGTI3.html'"
-    tabindex="0"
-    onkeypress="if(event.key==='Enter') window.location='acoes/IGTI3.html'"
-    aria-label="Ver análise de IGUATEMI S.A (IGTI3)"
-    data-setor="Imobiliário"
-    data-categoria="Small Caps"
-    data-score="70"
-    data-variacao="-14.417178833900577">
-
-<td>
-<span style="color:#cbd5e1;font-size:12px">#4 </span>
-<div style="display:flex;align-items:center;gap:8px">
-<img src="logos/IGTI3.png" loading="lazy"
-     alt="Logo IGUATEMI S.A"
-     loading="lazy"
-     onerror="this.onerror=null;this.src='logos/default.svg';"
-     style="width:20px;height:20px;object-fit:contain">
-<a class="ticker" href="acoes/IGTI3.html" aria-label="Ver análise completa de IGUATEMI S.A">
-IGTI3
-</a>
-</div>
-<span class="empresa">IGUATEMI S.A </span>
-</td>
-
-<td>Imobiliário</td>
-
-<td>
-<span class="badge" style="
-background:#facc1520;
-color:#facc15;
-border:1px solid #facc15">
-Small Caps
-</span>
-</td>
-
-<td>3.36</td>
-<td>0.15</td>
-<td>19.04%</td>
-<td>3.46%</td>
-
-<td style="font-weight:600;color:#22c55e">
-70
-</td>
-
-<td>
-<span style="font-size:15px;font-weight:700;color:#22c55e">
-77.59%
-</span>
-</td>
-
-<td>R$ 12.45</td>
-
-<td style="text-align:center;" aria-label="Risco: Baixo">
-<span style="font-size:18px;display:inline-block;" title="Baixo">
-🟢
-</span>
-</td>
-
-</tr>
-
 <tr onclick="window.location='acoes/CEAB3.html'"
     tabindex="0"
     onkeypress="if(event.key==='Enter') window.location='acoes/CEAB3.html'"
@@ -906,7 +846,7 @@ Small Caps
     data-variacao="-39.04448199264194">
 
 <td>
-<span style="color:#cbd5e1;font-size:12px">#5 </span>
+<span style="color:#cbd5e1;font-size:12px">#4 </span>
 <div style="display:flex;align-items:center;gap:8px">
 <img src="logos/CEAB3.png" loading="lazy"
      alt="Logo CEA MODAS"
@@ -966,7 +906,7 @@ Small Caps
     data-variacao="-33.77704311887775">
 
 <td>
-<span style="color:#cbd5e1;font-size:12px">#6 </span>
+<span style="color:#cbd5e1;font-size:12px">#5 </span>
 <div style="display:flex;align-items:center;gap:8px">
 <img src="logos/BRSR6.png" loading="lazy"
      alt="Logo BANRISUL B"
@@ -1016,6 +956,66 @@ Small Caps
 
 </tr>
 
+<tr onclick="window.location='acoes/IGTI3.html'"
+    tabindex="0"
+    onkeypress="if(event.key==='Enter') window.location='acoes/IGTI3.html'"
+    aria-label="Ver análise de IGUATEMI S.A (IGTI3)"
+    data-setor="Imobiliário"
+    data-categoria="Small Caps"
+    data-score="70"
+    data-variacao="-14.417178833900577">
+
+<td>
+<span style="color:#cbd5e1;font-size:12px">#6 </span>
+<div style="display:flex;align-items:center;gap:8px">
+<img src="logos/IGTI3.png" loading="lazy"
+     alt="Logo IGUATEMI S.A"
+     loading="lazy"
+     onerror="this.onerror=null;this.src='logos/default.svg';"
+     style="width:20px;height:20px;object-fit:contain">
+<a class="ticker" href="acoes/IGTI3.html" aria-label="Ver análise completa de IGUATEMI S.A">
+IGTI3
+</a>
+</div>
+<span class="empresa">IGUATEMI S.A </span>
+</td>
+
+<td>Imobiliário</td>
+
+<td>
+<span class="badge" style="
+background:#facc1520;
+color:#facc15;
+border:1px solid #facc15">
+Small Caps
+</span>
+</td>
+
+<td>3.53</td>
+<td>0.15</td>
+<td>19.04%</td>
+<td>3.46%</td>
+
+<td style="font-weight:600;color:#22c55e">
+70
+</td>
+
+<td>
+<span style="font-size:15px;font-weight:700;color:#22c55e">
+76.46%
+</span>
+</td>
+
+<td>R$ 11.85</td>
+
+<td style="text-align:center;" aria-label="Risco: Baixo">
+<span style="font-size:18px;display:inline-block;" title="Baixo">
+🟢
+</span>
+</td>
+
+</tr>
+
 <tr onclick="window.location='acoes/PINE3.html'"
     tabindex="0"
     onkeypress="if(event.key==='Enter') window.location='acoes/PINE3.html'"
@@ -1051,7 +1051,7 @@ Small Caps
 </span>
 </td>
 
-<td>3.59</td>
+<td>3.58</td>
 <td>1.38</td>
 <td>41.98%</td>
 <td>7.33%</td>
@@ -1062,11 +1062,11 @@ Small Caps
 
 <td>
 <span style="font-size:15px;font-weight:700;color:#22c55e">
-76.05%
+76.14%
 </span>
 </td>
 
-<td>R$ 40.8</td>
+<td>R$ 40.95</td>
 
 <td style="text-align:center;" aria-label="Risco: Baixo">
 <span style="font-size:18px;display:inline-block;" title="Baixo">
@@ -1256,6 +1256,66 @@ Small Caps
 
 </tr>
 
+<tr onclick="window.location='acoes/PINE4.html'"
+    tabindex="0"
+    onkeypress="if(event.key==='Enter') window.location='acoes/PINE4.html'"
+    aria-label="Ver análise de PINE (PINE4)"
+    data-setor="Serviços Financeiros"
+    data-categoria="Small Caps"
+    data-score="85"
+    data-variacao="-12.792639866983166">
+
+<td>
+<span style="color:#cbd5e1;font-size:12px">#11 </span>
+<div style="display:flex;align-items:center;gap:8px">
+<img src="logos/PINE4.png" loading="lazy"
+     alt="Logo PINE"
+     loading="lazy"
+     onerror="this.onerror=null;this.src='logos/default.svg';"
+     style="width:20px;height:20px;object-fit:contain">
+<a class="ticker" href="acoes/PINE4.html" aria-label="Ver análise completa de PINE">
+PINE4
+</a>
+</div>
+<span class="empresa">PINE </span>
+</td>
+
+<td>Serviços Financeiros</td>
+
+<td>
+<span class="badge" style="
+background:#facc1520;
+color:#facc15;
+border:1px solid #facc15">
+Small Caps
+</span>
+</td>
+
+<td>3.82</td>
+<td>1.47</td>
+<td>41.98%</td>
+<td>6.86%</td>
+
+<td style="font-weight:600;color:#22c55e">
+85
+</td>
+
+<td>
+<span style="font-size:15px;font-weight:700;color:#22c55e">
+74.53%
+</span>
+</td>
+
+<td>R$ 40.95</td>
+
+<td style="text-align:center;" aria-label="Risco: Baixo">
+<span style="font-size:18px;display:inline-block;" title="Baixo">
+🟢
+</span>
+</td>
+
+</tr>
+
 <tr onclick="window.location='acoes/MOVI3.html'"
     tabindex="0"
     onkeypress="if(event.key==='Enter') window.location='acoes/MOVI3.html'"
@@ -1266,7 +1326,7 @@ Small Caps
     data-variacao="-58.00464269003122">
 
 <td>
-<span style="color:#cbd5e1;font-size:12px">#11 </span>
+<span style="color:#cbd5e1;font-size:12px">#12 </span>
 <div style="display:flex;align-items:center;gap:8px">
 <img src="logos/MOVI3.png" loading="lazy"
      alt="Logo MOVIDA"
@@ -1307,66 +1367,6 @@ Small Caps
 </td>
 
 <td>R$ 21.0</td>
-
-<td style="text-align:center;" aria-label="Risco: Baixo">
-<span style="font-size:18px;display:inline-block;" title="Baixo">
-🟢
-</span>
-</td>
-
-</tr>
-
-<tr onclick="window.location='acoes/PINE4.html'"
-    tabindex="0"
-    onkeypress="if(event.key==='Enter') window.location='acoes/PINE4.html'"
-    aria-label="Ver análise de PINE (PINE4)"
-    data-setor="Serviços Financeiros"
-    data-categoria="Small Caps"
-    data-score="85"
-    data-variacao="-12.792639866983166">
-
-<td>
-<span style="color:#cbd5e1;font-size:12px">#12 </span>
-<div style="display:flex;align-items:center;gap:8px">
-<img src="logos/PINE4.png" loading="lazy"
-     alt="Logo PINE"
-     loading="lazy"
-     onerror="this.onerror=null;this.src='logos/default.svg';"
-     style="width:20px;height:20px;object-fit:contain">
-<a class="ticker" href="acoes/PINE4.html" aria-label="Ver análise completa de PINE">
-PINE4
-</a>
-</div>
-<span class="empresa">PINE </span>
-</td>
-
-<td>Serviços Financeiros</td>
-
-<td>
-<span class="badge" style="
-background:#facc1520;
-color:#facc15;
-border:1px solid #facc15">
-Small Caps
-</span>
-</td>
-
-<td>3.95</td>
-<td>1.47</td>
-<td>41.98%</td>
-<td>6.86%</td>
-
-<td style="font-weight:600;color:#22c55e">
-85
-</td>
-
-<td>
-<span style="font-size:15px;font-weight:700;color:#22c55e">
-73.66%
-</span>
-</td>
-
-<td>R$ 39.6</td>
 
 <td style="text-align:center;" aria-label="Risco: Baixo">
 <span style="font-size:18px;display:inline-block;" title="Baixo">
@@ -5816,6 +5816,66 @@ Blue Chips
 
 </tr>
 
+<tr onclick="window.location='acoes/IGTI4.html'"
+    tabindex="0"
+    onkeypress="if(event.key==='Enter') window.location='acoes/IGTI4.html'"
+    aria-label="Ver análise de IGUATEMI S.A (IGTI4)"
+    data-setor="Imobiliário"
+    data-categoria="Mid Caps"
+    data-score="60"
+    data-variacao="-16.386553544326706">
+
+<td>
+<span style="color:#cbd5e1;font-size:12px">#87 </span>
+<div style="display:flex;align-items:center;gap:8px">
+<img src="logos/IGTI4.png" loading="lazy"
+     alt="Logo IGUATEMI S.A"
+     loading="lazy"
+     onerror="this.onerror=null;this.src='logos/default.svg';"
+     style="width:20px;height:20px;object-fit:contain">
+<a class="ticker" href="acoes/IGTI4.html" aria-label="Ver análise completa de IGUATEMI S.A">
+IGTI4
+</a>
+</div>
+<span class="empresa">IGUATEMI S.A </span>
+</td>
+
+<td>Imobiliário</td>
+
+<td>
+<span class="badge" style="
+background:#22c55e20;
+color:#22c55e;
+border:1px solid #22c55e">
+Mid Caps
+</span>
+</td>
+
+<td>12.59</td>
+<td>0.55</td>
+<td>19.04%</td>
+<td>2.91%</td>
+
+<td style="font-weight:600;color:#eab308">
+60
+</td>
+
+<td>
+<span style="font-size:15px;font-weight:700;color:#22c55e">
+16.03%
+</span>
+</td>
+
+<td>R$ 11.85</td>
+
+<td style="text-align:center;" aria-label="Risco: Baixo">
+<span style="font-size:18px;display:inline-block;" title="Baixo">
+🟢
+</span>
+</td>
+
+</tr>
+
 <tr onclick="window.location='acoes/SBSP3.html'"
     tabindex="0"
     onkeypress="if(event.key==='Enter') window.location='acoes/SBSP3.html'"
@@ -5826,7 +5886,7 @@ Blue Chips
     data-variacao="-81.43488146763778">
 
 <td>
-<span style="color:#cbd5e1;font-size:12px">#87 </span>
+<span style="color:#cbd5e1;font-size:12px">#88 </span>
 <div style="display:flex;align-items:center;gap:8px">
 <img src="logos/SBSP3.png" loading="lazy"
      alt="Logo SABESP"
@@ -5867,66 +5927,6 @@ Blue Chips
 </td>
 
 <td>R$ 32.25</td>
-
-<td style="text-align:center;" aria-label="Risco: Baixo">
-<span style="font-size:18px;display:inline-block;" title="Baixo">
-🟢
-</span>
-</td>
-
-</tr>
-
-<tr onclick="window.location='acoes/IGTI4.html'"
-    tabindex="0"
-    onkeypress="if(event.key==='Enter') window.location='acoes/IGTI4.html'"
-    aria-label="Ver análise de IGUATEMI S.A (IGTI4)"
-    data-setor="Imobiliário"
-    data-categoria="Mid Caps"
-    data-score="60"
-    data-variacao="-16.386553544326706">
-
-<td>
-<span style="color:#cbd5e1;font-size:12px">#88 </span>
-<div style="display:flex;align-items:center;gap:8px">
-<img src="logos/IGTI4.png" loading="lazy"
-     alt="Logo IGUATEMI S.A"
-     loading="lazy"
-     onerror="this.onerror=null;this.src='logos/default.svg';"
-     style="width:20px;height:20px;object-fit:contain">
-<a class="ticker" href="acoes/IGTI4.html" aria-label="Ver análise completa de IGUATEMI S.A">
-IGTI4
-</a>
-</div>
-<span class="empresa">IGUATEMI S.A </span>
-</td>
-
-<td>Imobiliário</td>
-
-<td>
-<span class="badge" style="
-background:#22c55e20;
-color:#22c55e;
-border:1px solid #22c55e">
-Mid Caps
-</span>
-</td>
-
-<td>13.27</td>
-<td>0.55</td>
-<td>19.04%</td>
-<td>2.91%</td>
-
-<td style="font-weight:600;color:#eab308">
-60
-</td>
-
-<td>
-<span style="font-size:15px;font-weight:700;color:#22c55e">
-11.56%
-</span>
-</td>
-
-<td>R$ 11.25</td>
 
 <td style="text-align:center;" aria-label="Risco: Baixo">
 <span style="font-size:18px;display:inline-block;" title="Baixo">
