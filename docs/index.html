@@ -412,10 +412,10 @@ function ordenarTabela(coluna) {
 let dados = { top: [], blue: [], mid: [], small: [] };
 try {
     dados = {
-        top:   [{"ticker": "PSSA3", "empresa": "PORTO SEGURO", "desconto": 100.0}, {"ticker": "VTRU3", "empresa": "VITRUEDUCA", "desconto": 88.2}, {"ticker": "JHSF3", "empresa": "JHSF PART ED", "desconto": 80.1}, {"ticker": "CEAB3", "empresa": "CEA MODAS", "desconto": 77.2}, {"ticker": "BRSR6", "empresa": "BANRISUL B", "desconto": 77.1}],
-        blue:  [{"ticker": "PETR4", "empresa": "PETROBRAS", "desconto": 75.9}, {"ticker": "PETR3", "empresa": "PETROBRAS", "desconto": 72.8}, {"ticker": "BBSE3", "empresa": "BBSEGURIDADE", "desconto": 50.5}, {"ticker": "SUZB3", "empresa": "SUZANO S.A.", "desconto": 49.6}, {"ticker": "ITSA3", "empresa": "ITAUSA EJ", "desconto": 48.1}],
+        top:   [{"ticker": "PSSA3", "empresa": "PORTO SEGURO", "desconto": 100.0}, {"ticker": "VTRU3", "empresa": "VITRUEDUCA", "desconto": 88.2}, {"ticker": "JHSF3", "empresa": "JHSF PART", "desconto": 80.1}, {"ticker": "CEAB3", "empresa": "CEA MODAS", "desconto": 77.2}, {"ticker": "BRSR6", "empresa": "BANRISUL B", "desconto": 77.1}],
+        blue:  [{"ticker": "PETR4", "empresa": "PETROBRAS ED", "desconto": 75.9}, {"ticker": "PETR3", "empresa": "PETROBRAS ED", "desconto": 72.8}, {"ticker": "BBSE3", "empresa": "BBSEGURIDADE", "desconto": 50.5}, {"ticker": "SUZB3", "empresa": "SUZANO S.A.", "desconto": 49.6}, {"ticker": "ITSA3", "empresa": "ITAUSA", "desconto": 48.1}],
         mid:   [{"ticker": "PSSA3", "empresa": "PORTO SEGURO", "desconto": 100.0}, {"ticker": "VBBR3", "empresa": "VIBRA", "desconto": 64.1}, {"ticker": "ISAE4", "empresa": "ISA ENERGIA EJ", "desconto": 61.5}, {"ticker": "UGPA3", "empresa": "ULTRAPAR", "desconto": 59.1}, {"ticker": "CMIG4", "empresa": "CEMIG", "desconto": 54.9}],
-        small: [{"ticker": "VTRU3", "empresa": "VITRUEDUCA", "desconto": 88.2}, {"ticker": "JHSF3", "empresa": "JHSF PART ED", "desconto": 80.1}, {"ticker": "CEAB3", "empresa": "CEA MODAS", "desconto": 77.2}, {"ticker": "BRSR6", "empresa": "BANRISUL B", "desconto": 77.1}, {"ticker": "IGTI3", "empresa": "IGUATEMI S.A", "desconto": 76.5}]
+        small: [{"ticker": "VTRU3", "empresa": "VITRUEDUCA", "desconto": 88.2}, {"ticker": "JHSF3", "empresa": "JHSF PART", "desconto": 80.1}, {"ticker": "CEAB3", "empresa": "CEA MODAS", "desconto": 77.2}, {"ticker": "BRSR6", "empresa": "BANRISUL B", "desconto": 77.1}, {"ticker": "IGTI3", "empresa": "IGUATEMI S.A", "desconto": 76.5}]
     };
 } catch(e) {
     console.error("Erro ao carregar dados dos gráficos:", e);
@@ -504,7 +504,7 @@ document.addEventListener("DOMContentLoaded", () => {
 Criamos este site com um objetivo simples: tornar a análise de ações acessível para qualquer pessoa.
 A informação aqui é gratuita e sempre será.<br>
 Atualizado automaticamente todos os dias.<br><br>
-Atualizado em 13/12/2026
+Atualizado em 14/12/2026
 </p>
 </header>
 
@@ -779,7 +779,7 @@ Small Caps
 <tr onclick="window.location='acoes/JHSF3.html'"
     tabindex="0"
     onkeypress="if(event.key==='Enter') window.location='acoes/JHSF3.html'"
-    aria-label="Ver análise de JHSF PART ED (JHSF3)"
+    aria-label="Ver análise de JHSF PART (JHSF3)"
     data-setor="Imobiliário"
     data-categoria="Small Caps"
     data-score="85"
@@ -789,15 +789,15 @@ Small Caps
 <span style="color:#cbd5e1;font-size:12px">#3 🥉</span>
 <div style="display:flex;align-items:center;gap:8px">
 <img src="logos/JHSF3.png" loading="lazy"
-     alt="Logo JHSF PART ED"
+     alt="Logo JHSF PART"
      loading="lazy"
      onerror="this.onerror=null;this.src='logos/default.svg';"
      style="width:20px;height:20px;object-fit:contain">
-<a class="ticker" href="acoes/JHSF3.html" aria-label="Ver análise completa de JHSF PART ED">
+<a class="ticker" href="acoes/JHSF3.html" aria-label="Ver análise completa de JHSF PART">
 JHSF3
 </a>
 </div>
-<span class="empresa">JHSF PART ED <span style="background:#22c55e20;color:#22c55e;padding:2px 8px;border-radius:6px;font-size:11px;margin-left:6px;">ALTO DY</span></span>
+<span class="empresa">JHSF PART <span style="background:#22c55e20;color:#22c55e;padding:2px 8px;border-radius:6px;font-size:11px;margin-left:6px;">ALTO DY</span></span>
 </td>
 
 <td>Imobiliário</td>
@@ -1079,7 +1079,7 @@ Small Caps
 <tr onclick="window.location='acoes/PETR4.html'"
     tabindex="0"
     onkeypress="if(event.key==='Enter') window.location='acoes/PETR4.html'"
-    aria-label="Ver análise de PETROBRAS (PETR4)"
+    aria-label="Ver análise de PETROBRAS ED (PETR4)"
     data-setor="Energia"
     data-categoria="Blue Chips"
     data-score="100"
@@ -1089,15 +1089,15 @@ Small Caps
 <span style="color:#cbd5e1;font-size:12px">#8 </span>
 <div style="display:flex;align-items:center;gap:8px">
 <img src="logos/PETR4.png" loading="lazy"
-     alt="Logo PETROBRAS"
+     alt="Logo PETROBRAS ED"
      loading="lazy"
      onerror="this.onerror=null;this.src='logos/default.svg';"
      style="width:20px;height:20px;object-fit:contain">
-<a class="ticker" href="acoes/PETR4.html" aria-label="Ver análise completa de PETROBRAS">
+<a class="ticker" href="acoes/PETR4.html" aria-label="Ver análise completa de PETROBRAS ED">
 PETR4
 </a>
 </div>
-<span class="empresa">PETROBRAS <span style="background:#22c55e20;color:#22c55e;padding:2px 8px;border-radius:6px;font-size:11px;margin-left:6px;">ALTO DY</span></span>
+<span class="empresa">PETROBRAS ED <span style="background:#22c55e20;color:#22c55e;padding:2px 8px;border-radius:6px;font-size:11px;margin-left:6px;">ALTO DY</span></span>
 </td>
 
 <td>Energia</td>
@@ -1379,7 +1379,7 @@ Small Caps
 <tr onclick="window.location='acoes/PETR3.html'"
     tabindex="0"
     onkeypress="if(event.key==='Enter') window.location='acoes/PETR3.html'"
-    aria-label="Ver análise de PETROBRAS (PETR3)"
+    aria-label="Ver análise de PETROBRAS ED (PETR3)"
     data-setor="Energia"
     data-categoria="Blue Chips"
     data-score="100"
@@ -1389,15 +1389,15 @@ Small Caps
 <span style="color:#cbd5e1;font-size:12px">#13 </span>
 <div style="display:flex;align-items:center;gap:8px">
 <img src="logos/PETR3.png" loading="lazy"
-     alt="Logo PETROBRAS"
+     alt="Logo PETROBRAS ED"
      loading="lazy"
      onerror="this.onerror=null;this.src='logos/default.svg';"
      style="width:20px;height:20px;object-fit:contain">
-<a class="ticker" href="acoes/PETR3.html" aria-label="Ver análise completa de PETROBRAS">
+<a class="ticker" href="acoes/PETR3.html" aria-label="Ver análise completa de PETROBRAS ED">
 PETR3
 </a>
 </div>
-<span class="empresa">PETROBRAS <span style="background:#22c55e20;color:#22c55e;padding:2px 8px;border-radius:6px;font-size:11px;margin-left:6px;">ALTO DY</span></span>
+<span class="empresa">PETROBRAS ED <span style="background:#22c55e20;color:#22c55e;padding:2px 8px;border-radius:6px;font-size:11px;margin-left:6px;">ALTO DY</span></span>
 </td>
 
 <td>Energia</td>
@@ -2431,7 +2431,7 @@ Small Caps
 </span>
 </td>
 
-<td>5.5</td>
+<td>5.57</td>
 <td>1.81</td>
 <td>37.91%</td>
 <td>17.71%</td>
@@ -2442,11 +2442,11 @@ Small Caps
 
 <td>
 <span style="font-size:15px;font-weight:700;color:#22c55e">
-63.31%
+62.85%
 </span>
 </td>
 
-<td>R$ 23.85</td>
+<td>R$ 23.55</td>
 
 <td style="text-align:center;" aria-label="Risco: Baixo">
 <span style="font-size:18px;display:inline-block;" title="Baixo">
@@ -3896,28 +3896,88 @@ Mid Caps
 
 </tr>
 
+<tr onclick="window.location='acoes/EGIE3.html'"
+    tabindex="0"
+    onkeypress="if(event.key==='Enter') window.location='acoes/EGIE3.html'"
+    aria-label="Ver análise de ENGIE BRASIL (EGIE3)"
+    data-setor="Utilidades Públicas"
+    data-categoria="Mid Caps"
+    data-score="60"
+    data-variacao="-23.62371763118156">
+
+<td>
+<span style="color:#cbd5e1;font-size:12px">#55 </span>
+<div style="display:flex;align-items:center;gap:8px">
+<img src="logos/EGIE3.png" loading="lazy"
+     alt="Logo ENGIE BRASIL"
+     loading="lazy"
+     onerror="this.onerror=null;this.src='logos/default.svg';"
+     style="width:20px;height:20px;object-fit:contain">
+<a class="ticker" href="acoes/EGIE3.html" aria-label="Ver análise completa de ENGIE BRASIL">
+EGIE3
+</a>
+</div>
+<span class="empresa">ENGIE BRASIL </span>
+</td>
+
+<td>Utilidades Públicas</td>
+
+<td>
+<span class="badge" style="
+background:#22c55e20;
+color:#22c55e;
+border:1px solid #22c55e">
+Mid Caps
+</span>
+</td>
+
+<td>7.75</td>
+<td>1.68</td>
+<td>23.34%</td>
+<td>4.42%</td>
+
+<td style="font-weight:600;color:#eab308">
+60
+</td>
+
+<td>
+<span style="font-size:15px;font-weight:700;color:#22c55e">
+48.36%
+</span>
+</td>
+
+<td>R$ 48.9</td>
+
+<td style="text-align:center;" aria-label="Risco: Baixo">
+<span style="font-size:18px;display:inline-block;" title="Baixo">
+🟢
+</span>
+</td>
+
+</tr>
+
 <tr onclick="window.location='acoes/ITSA3.html'"
     tabindex="0"
     onkeypress="if(event.key==='Enter') window.location='acoes/ITSA3.html'"
-    aria-label="Ver análise de ITAUSA EJ (ITSA3)"
+    aria-label="Ver análise de ITAUSA (ITSA3)"
     data-setor="Indústria"
     data-categoria="Blue Chips"
     data-score="60"
     data-variacao="0.0">
 
 <td>
-<span style="color:#cbd5e1;font-size:12px">#55 </span>
+<span style="color:#cbd5e1;font-size:12px">#56 </span>
 <div style="display:flex;align-items:center;gap:8px">
 <img src="logos/ITSA3.png" loading="lazy"
-     alt="Logo ITAUSA EJ"
+     alt="Logo ITAUSA"
      loading="lazy"
      onerror="this.onerror=null;this.src='logos/default.svg';"
      style="width:20px;height:20px;object-fit:contain">
-<a class="ticker" href="acoes/ITSA3.html" aria-label="Ver análise completa de ITAUSA EJ">
+<a class="ticker" href="acoes/ITSA3.html" aria-label="Ver análise completa de ITAUSA">
 ITSA3
 </a>
 </div>
-<span class="empresa">ITAUSA EJ </span>
+<span class="empresa">ITAUSA </span>
 </td>
 
 <td>Indústria</td>
@@ -3947,66 +4007,6 @@ Blue Chips
 </td>
 
 <td>R$ 25.35</td>
-
-<td style="text-align:center;" aria-label="Risco: Baixo">
-<span style="font-size:18px;display:inline-block;" title="Baixo">
-🟢
-</span>
-</td>
-
-</tr>
-
-<tr onclick="window.location='acoes/EGIE3.html'"
-    tabindex="0"
-    onkeypress="if(event.key==='Enter') window.location='acoes/EGIE3.html'"
-    aria-label="Ver análise de ENGIE BRASIL (EGIE3)"
-    data-setor="Utilidades Públicas"
-    data-categoria="Mid Caps"
-    data-score="60"
-    data-variacao="-23.62371763118156">
-
-<td>
-<span style="color:#cbd5e1;font-size:12px">#56 </span>
-<div style="display:flex;align-items:center;gap:8px">
-<img src="logos/EGIE3.png" loading="lazy"
-     alt="Logo ENGIE BRASIL"
-     loading="lazy"
-     onerror="this.onerror=null;this.src='logos/default.svg';"
-     style="width:20px;height:20px;object-fit:contain">
-<a class="ticker" href="acoes/EGIE3.html" aria-label="Ver análise completa de ENGIE BRASIL">
-EGIE3
-</a>
-</div>
-<span class="empresa">ENGIE BRASIL </span>
-</td>
-
-<td>Utilidades Públicas</td>
-
-<td>
-<span class="badge" style="
-background:#22c55e20;
-color:#22c55e;
-border:1px solid #22c55e">
-Mid Caps
-</span>
-</td>
-
-<td>7.79</td>
-<td>1.68</td>
-<td>23.34%</td>
-<td>4.42%</td>
-
-<td style="font-weight:600;color:#eab308">
-60
-</td>
-
-<td>
-<span style="font-size:15px;font-weight:700;color:#22c55e">
-48.05%
-</span>
-</td>
-
-<td>R$ 48.6</td>
 
 <td style="text-align:center;" aria-label="Risco: Baixo">
 <span style="font-size:18px;display:inline-block;" title="Baixo">
@@ -4591,7 +4591,7 @@ Small Caps
 </span>
 </td>
 
-<td>8.57</td>
+<td>8.48</td>
 <td>1.57</td>
 <td>19.08%</td>
 <td>7.8%</td>
@@ -4602,11 +4602,11 @@ Small Caps
 
 <td>
 <span style="font-size:15px;font-weight:700;color:#22c55e">
-42.89%
+43.49%
 </span>
 </td>
 
-<td>R$ 28.35</td>
+<td>R$ 28.65</td>
 
 <td style="text-align:center;" aria-label="Risco: Baixo">
 <span style="font-size:18px;display:inline-block;" title="Baixo">
@@ -5456,6 +5456,66 @@ Small Caps
 
 </tr>
 
+<tr onclick="window.location='acoes/PASS3.html'"
+    tabindex="0"
+    onkeypress="if(event.key==='Enter') window.location='acoes/PASS3.html'"
+    aria-label="Ver análise de COMPASS (PASS3)"
+    data-setor="Utilidades Públicas"
+    data-categoria="Mid Caps"
+    data-score="50"
+    data-variacao="0.0">
+
+<td>
+<span style="color:#cbd5e1;font-size:12px">#81 </span>
+<div style="display:flex;align-items:center;gap:8px">
+<img src="logos/PASS3.png" loading="lazy"
+     alt="Logo COMPASS"
+     loading="lazy"
+     onerror="this.onerror=null;this.src='logos/default.svg';"
+     style="width:20px;height:20px;object-fit:contain">
+<a class="ticker" href="acoes/PASS3.html" aria-label="Ver análise completa de COMPASS">
+PASS3
+</a>
+</div>
+<span class="empresa">COMPASS <span style="background:#22c55e20;color:#22c55e;padding:2px 8px;border-radius:6px;font-size:11px;margin-left:6px;">ALTO DY</span></span>
+</td>
+
+<td>Utilidades Públicas</td>
+
+<td>
+<span class="badge" style="
+background:#22c55e20;
+color:#22c55e;
+border:1px solid #22c55e">
+Mid Caps
+</span>
+</td>
+
+<td>11.72</td>
+<td>2.38</td>
+<td>18.32%</td>
+<td>8.96%</td>
+
+<td style="font-weight:600;color:#eab308">
+50
+</td>
+
+<td>
+<span style="font-size:15px;font-weight:700;color:#22c55e">
+21.85%
+</span>
+</td>
+
+<td>R$ 28.05</td>
+
+<td style="text-align:center;" aria-label="Risco: Baixo">
+<span style="font-size:18px;display:inline-block;" title="Baixo">
+🟢
+</span>
+</td>
+
+</tr>
+
 <tr onclick="window.location='acoes/PNVL3.html'"
     tabindex="0"
     onkeypress="if(event.key==='Enter') window.location='acoes/PNVL3.html'"
@@ -5466,7 +5526,7 @@ Small Caps
     data-variacao="0.0">
 
 <td>
-<span style="color:#cbd5e1;font-size:12px">#81 </span>
+<span style="color:#cbd5e1;font-size:12px">#82 </span>
 <div style="display:flex;align-items:center;gap:8px">
 <img src="logos/PNVL3.png" loading="lazy"
      alt="Logo DIMED"
@@ -5526,7 +5586,7 @@ Small Caps
     data-variacao="-47.86538344163161">
 
 <td>
-<span style="color:#cbd5e1;font-size:12px">#82 </span>
+<span style="color:#cbd5e1;font-size:12px">#83 </span>
 <div style="display:flex;align-items:center;gap:8px">
 <img src="logos/ENMT4.png" loading="lazy"
      alt="Logo ENERGISA MT"
@@ -5567,66 +5627,6 @@ Small Caps
 </td>
 
 <td>R$ 33.75</td>
-
-<td style="text-align:center;" aria-label="Risco: Baixo">
-<span style="font-size:18px;display:inline-block;" title="Baixo">
-🟢
-</span>
-</td>
-
-</tr>
-
-<tr onclick="window.location='acoes/PASS3.html'"
-    tabindex="0"
-    onkeypress="if(event.key==='Enter') window.location='acoes/PASS3.html'"
-    aria-label="Ver análise de COMPASS (PASS3)"
-    data-setor="Utilidades Públicas"
-    data-categoria="Mid Caps"
-    data-score="50"
-    data-variacao="0.0">
-
-<td>
-<span style="color:#cbd5e1;font-size:12px">#83 </span>
-<div style="display:flex;align-items:center;gap:8px">
-<img src="logos/PASS3.png" loading="lazy"
-     alt="Logo COMPASS"
-     loading="lazy"
-     onerror="this.onerror=null;this.src='logos/default.svg';"
-     style="width:20px;height:20px;object-fit:contain">
-<a class="ticker" href="acoes/PASS3.html" aria-label="Ver análise completa de COMPASS">
-PASS3
-</a>
-</div>
-<span class="empresa">COMPASS <span style="background:#22c55e20;color:#22c55e;padding:2px 8px;border-radius:6px;font-size:11px;margin-left:6px;">ALTO DY</span></span>
-</td>
-
-<td>Utilidades Públicas</td>
-
-<td>
-<span class="badge" style="
-background:#22c55e20;
-color:#22c55e;
-border:1px solid #22c55e">
-Mid Caps
-</span>
-</td>
-
-<td>12.18</td>
-<td>2.38</td>
-<td>18.32%</td>
-<td>8.96%</td>
-
-<td style="font-weight:600;color:#eab308">
-50
-</td>
-
-<td>
-<span style="font-size:15px;font-weight:700;color:#22c55e">
-18.81%
-</span>
-</td>
-
-<td>R$ 27.0</td>
 
 <td style="text-align:center;" aria-label="Risco: Baixo">
 <span style="font-size:18px;display:inline-block;" title="Baixo">
@@ -5759,7 +5759,7 @@ Small Caps
 <tr onclick="window.location='acoes/CPLE3.html'"
     tabindex="0"
     onkeypress="if(event.key==='Enter') window.location='acoes/CPLE3.html'"
-    aria-label="Ver análise de COPEL EJ (CPLE3)"
+    aria-label="Ver análise de COPEL (CPLE3)"
     data-setor="Utilidades Públicas"
     data-categoria="Mid Caps"
     data-score="15"
@@ -5769,15 +5769,15 @@ Small Caps
 <span style="color:#cbd5e1;font-size:12px">#86 </span>
 <div style="display:flex;align-items:center;gap:8px">
 <img src="logos/CPLE3.png" loading="lazy"
-     alt="Logo COPEL EJ"
+     alt="Logo COPEL"
      loading="lazy"
      onerror="this.onerror=null;this.src='logos/default.svg';"
      style="width:20px;height:20px;object-fit:contain">
-<a class="ticker" href="acoes/CPLE3.html" aria-label="Ver análise completa de COPEL EJ">
+<a class="ticker" href="acoes/CPLE3.html" aria-label="Ver análise completa de COPEL">
 CPLE3
 </a>
 </div>
-<span class="empresa">COPEL EJ </span>
+<span class="empresa">COPEL </span>
 </td>
 
 <td>Utilidades Públicas</td>
@@ -6179,7 +6179,7 @@ Small Caps
 <tr onclick="window.location='acoes/FLRY3.html'"
     tabindex="0"
     onkeypress="if(event.key==='Enter') window.location='acoes/FLRY3.html'"
-    aria-label="Ver análise de FLEURY (FLRY3)"
+    aria-label="Ver análise de FLEURY EJ (FLRY3)"
     data-setor="Saúde"
     data-categoria="Mid Caps"
     data-score="15"
@@ -6189,15 +6189,15 @@ Small Caps
 <span style="color:#cbd5e1;font-size:12px">#93 </span>
 <div style="display:flex;align-items:center;gap:8px">
 <img src="logos/FLRY3.png" loading="lazy"
-     alt="Logo FLEURY"
+     alt="Logo FLEURY EJ"
      loading="lazy"
      onerror="this.onerror=null;this.src='logos/default.svg';"
      style="width:20px;height:20px;object-fit:contain">
-<a class="ticker" href="acoes/FLRY3.html" aria-label="Ver análise completa de FLEURY">
+<a class="ticker" href="acoes/FLRY3.html" aria-label="Ver análise completa de FLEURY EJ">
 FLRY3
 </a>
 </div>
-<span class="empresa">FLEURY </span>
+<span class="empresa">FLEURY EJ </span>
 </td>
 
 <td>Saúde</td>
@@ -6539,7 +6539,7 @@ Small Caps
 <tr onclick="window.location='acoes/RADL3.html'"
     tabindex="0"
     onkeypress="if(event.key==='Enter') window.location='acoes/RADL3.html'"
-    aria-label="Ver análise de RAIADROGASIL (RADL3)"
+    aria-label="Ver análise de RAIADROGASIL EJ (RADL3)"
     data-setor="Saúde"
     data-categoria="Mid Caps"
     data-score="35"
@@ -6549,15 +6549,15 @@ Small Caps
 <span style="color:#cbd5e1;font-size:12px">#99 </span>
 <div style="display:flex;align-items:center;gap:8px">
 <img src="logos/RADL3.png" loading="lazy"
-     alt="Logo RAIADROGASIL"
+     alt="Logo RAIADROGASIL EJ"
      loading="lazy"
      onerror="this.onerror=null;this.src='logos/default.svg';"
      style="width:20px;height:20px;object-fit:contain">
-<a class="ticker" href="acoes/RADL3.html" aria-label="Ver análise completa de RAIADROGASIL">
+<a class="ticker" href="acoes/RADL3.html" aria-label="Ver análise completa de RAIADROGASIL EJ">
 RADL3
 </a>
 </div>
-<span class="empresa">RAIADROGASIL </span>
+<span class="empresa">RAIADROGASIL EJ </span>
 </td>
 
 <td>Saúde</td>
