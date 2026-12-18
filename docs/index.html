@@ -412,10 +412,10 @@ function ordenarTabela(coluna) {
 let dados = { top: [], blue: [], mid: [], small: [] };
 try {
     dados = {
-        top:   [{"ticker": "PSSA3", "empresa": "PORTO SEGURO", "desconto": 100.0}, {"ticker": "VTRU3", "empresa": "VITRUEDUCA", "desconto": 88.4}, {"ticker": "JHSF3", "empresa": "JHSF PART", "desconto": 80.3}, {"ticker": "BRSR6", "empresa": "BANRISUL B", "desconto": 77.8}, {"ticker": "PETR4", "empresa": "PETROBRAS ED", "desconto": 76.4}],
-        blue:  [{"ticker": "PETR4", "empresa": "PETROBRAS ED", "desconto": 76.4}, {"ticker": "PETR3", "empresa": "PETROBRAS ED", "desconto": 73.4}, {"ticker": "SUZB3", "empresa": "SUZANO S.A.", "desconto": 52.5}, {"ticker": "SANB4", "empresa": "SANTANDER BR", "desconto": 50.9}, {"ticker": "BBSE3", "empresa": "BBSEGURIDADE", "desconto": 50.4}],
-        mid:   [{"ticker": "PSSA3", "empresa": "PORTO SEGURO", "desconto": 100.0}, {"ticker": "BNBR3", "empresa": "NORD BRASIL", "desconto": 75.2}, {"ticker": "VBBR3", "empresa": "VIBRA", "desconto": 64.2}, {"ticker": "ISAE4", "empresa": "ISA ENERGIA EJ", "desconto": 61.2}, {"ticker": "UGPA3", "empresa": "ULTRAPAR", "desconto": 57.8}],
-        small: [{"ticker": "VTRU3", "empresa": "VITRUEDUCA", "desconto": 88.4}, {"ticker": "JHSF3", "empresa": "JHSF PART", "desconto": 80.3}, {"ticker": "BRSR6", "empresa": "BANRISUL B", "desconto": 77.8}, {"ticker": "PINE3", "empresa": "PINE", "desconto": 75.8}, {"ticker": "CEAB3", "empresa": "CEA MODAS", "desconto": 75.8}]
+        top:   [{"ticker": "PSSA3", "empresa": "PORTO SEGURO", "desconto": 100.0}, {"ticker": "VTRU3", "empresa": "VITRUEDUCA", "desconto": 88.5}, {"ticker": "JHSF3", "empresa": "JHSF PART", "desconto": 79.4}, {"ticker": "BRSR6", "empresa": "BANRISUL B", "desconto": 77.7}, {"ticker": "PINE3", "empresa": "PINE", "desconto": 76.6}],
+        blue:  [{"ticker": "PETR4", "empresa": "PETROBRAS ED", "desconto": 76.2}, {"ticker": "PETR3", "empresa": "PETROBRAS ED", "desconto": 73.2}, {"ticker": "SUZB3", "empresa": "SUZANO S.A.", "desconto": 53.7}, {"ticker": "BBSE3", "empresa": "BBSEGURIDADE", "desconto": 50.0}, {"ticker": "ITSA3", "empresa": "ITAUSA", "desconto": 48.9}],
+        mid:   [{"ticker": "PSSA3", "empresa": "PORTO SEGURO", "desconto": 100.0}, {"ticker": "BNBR3", "empresa": "NORD BRASIL", "desconto": 75.0}, {"ticker": "VBBR3", "empresa": "VIBRA", "desconto": 63.4}, {"ticker": "ISAE4", "empresa": "ISA ENERGIA EJ", "desconto": 60.5}, {"ticker": "UGPA3", "empresa": "ULTRAPAR", "desconto": 57.5}],
+        small: [{"ticker": "VTRU3", "empresa": "VITRUEDUCA", "desconto": 88.5}, {"ticker": "JHSF3", "empresa": "JHSF PART", "desconto": 79.4}, {"ticker": "BRSR6", "empresa": "BANRISUL B", "desconto": 77.7}, {"ticker": "PINE3", "empresa": "PINE", "desconto": 76.6}, {"ticker": "CEAB3", "empresa": "CEA MODAS", "desconto": 76.2}]
     };
 } catch(e) {
     console.error("Erro ao carregar dados dos gráficos:", e);
@@ -504,17 +504,17 @@ document.addEventListener("DOMContentLoaded", () => {
 Criamos este site com um objetivo simples: tornar a análise de ações acessível para qualquer pessoa.
 A informação aqui é gratuita e sempre será.<br>
 Atualizado automaticamente todos os dias.<br><br>
-Atualizado em 17/12/2026
+Atualizado em 18/12/2026
 </p>
 </header>
 
 <main>
 
 <div class="stats" role="region" aria-label="Estatísticas gerais">
-<div class="stat-box"><div class="stat-num">317</div><div class="stat-label">📊 Ativos B3</div></div>
-<div class="stat-box"><div class="stat-num">216</div><div class="stat-label">🔎 Ações analisadas</div></div>
-<div class="stat-box"><div class="stat-num">99</div><div class="stat-label">💰 Pagadoras de dividendos</div></div>
-<div class="stat-box"><div class="stat-num">32</div><div class="stat-label">🏆 Score ≥ 70</div></div>
+<div class="stat-box"><div class="stat-num">313</div><div class="stat-label">📊 Ativos B3</div></div>
+<div class="stat-box"><div class="stat-num">214</div><div class="stat-label">🔎 Ações analisadas</div></div>
+<div class="stat-box"><div class="stat-num">100</div><div class="stat-label">💰 Pagadoras de dividendos</div></div>
+<div class="stat-box"><div class="stat-num">33</div><div class="stat-label">🏆 Score ≥ 70</div></div>
 </div>
 
 <div class="card" role="search" aria-label="Filtros do ranking">
@@ -663,7 +663,7 @@ Atualizado em 17/12/2026
     data-setor="Serviços Financeiros"
     data-categoria="Mid Caps"
     data-score="75"
-    data-variacao="-19.278778099662535">
+    data-variacao="-19.239157250479348">
 
 <td>
 <span style="color:#cbd5e1;font-size:12px">#1 🥇</span>
@@ -706,7 +706,7 @@ Mid Caps
 </span>
 </td>
 
-<td>R$ 659074.5</td>
+<td>R$ 659074.53</td>
 
 <td style="text-align:center;" aria-label="Risco: Baixo">
 <span style="font-size:18px;display:inline-block;" title="Baixo">
@@ -723,7 +723,7 @@ Mid Caps
     data-setor="Consumo Defensivo"
     data-categoria="Small Caps"
     data-score="70"
-    data-variacao="-5.72033527309973">
+    data-variacao="-6.00282088245048">
 
 <td>
 <span style="color:#cbd5e1;font-size:12px">#2 🥈</span>
@@ -751,7 +751,7 @@ Small Caps
 </span>
 </td>
 
-<td>1.74</td>
+<td>1.73</td>
 <td>0.48</td>
 <td>31.4%</td>
 <td>4.18%</td>
@@ -762,7 +762,7 @@ Small Caps
 
 <td>
 <span style="font-size:15px;font-weight:700;color:#22c55e">
-88.43%
+88.46%
 </span>
 </td>
 
@@ -783,7 +783,7 @@ Small Caps
     data-setor="Imobiliário"
     data-categoria="Small Caps"
     data-score="85"
-    data-variacao="3.2397428004285147">
+    data-variacao="5.18358024159886">
 
 <td>
 <span style="color:#cbd5e1;font-size:12px">#3 🥉</span>
@@ -811,8 +811,8 @@ Small Caps
 </span>
 </td>
 
-<td>2.95</td>
-<td>0.95</td>
+<td>3.09</td>
+<td>0.83</td>
 <td>29.12%</td>
 <td>8.68%</td>
 
@@ -822,11 +822,11 @@ Small Caps
 
 <td>
 <span style="font-size:15px;font-weight:700;color:#22c55e">
-80.33%
+79.39%
 </span>
 </td>
 
-<td>R$ 48.6</td>
+<td>R$ 47.25</td>
 
 <td style="text-align:center;" aria-label="Risco: Baixo">
 <span style="font-size:18px;display:inline-block;" title="Baixo">
@@ -843,7 +843,7 @@ Small Caps
     data-setor="Serviços Financeiros"
     data-categoria="Small Caps"
     data-score="65"
-    data-variacao="-35.8846368309959">
+    data-variacao="-36.27288223217541">
 
 <td>
 <span style="color:#cbd5e1;font-size:12px">#4 </span>
@@ -871,8 +871,8 @@ Small Caps
 </span>
 </td>
 
-<td>3.32</td>
-<td>0.41</td>
+<td>3.35</td>
+<td>0.4</td>
 <td>12.95%</td>
 <td>5.9%</td>
 
@@ -882,71 +882,11 @@ Small Caps
 
 <td>
 <span style="font-size:15px;font-weight:700;color:#22c55e">
-77.85%
+77.67%
 </span>
 </td>
 
-<td>R$ 52.2</td>
-
-<td style="text-align:center;" aria-label="Risco: Baixo">
-<span style="font-size:18px;display:inline-block;" title="Baixo">
-🟢
-</span>
-</td>
-
-</tr>
-
-<tr onclick="window.location='acoes/PETR4.html'"
-    tabindex="0"
-    onkeypress="if(event.key==='Enter') window.location='acoes/PETR4.html'"
-    aria-label="Ver análise de PETROBRAS ED (PETR4)"
-    data-setor="Energia"
-    data-categoria="Blue Chips"
-    data-score="100"
-    data-variacao="-8.101087134658723">
-
-<td>
-<span style="color:#cbd5e1;font-size:12px">#5 </span>
-<div style="display:flex;align-items:center;gap:8px">
-<img src="logos/PETR4.png" loading="lazy"
-     alt="Logo PETROBRAS ED"
-     loading="lazy"
-     onerror="this.onerror=null;this.src='logos/default.svg';"
-     style="width:20px;height:20px;object-fit:contain">
-<a class="ticker" href="acoes/PETR4.html" aria-label="Ver análise completa de PETROBRAS ED">
-PETR4
-</a>
-</div>
-<span class="empresa">PETROBRAS ED <span style="background:#22c55e20;color:#22c55e;padding:2px 8px;border-radius:6px;font-size:11px;margin-left:6px;">ALTO DY</span></span>
-</td>
-
-<td>Energia</td>
-
-<td>
-<span class="badge" style="
-background:#3b82f620;
-color:#3b82f6;
-border:1px solid #3b82f6">
-Blue Chips
-</span>
-</td>
-
-<td>3.53</td>
-<td>0.99</td>
-<td>30.24%</td>
-<td>9.42%</td>
-
-<td style="font-weight:600;color:#22c55e">
-100
-</td>
-
-<td>
-<span style="font-size:15px;font-weight:700;color:#22c55e">
-76.44%
-</span>
-</td>
-
-<td>R$ 165.15</td>
+<td>R$ 51.45</td>
 
 <td style="text-align:center;" aria-label="Risco: Baixo">
 <span style="font-size:18px;display:inline-block;" title="Baixo">
@@ -963,10 +903,10 @@ Blue Chips
     data-setor="Serviços Financeiros"
     data-categoria="Small Caps"
     data-score="85"
-    data-variacao="-14.655178508917102">
+    data-variacao="-17.413796477028534">
 
 <td>
-<span style="color:#cbd5e1;font-size:12px">#6 </span>
+<span style="color:#cbd5e1;font-size:12px">#5 </span>
 <div style="display:flex;align-items:center;gap:8px">
 <img src="logos/PINE3.png" loading="lazy"
      alt="Logo PINE"
@@ -991,8 +931,8 @@ Small Caps
 </span>
 </td>
 
-<td>3.63</td>
-<td>1.4</td>
+<td>3.51</td>
+<td>1.35</td>
 <td>41.98%</td>
 <td>7.23%</td>
 
@@ -1002,7 +942,7 @@ Small Caps
 
 <td>
 <span style="font-size:15px;font-weight:700;color:#22c55e">
-75.82%
+76.61%
 </span>
 </td>
 
@@ -1023,10 +963,10 @@ Small Caps
     data-setor="Consumo Cíclico"
     data-categoria="Small Caps"
     data-score="85"
-    data-variacao="-35.42009941622407">
+    data-variacao="-36.573314732233165">
 
 <td>
-<span style="color:#cbd5e1;font-size:12px">#7 </span>
+<span style="color:#cbd5e1;font-size:12px">#6 </span>
 <div style="display:flex;align-items:center;gap:8px">
 <img src="logos/CEAB3.png" loading="lazy"
      alt="Logo CEA MODAS"
@@ -1051,8 +991,8 @@ Small Caps
 </span>
 </td>
 
-<td>3.63</td>
-<td>0.59</td>
+<td>3.56</td>
+<td>0.58</td>
 <td>17.74%</td>
 <td>6.65%</td>
 
@@ -1062,11 +1002,71 @@ Small Caps
 
 <td>
 <span style="font-size:15px;font-weight:700;color:#22c55e">
-75.8%
+76.23%
 </span>
 </td>
 
 <td>R$ 32.4</td>
+
+<td style="text-align:center;" aria-label="Risco: Baixo">
+<span style="font-size:18px;display:inline-block;" title="Baixo">
+🟢
+</span>
+</td>
+
+</tr>
+
+<tr onclick="window.location='acoes/PETR4.html'"
+    tabindex="0"
+    onkeypress="if(event.key==='Enter') window.location='acoes/PETR4.html'"
+    aria-label="Ver análise de PETROBRAS ED (PETR4)"
+    data-setor="Energia"
+    data-categoria="Blue Chips"
+    data-score="100"
+    data-variacao="-5.314123740886374">
+
+<td>
+<span style="color:#cbd5e1;font-size:12px">#7 </span>
+<div style="display:flex;align-items:center;gap:8px">
+<img src="logos/PETR4.png" loading="lazy"
+     alt="Logo PETROBRAS ED"
+     loading="lazy"
+     onerror="this.onerror=null;this.src='logos/default.svg';"
+     style="width:20px;height:20px;object-fit:contain">
+<a class="ticker" href="acoes/PETR4.html" aria-label="Ver análise completa de PETROBRAS ED">
+PETR4
+</a>
+</div>
+<span class="empresa">PETROBRAS ED <span style="background:#22c55e20;color:#22c55e;padding:2px 8px;border-radius:6px;font-size:11px;margin-left:6px;">ALTO DY</span></span>
+</td>
+
+<td>Energia</td>
+
+<td>
+<span class="badge" style="
+background:#3b82f620;
+color:#3b82f6;
+border:1px solid #3b82f6">
+Blue Chips
+</span>
+</td>
+
+<td>3.57</td>
+<td>1.02</td>
+<td>30.24%</td>
+<td>9.42%</td>
+
+<td style="font-weight:600;color:#22c55e">
+100
+</td>
+
+<td>
+<span style="font-size:15px;font-weight:700;color:#22c55e">
+76.18%
+</span>
+</td>
+
+<td>R$ 168.3</td>
 
 <td style="text-align:center;" aria-label="Risco: Baixo">
 <span style="font-size:18px;display:inline-block;" title="Baixo">
@@ -1083,7 +1083,7 @@ Small Caps
     data-setor="Imobiliário"
     data-categoria="Small Caps"
     data-score="70"
-    data-variacao="-11.349689774278307">
+    data-variacao="-12.883437960816128">
 
 <td>
 <span style="color:#cbd5e1;font-size:12px">#8 </span>
@@ -1111,7 +1111,7 @@ Small Caps
 </span>
 </td>
 
-<td>3.66</td>
+<td>3.59</td>
 <td>0.16</td>
 <td>19.04%</td>
 <td>3.34%</td>
@@ -1122,7 +1122,7 @@ Small Caps
 
 <td>
 <span style="font-size:15px;font-weight:700;color:#22c55e">
-75.61%
+76.03%
 </span>
 </td>
 
@@ -1143,7 +1143,7 @@ Small Caps
     data-setor="Serviços Financeiros"
     data-categoria="Mid Caps"
     data-score="100"
-    data-variacao="-13.336117929605951">
+    data-variacao="-12.467641173424452">
 
 <td>
 <span style="color:#cbd5e1;font-size:12px">#9 </span>
@@ -1171,8 +1171,8 @@ Mid Caps
 </span>
 </td>
 
-<td>3.72</td>
-<td>0.59</td>
+<td>3.75</td>
+<td>0.6</td>
 <td>16.04%</td>
 <td>6.55%</td>
 
@@ -1182,7 +1182,7 @@ Mid Caps
 
 <td>
 <span style="font-size:15px;font-weight:700;color:#22c55e">
-75.22%
+74.97%
 </span>
 </td>
 
@@ -1202,8 +1202,8 @@ Mid Caps
     aria-label="Ver análise de PINE (PINE4)"
     data-setor="Serviços Financeiros"
     data-categoria="Small Caps"
-    data-score="85"
-    data-variacao="-13.043481727767606">
+    data-score="60"
+    data-variacao="-10.869566777495423">
 
 <td>
 <span style="color:#cbd5e1;font-size:12px">#10 </span>
@@ -1231,82 +1231,22 @@ Small Caps
 </span>
 </td>
 
-<td>3.92</td>
-<td>1.47</td>
+<td>3.9</td>
+<td>1.5</td>
 <td>41.98%</td>
 <td>6.88%</td>
 
-<td style="font-weight:600;color:#22c55e">
-85
+<td style="font-weight:600;color:#eab308">
+60
 </td>
 
 <td>
 <span style="font-size:15px;font-weight:700;color:#22c55e">
-73.84%
+73.97%
 </span>
 </td>
 
-<td>R$ 39.75</td>
-
-<td style="text-align:center;" aria-label="Risco: Baixo">
-<span style="font-size:18px;display:inline-block;" title="Baixo">
-🟢
-</span>
-</td>
-
-</tr>
-
-<tr onclick="window.location='acoes/PETR3.html'"
-    tabindex="0"
-    onkeypress="if(event.key==='Enter') window.location='acoes/PETR3.html'"
-    aria-label="Ver análise de PETROBRAS ED (PETR3)"
-    data-setor="Energia"
-    data-categoria="Blue Chips"
-    data-score="100"
-    data-variacao="-4.976207250136511">
-
-<td>
-<span style="color:#cbd5e1;font-size:12px">#11 </span>
-<div style="display:flex;align-items:center;gap:8px">
-<img src="logos/PETR3.png" loading="lazy"
-     alt="Logo PETROBRAS ED"
-     loading="lazy"
-     onerror="this.onerror=null;this.src='logos/default.svg';"
-     style="width:20px;height:20px;object-fit:contain">
-<a class="ticker" href="acoes/PETR3.html" aria-label="Ver análise completa de PETROBRAS ED">
-PETR3
-</a>
-</div>
-<span class="empresa">PETROBRAS ED <span style="background:#22c55e20;color:#22c55e;padding:2px 8px;border-radius:6px;font-size:11px;margin-left:6px;">ALTO DY</span></span>
-</td>
-
-<td>Energia</td>
-
-<td>
-<span class="badge" style="
-background:#3b82f620;
-color:#3b82f6;
-border:1px solid #3b82f6">
-Blue Chips
-</span>
-</td>
-
-<td>3.99</td>
-<td>1.12</td>
-<td>30.24%</td>
-<td>8.34%</td>
-
-<td style="font-weight:600;color:#22c55e">
-100
-</td>
-
-<td>
-<span style="font-size:15px;font-weight:700;color:#22c55e">
-73.41%
-</span>
-</td>
-
-<td>R$ 165.15</td>
+<td>R$ 40.95</td>
 
 <td style="text-align:center;" aria-label="Risco: Baixo">
 <span style="font-size:18px;display:inline-block;" title="Baixo">
@@ -1323,10 +1263,10 @@ Blue Chips
     data-setor="Imobiliário"
     data-categoria="Small Caps"
     data-score="85"
-    data-variacao="-46.46234093430729">
+    data-variacao="-44.37561322626559">
 
 <td>
-<span style="color:#cbd5e1;font-size:12px">#12 </span>
+<span style="color:#cbd5e1;font-size:12px">#11 </span>
 <div style="display:flex;align-items:center;gap:8px">
 <img src="logos/TEND3.png" loading="lazy"
      alt="Logo TENDA"
@@ -1351,8 +1291,8 @@ Small Caps
 </span>
 </td>
 
-<td>4.09</td>
-<td>1.32</td>
+<td>4.0</td>
+<td>1.37</td>
 <td>36.36%</td>
 <td>8.9%</td>
 
@@ -1362,11 +1302,11 @@ Small Caps
 
 <td>
 <span style="font-size:15px;font-weight:700;color:#22c55e">
-72.7%
+73.36%
 </span>
 </td>
 
-<td>R$ 60.15</td>
+<td>R$ 64.05</td>
 
 <td style="text-align:center;" aria-label="Risco: Baixo">
 <span style="font-size:18px;display:inline-block;" title="Baixo">
@@ -1376,28 +1316,88 @@ Small Caps
 
 </tr>
 
-<tr onclick="window.location='acoes/MOVI3.html'"
+<tr onclick="window.location='acoes/PETR3.html'"
     tabindex="0"
-    onkeypress="if(event.key==='Enter') window.location='acoes/MOVI3.html'"
-    aria-label="Ver análise de MOVIDA (MOVI3)"
+    onkeypress="if(event.key==='Enter') window.location='acoes/PETR3.html'"
+    aria-label="Ver análise de PETROBRAS ED (PETR3)"
+    data-setor="Energia"
+    data-categoria="Blue Chips"
+    data-score="100"
+    data-variacao="-2.4015590243090794">
+
+<td>
+<span style="color:#cbd5e1;font-size:12px">#12 </span>
+<div style="display:flex;align-items:center;gap:8px">
+<img src="logos/PETR3.png" loading="lazy"
+     alt="Logo PETROBRAS ED"
+     loading="lazy"
+     onerror="this.onerror=null;this.src='logos/default.svg';"
+     style="width:20px;height:20px;object-fit:contain">
+<a class="ticker" href="acoes/PETR3.html" aria-label="Ver análise completa de PETROBRAS ED">
+PETR3
+</a>
+</div>
+<span class="empresa">PETROBRAS ED <span style="background:#22c55e20;color:#22c55e;padding:2px 8px;border-radius:6px;font-size:11px;margin-left:6px;">ALTO DY</span></span>
+</td>
+
+<td>Energia</td>
+
+<td>
+<span class="badge" style="
+background:#3b82f620;
+color:#3b82f6;
+border:1px solid #3b82f6">
+Blue Chips
+</span>
+</td>
+
+<td>4.02</td>
+<td>1.15</td>
+<td>30.24%</td>
+<td>8.34%</td>
+
+<td style="font-weight:600;color:#22c55e">
+100
+</td>
+
+<td>
+<span style="font-size:15px;font-weight:700;color:#22c55e">
+73.2%
+</span>
+</td>
+
+<td>R$ 168.3</td>
+
+<td style="text-align:center;" aria-label="Risco: Baixo">
+<span style="font-size:18px;display:inline-block;" title="Baixo">
+🟢
+</span>
+</td>
+
+</tr>
+
+<tr onclick="window.location='acoes/EUCA4.html'"
+    tabindex="0"
+    onkeypress="if(event.key==='Enter') window.location='acoes/EUCA4.html'"
+    aria-label="Ver análise de EUCATEX (EUCA4)"
     data-setor="Indústria"
     data-categoria="Small Caps"
-    data-score="65"
-    data-variacao="-55.06574009550609">
+    data-score="50"
+    data-variacao="-13.710453147984648">
 
 <td>
 <span style="color:#cbd5e1;font-size:12px">#13 </span>
 <div style="display:flex;align-items:center;gap:8px">
-<img src="logos/MOVI3.png" loading="lazy"
-     alt="Logo MOVIDA"
+<img src="logos/EUCA4.png" loading="lazy"
+     alt="Logo EUCATEX"
      loading="lazy"
      onerror="this.onerror=null;this.src='logos/default.svg';"
      style="width:20px;height:20px;object-fit:contain">
-<a class="ticker" href="acoes/MOVI3.html" aria-label="Ver análise completa de MOVIDA">
-MOVI3
+<a class="ticker" href="acoes/EUCA4.html" aria-label="Ver análise completa de EUCATEX">
+EUCA4
 </a>
 </div>
-<span class="empresa">MOVIDA <span style="background:#22c55e20;color:#22c55e;padding:2px 8px;border-radius:6px;font-size:11px;margin-left:6px;">ALTO DY</span></span>
+<span class="empresa">EUCATEX </span>
 </td>
 
 <td>Indústria</td>
@@ -1411,22 +1411,22 @@ Small Caps
 </span>
 </td>
 
-<td>4.15</td>
-<td>0.59</td>
-<td>14.75%</td>
-<td>12.63%</td>
+<td>4.2</td>
+<td>0.54</td>
+<td>13.33%</td>
+<td>3.04%</td>
 
 <td style="font-weight:600;color:#eab308">
-65
+50
 </td>
 
 <td>
 <span style="font-size:15px;font-weight:700;color:#22c55e">
-72.33%
+72.03%
 </span>
 </td>
 
-<td>R$ 21.0</td>
+<td>R$ 64.35</td>
 
 <td style="text-align:center;" aria-label="Risco: Baixo">
 <span style="font-size:18px;display:inline-block;" title="Baixo">
@@ -1443,7 +1443,7 @@ Small Caps
     data-setor="Indústria"
     data-categoria="Small Caps"
     data-score="50"
-    data-variacao="-13.488370318745456">
+    data-variacao="-15.11627906976744">
 
 <td>
 <span style="color:#cbd5e1;font-size:12px">#14 </span>
@@ -1471,8 +1471,8 @@ Small Caps
 </span>
 </td>
 
-<td>4.44</td>
-<td>0.55</td>
+<td>4.25</td>
+<td>0.54</td>
 <td>13.33%</td>
 <td>2.74%</td>
 
@@ -1482,11 +1482,11 @@ Small Caps
 
 <td>
 <span style="font-size:15px;font-weight:700;color:#22c55e">
-70.41%
+71.64%
 </span>
 </td>
 
-<td>R$ 62.85</td>
+<td>R$ 64.35</td>
 
 <td style="text-align:center;" aria-label="Risco: Baixo">
 <span style="font-size:18px;display:inline-block;" title="Baixo">
@@ -1496,28 +1496,28 @@ Small Caps
 
 </tr>
 
-<tr onclick="window.location='acoes/EUCA4.html'"
+<tr onclick="window.location='acoes/MOVI3.html'"
     tabindex="0"
-    onkeypress="if(event.key==='Enter') window.location='acoes/EUCA4.html'"
-    aria-label="Ver análise de EUCATEX (EUCA4)"
+    onkeypress="if(event.key==='Enter') window.location='acoes/MOVI3.html'"
+    aria-label="Ver análise de MOVIDA (MOVI3)"
     data-setor="Indústria"
     data-categoria="Small Caps"
-    data-score="50"
-    data-variacao="-11.697030022361513">
+    data-score="65"
+    data-variacao="-52.90023195010978">
 
 <td>
 <span style="color:#cbd5e1;font-size:12px">#15 </span>
 <div style="display:flex;align-items:center;gap:8px">
-<img src="logos/EUCA4.png" loading="lazy"
-     alt="Logo EUCATEX"
+<img src="logos/MOVI3.png" loading="lazy"
+     alt="Logo MOVIDA"
      loading="lazy"
      onerror="this.onerror=null;this.src='logos/default.svg';"
      style="width:20px;height:20px;object-fit:contain">
-<a class="ticker" href="acoes/EUCA4.html" aria-label="Ver análise completa de EUCATEX">
-EUCA4
+<a class="ticker" href="acoes/MOVI3.html" aria-label="Ver análise completa de MOVIDA">
+MOVI3
 </a>
 </div>
-<span class="empresa">EUCATEX </span>
+<span class="empresa">MOVIDA <span style="background:#22c55e20;color:#22c55e;padding:2px 8px;border-radius:6px;font-size:11px;margin-left:6px;">ALTO DY</span></span>
 </td>
 
 <td>Indústria</td>
@@ -1531,22 +1531,82 @@ Small Caps
 </span>
 </td>
 
-<td>4.45</td>
-<td>0.55</td>
-<td>13.33%</td>
-<td>3.04%</td>
+<td>4.35</td>
+<td>0.62</td>
+<td>14.75%</td>
+<td>12.63%</td>
 
 <td style="font-weight:600;color:#eab308">
-50
+65
 </td>
 
 <td>
 <span style="font-size:15px;font-weight:700;color:#22c55e">
-70.34%
+71.0%
 </span>
 </td>
 
-<td>R$ 62.1</td>
+<td>R$ 21.0</td>
+
+<td style="text-align:center;" aria-label="Risco: Baixo">
+<span style="font-size:18px;display:inline-block;" title="Baixo">
+🟢
+</span>
+</td>
+
+</tr>
+
+<tr onclick="window.location='acoes/RECV3.html'"
+    tabindex="0"
+    onkeypress="if(event.key==='Enter') window.location='acoes/RECV3.html'"
+    aria-label="Ver análise de PETRORECSA (RECV3)"
+    data-setor="Energia"
+    data-categoria="Small Caps"
+    data-score="65"
+    data-variacao="-23.333336865460325">
+
+<td>
+<span style="color:#cbd5e1;font-size:12px">#16 </span>
+<div style="display:flex;align-items:center;gap:8px">
+<img src="logos/RECV3.png" loading="lazy"
+     alt="Logo PETRORECSA"
+     loading="lazy"
+     onerror="this.onerror=null;this.src='logos/default.svg';"
+     style="width:20px;height:20px;object-fit:contain">
+<a class="ticker" href="acoes/RECV3.html" aria-label="Ver análise completa de PETRORECSA">
+RECV3
+</a>
+</div>
+<span class="empresa">PETRORECSA </span>
+</td>
+
+<td>Energia</td>
+
+<td>
+<span class="badge" style="
+background:#facc1520;
+color:#facc15;
+border:1px solid #facc15">
+Small Caps
+</span>
+</td>
+
+<td>4.62</td>
+<td>0.64</td>
+<td>13.65%</td>
+<td>7.26%</td>
+
+<td style="font-weight:600;color:#eab308">
+65
+</td>
+
+<td>
+<span style="font-size:15px;font-weight:700;color:#22c55e">
+69.19%
+</span>
+</td>
+
+<td>R$ 31.35</td>
 
 <td style="text-align:center;" aria-label="Risco: Baixo">
 <span style="font-size:18px;display:inline-block;" title="Baixo">
@@ -1563,10 +1623,10 @@ Small Caps
     data-setor="Imobiliário"
     data-categoria="Small Caps"
     data-score="65"
-    data-variacao="-33.333335636894454">
+    data-variacao="-32.17391646877349">
 
 <td>
-<span style="color:#cbd5e1;font-size:12px">#16 </span>
+<span style="color:#cbd5e1;font-size:12px">#17 </span>
 <div style="display:flex;align-items:center;gap:8px">
 <img src="logos/TRIS3.png" loading="lazy"
      alt="Logo TRISUL"
@@ -1591,8 +1651,8 @@ Small Caps
 </span>
 </td>
 
-<td>4.55</td>
-<td>0.68</td>
+<td>4.63</td>
+<td>0.7</td>
 <td>11.55%</td>
 <td>9.31%</td>
 
@@ -1602,71 +1662,11 @@ Small Caps
 
 <td>
 <span style="font-size:15px;font-weight:700;color:#22c55e">
-69.64%
+69.11%
 </span>
 </td>
 
 <td>R$ 15.15</td>
-
-<td style="text-align:center;" aria-label="Risco: Baixo">
-<span style="font-size:18px;display:inline-block;" title="Baixo">
-🟢
-</span>
-</td>
-
-</tr>
-
-<tr onclick="window.location='acoes/BMGB4.html'"
-    tabindex="0"
-    onkeypress="if(event.key==='Enter') window.location='acoes/BMGB4.html'"
-    aria-label="Ver análise de BANCO BMG (BMGB4)"
-    data-setor="Serviços Financeiros"
-    data-categoria="Small Caps"
-    data-score="65"
-    data-variacao="-7.474745450828839">
-
-<td>
-<span style="color:#cbd5e1;font-size:12px">#17 </span>
-<div style="display:flex;align-items:center;gap:8px">
-<img src="logos/BMGB4.png" loading="lazy"
-     alt="Logo BANCO BMG"
-     loading="lazy"
-     onerror="this.onerror=null;this.src='logos/default.svg';"
-     style="width:20px;height:20px;object-fit:contain">
-<a class="ticker" href="acoes/BMGB4.html" aria-label="Ver análise completa de BANCO BMG">
-BMGB4
-</a>
-</div>
-<span class="empresa">BANCO BMG <span style="background:#22c55e20;color:#22c55e;padding:2px 8px;border-radius:6px;font-size:11px;margin-left:6px;">ALTO DY</span></span>
-</td>
-
-<td>Serviços Financeiros</td>
-
-<td>
-<span class="badge" style="
-background:#facc1520;
-color:#facc15;
-border:1px solid #facc15">
-Small Caps
-</span>
-</td>
-
-<td>4.58</td>
-<td>0.67</td>
-<td>13.83%</td>
-<td>9.73%</td>
-
-<td style="font-weight:600;color:#eab308">
-65
-</td>
-
-<td>
-<span style="font-size:15px;font-weight:700;color:#22c55e">
-69.47%
-</span>
-</td>
-
-<td>R$ 15.0</td>
 
 <td style="text-align:center;" aria-label="Risco: Baixo">
 <span style="font-size:18px;display:inline-block;" title="Baixo">
@@ -1683,7 +1683,7 @@ Small Caps
     data-setor="Serviços Financeiros"
     data-categoria="Small Caps"
     data-score="50"
-    data-variacao="-14.148935932765552">
+    data-variacao="-12.765955935780788">
 
 <td>
 <span style="color:#cbd5e1;font-size:12px">#18 </span>
@@ -1711,8 +1711,8 @@ Small Caps
 </span>
 </td>
 
-<td>4.64</td>
-<td>0.57</td>
+<td>4.71</td>
+<td>0.58</td>
 <td>12.95%</td>
 <td>4.23%</td>
 
@@ -1722,71 +1722,11 @@ Small Caps
 
 <td>
 <span style="font-size:15px;font-weight:700;color:#22c55e">
-69.08%
+68.58%
 </span>
 </td>
 
 <td>R$ 52.2</td>
-
-<td style="text-align:center;" aria-label="Risco: Baixo">
-<span style="font-size:18px;display:inline-block;" title="Baixo">
-🟢
-</span>
-</td>
-
-</tr>
-
-<tr onclick="window.location='acoes/RECV3.html'"
-    tabindex="0"
-    onkeypress="if(event.key==='Enter') window.location='acoes/RECV3.html'"
-    aria-label="Ver análise de PETRORECSA (RECV3)"
-    data-setor="Energia"
-    data-categoria="Small Caps"
-    data-score="65"
-    data-variacao="-25.47619000764302">
-
-<td>
-<span style="color:#cbd5e1;font-size:12px">#19 </span>
-<div style="display:flex;align-items:center;gap:8px">
-<img src="logos/RECV3.png" loading="lazy"
-     alt="Logo PETRORECSA"
-     loading="lazy"
-     onerror="this.onerror=null;this.src='logos/default.svg';"
-     style="width:20px;height:20px;object-fit:contain">
-<a class="ticker" href="acoes/RECV3.html" aria-label="Ver análise completa de PETRORECSA">
-RECV3
-</a>
-</div>
-<span class="empresa">PETRORECSA </span>
-</td>
-
-<td>Energia</td>
-
-<td>
-<span class="badge" style="
-background:#facc1520;
-color:#facc15;
-border:1px solid #facc15">
-Small Caps
-</span>
-</td>
-
-<td>4.7</td>
-<td>0.62</td>
-<td>13.65%</td>
-<td>7.26%</td>
-
-<td style="font-weight:600;color:#eab308">
-65
-</td>
-
-<td>
-<span style="font-size:15px;font-weight:700;color:#22c55e">
-68.7%
-</span>
-</td>
-
-<td>R$ 30.0</td>
 
 <td style="text-align:center;" aria-label="Risco: Baixo">
 <span style="font-size:18px;display:inline-block;" title="Baixo">
@@ -1806,7 +1746,7 @@ Small Caps
     data-variacao="0.0">
 
 <td>
-<span style="color:#cbd5e1;font-size:12px">#20 </span>
+<span style="color:#cbd5e1;font-size:12px">#19 </span>
 <div style="display:flex;align-items:center;gap:8px">
 <img src="logos/COCE5.png" loading="lazy"
      alt="Logo COELCE A"
@@ -1831,7 +1771,7 @@ Small Caps
 </span>
 </td>
 
-<td>4.73</td>
+<td>4.77</td>
 <td>0.45</td>
 <td>12.23%</td>
 <td>4.9%</td>
@@ -1842,7 +1782,7 @@ Small Caps
 
 <td>
 <span style="font-size:15px;font-weight:700;color:#22c55e">
-68.49%
+68.21%
 </span>
 </td>
 
@@ -1856,31 +1796,31 @@ Small Caps
 
 </tr>
 
-<tr onclick="window.location='acoes/ANIM3.html'"
+<tr onclick="window.location='acoes/BMGB4.html'"
     tabindex="0"
-    onkeypress="if(event.key==='Enter') window.location='acoes/ANIM3.html'"
-    aria-label="Ver análise de ANIMA (ANIM3)"
-    data-setor="Consumo Defensivo"
+    onkeypress="if(event.key==='Enter') window.location='acoes/BMGB4.html'"
+    aria-label="Ver análise de BANCO BMG (BMGB4)"
+    data-setor="Serviços Financeiros"
     data-categoria="Small Caps"
-    data-score="50"
-    data-variacao="0.0">
+    data-score="65"
+    data-variacao="-2.6262554063221097">
 
 <td>
-<span style="color:#cbd5e1;font-size:12px">#21 </span>
+<span style="color:#cbd5e1;font-size:12px">#20 </span>
 <div style="display:flex;align-items:center;gap:8px">
-<img src="logos/ANIM3.png" loading="lazy"
-     alt="Logo ANIMA"
+<img src="logos/BMGB4.png" loading="lazy"
+     alt="Logo BANCO BMG"
      loading="lazy"
      onerror="this.onerror=null;this.src='logos/default.svg';"
      style="width:20px;height:20px;object-fit:contain">
-<a class="ticker" href="acoes/ANIM3.html" aria-label="Ver análise completa de ANIMA">
-ANIM3
+<a class="ticker" href="acoes/BMGB4.html" aria-label="Ver análise completa de BANCO BMG">
+BMGB4
 </a>
 </div>
-<span class="empresa">ANIMA </span>
+<span class="empresa">BANCO BMG <span style="background:#22c55e20;color:#22c55e;padding:2px 8px;border-radius:6px;font-size:11px;margin-left:6px;">ALTO DY</span></span>
 </td>
 
-<td>Consumo Defensivo</td>
+<td>Serviços Financeiros</td>
 
 <td>
 <span class="badge" style="
@@ -1891,26 +1831,26 @@ Small Caps
 </span>
 </td>
 
-<td>5.15</td>
-<td>0.42</td>
-<td>11.32%</td>
-<td>2.8%</td>
+<td>4.82</td>
+<td>0.71</td>
+<td>13.83%</td>
+<td>9.73%</td>
 
 <td style="font-weight:600;color:#eab308">
-50
+65
 </td>
 
 <td>
 <span style="font-size:15px;font-weight:700;color:#22c55e">
-65.68%
+67.87%
 </span>
 </td>
 
-<td>R$ 8.1</td>
+<td>R$ 15.0</td>
 
-<td style="text-align:center;" aria-label="Risco: Médio">
-<span style="font-size:18px;display:inline-block;" title="Médio">
-🟡
+<td style="text-align:center;" aria-label="Risco: Baixo">
+<span style="font-size:18px;display:inline-block;" title="Baixo">
+🟢
 </span>
 </td>
 
@@ -1923,10 +1863,10 @@ Small Caps
     data-setor="Consumo Defensivo"
     data-categoria="Small Caps"
     data-score="70"
-    data-variacao="-13.946581784933135">
+    data-variacao="-15.207709990177436">
 
 <td>
-<span style="color:#cbd5e1;font-size:12px">#22 </span>
+<span style="color:#cbd5e1;font-size:12px">#21 </span>
 <div style="display:flex;align-items:center;gap:8px">
 <img src="logos/SEER3.png" loading="lazy"
      alt="Logo SER EDUCA"
@@ -1951,8 +1891,8 @@ Small Caps
 </span>
 </td>
 
-<td>5.18</td>
-<td>0.98</td>
+<td>4.99</td>
+<td>0.97</td>
 <td>20.68%</td>
 <td>3.5%</td>
 
@@ -1962,11 +1902,71 @@ Small Caps
 
 <td>
 <span style="font-size:15px;font-weight:700;color:#22c55e">
-65.48%
+66.72%
 </span>
 </td>
 
-<td>R$ 33.6</td>
+<td>R$ 34.35</td>
+
+<td style="text-align:center;" aria-label="Risco: Baixo">
+<span style="font-size:18px;display:inline-block;" title="Baixo">
+🟢
+</span>
+</td>
+
+</tr>
+
+<tr onclick="window.location='acoes/BMEB3.html'"
+    tabindex="0"
+    onkeypress="if(event.key==='Enter') window.location='acoes/BMEB3.html'"
+    aria-label="Ver análise de MERCANTIL (BMEB3)"
+    data-setor="Serviços Financeiros"
+    data-categoria="Small Caps"
+    data-score="60"
+    data-variacao="-43.30526840570725">
+
+<td>
+<span style="color:#cbd5e1;font-size:12px">#22 </span>
+<div style="display:flex;align-items:center;gap:8px">
+<img src="logos/BMEB3.png" loading="lazy"
+     alt="Logo MERCANTIL"
+     loading="lazy"
+     onerror="this.onerror=null;this.src='logos/default.svg';"
+     style="width:20px;height:20px;object-fit:contain">
+<a class="ticker" href="acoes/BMEB3.html" aria-label="Ver análise completa de MERCANTIL">
+BMEB3
+</a>
+</div>
+<span class="empresa">MERCANTIL </span>
+</td>
+
+<td>Serviços Financeiros</td>
+
+<td>
+<span class="badge" style="
+background:#facc1520;
+color:#facc15;
+border:1px solid #facc15">
+Small Caps
+</span>
+</td>
+
+<td>5.11</td>
+<td>1.54</td>
+<td>30.65%</td>
+<td>7.51%</td>
+
+<td style="font-weight:600;color:#eab308">
+60
+</td>
+
+<td>
+<span style="font-size:15px;font-weight:700;color:#22c55e">
+65.93%
+</span>
+</td>
+
+<td>R$ 122.55</td>
 
 <td style="text-align:center;" aria-label="Risco: Baixo">
 <span style="font-size:18px;display:inline-block;" title="Baixo">
@@ -2011,7 +2011,7 @@ Small Caps
 </span>
 </td>
 
-<td>5.19</td>
+<td>5.17</td>
 <td>0.53</td>
 <td>10.66%</td>
 <td>2.32%</td>
@@ -2022,7 +2022,7 @@ Small Caps
 
 <td>
 <span style="font-size:15px;font-weight:700;color:#22c55e">
-65.4%
+65.56%
 </span>
 </td>
 
@@ -2036,28 +2036,28 @@ Small Caps
 
 </tr>
 
-<tr onclick="window.location='acoes/BMEB3.html'"
+<tr onclick="window.location='acoes/WIZC3.html'"
     tabindex="0"
-    onkeypress="if(event.key==='Enter') window.location='acoes/BMEB3.html'"
-    aria-label="Ver análise de MERCANTIL (BMEB3)"
+    onkeypress="if(event.key==='Enter') window.location='acoes/WIZC3.html'"
+    aria-label="Ver análise de WIZ CO (WIZC3)"
     data-setor="Serviços Financeiros"
     data-categoria="Small Caps"
-    data-score="60"
-    data-variacao="-43.03367584107238">
+    data-score="85"
+    data-variacao="-33.74612637454837">
 
 <td>
 <span style="color:#cbd5e1;font-size:12px">#24 </span>
 <div style="display:flex;align-items:center;gap:8px">
-<img src="logos/BMEB3.png" loading="lazy"
-     alt="Logo MERCANTIL"
+<img src="logos/WIZC3.png" loading="lazy"
+     alt="Logo WIZ CO"
      loading="lazy"
      onerror="this.onerror=null;this.src='logos/default.svg';"
      style="width:20px;height:20px;object-fit:contain">
-<a class="ticker" href="acoes/BMEB3.html" aria-label="Ver análise completa de MERCANTIL">
-BMEB3
+<a class="ticker" href="acoes/WIZC3.html" aria-label="Ver análise completa de WIZ CO">
+WIZC3
 </a>
 </div>
-<span class="empresa">MERCANTIL </span>
+<span class="empresa">WIZ CO <span style="background:#22c55e20;color:#22c55e;padding:2px 8px;border-radius:6px;font-size:11px;margin-left:6px;">ALTO DY</span></span>
 </td>
 
 <td>Serviços Financeiros</td>
@@ -2071,82 +2071,22 @@ Small Caps
 </span>
 </td>
 
-<td>5.26</td>
-<td>1.55</td>
-<td>30.65%</td>
-<td>7.51%</td>
-
-<td style="font-weight:600;color:#eab308">
-60
-</td>
-
-<td>
-<span style="font-size:15px;font-weight:700;color:#22c55e">
-64.95%
-</span>
-</td>
-
-<td>R$ 119.7</td>
-
-<td style="text-align:center;" aria-label="Risco: Baixo">
-<span style="font-size:18px;display:inline-block;" title="Baixo">
-🟢
-</span>
-</td>
-
-</tr>
-
-<tr onclick="window.location='acoes/VBBR3.html'"
-    tabindex="0"
-    onkeypress="if(event.key==='Enter') window.location='acoes/VBBR3.html'"
-    aria-label="Ver análise de VIBRA (VBBR3)"
-    data-setor="Consumo Cíclico"
-    data-categoria="Mid Caps"
-    data-score="75"
-    data-variacao="0.0">
-
-<td>
-<span style="color:#cbd5e1;font-size:12px">#25 </span>
-<div style="display:flex;align-items:center;gap:8px">
-<img src="logos/VBBR3.png" loading="lazy"
-     alt="Logo VIBRA"
-     loading="lazy"
-     onerror="this.onerror=null;this.src='logos/default.svg';"
-     style="width:20px;height:20px;object-fit:contain">
-<a class="ticker" href="acoes/VBBR3.html" aria-label="Ver análise completa de VIBRA">
-VBBR3
-</a>
-</div>
-<span class="empresa">VIBRA </span>
-</td>
-
-<td>Consumo Cíclico</td>
-
-<td>
-<span class="badge" style="
-background:#22c55e20;
-color:#22c55e;
-border:1px solid #22c55e">
-Mid Caps
-</span>
-</td>
-
-<td>5.36</td>
-<td>1.52</td>
-<td>30.36%</td>
-<td>6.13%</td>
+<td>5.22</td>
+<td>1.29</td>
+<td>23.68%</td>
+<td>16.96%</td>
 
 <td style="font-weight:600;color:#22c55e">
-75
+85
 </td>
 
 <td>
 <span style="font-size:15px;font-weight:700;color:#22c55e">
-64.24%
+65.2%
 </span>
 </td>
 
-<td>R$ 90.15</td>
+<td>R$ 18.45</td>
 
 <td style="text-align:center;" aria-label="Risco: Baixo">
 <span style="font-size:18px;display:inline-block;" title="Baixo">
@@ -2163,10 +2103,10 @@ Mid Caps
     data-setor="Indústria"
     data-categoria="Small Caps"
     data-score="50"
-    data-variacao="-27.337443562576063">
+    data-variacao="-28.76126983253352">
 
 <td>
-<span style="color:#cbd5e1;font-size:12px">#26 </span>
+<span style="color:#cbd5e1;font-size:12px">#25 </span>
 <div style="display:flex;align-items:center;gap:8px">
 <img src="logos/VLID3.png" loading="lazy"
      alt="Logo VALID"
@@ -2191,8 +2131,8 @@ Small Caps
 </span>
 </td>
 
-<td>5.37</td>
-<td>0.7</td>
+<td>5.27</td>
+<td>0.69</td>
 <td>13.11%</td>
 <td>3.53%</td>
 
@@ -2202,191 +2142,11 @@ Small Caps
 
 <td>
 <span style="font-size:15px;font-weight:700;color:#22c55e">
-64.19%
+64.89%
 </span>
 </td>
 
 <td>R$ 42.75</td>
-
-<td style="text-align:center;" aria-label="Risco: Baixo">
-<span style="font-size:18px;display:inline-block;" title="Baixo">
-🟢
-</span>
-</td>
-
-</tr>
-
-<tr onclick="window.location='acoes/ABCB4.html'"
-    tabindex="0"
-    onkeypress="if(event.key==='Enter') window.location='acoes/ABCB4.html'"
-    aria-label="Ver análise de ABC BRASIL (ABCB4)"
-    data-setor="Serviços Financeiros"
-    data-categoria="Small Caps"
-    data-score="65"
-    data-variacao="-14.169138815083675">
-
-<td>
-<span style="color:#cbd5e1;font-size:12px">#27 </span>
-<div style="display:flex;align-items:center;gap:8px">
-<img src="logos/ABCB4.png" loading="lazy"
-     alt="Logo ABC BRASIL"
-     loading="lazy"
-     onerror="this.onerror=null;this.src='logos/default.svg';"
-     style="width:20px;height:20px;object-fit:contain">
-<a class="ticker" href="acoes/ABCB4.html" aria-label="Ver análise completa de ABC BRASIL">
-ABCB4
-</a>
-</div>
-<span class="empresa">ABC BRASIL <span style="background:#22c55e20;color:#22c55e;padding:2px 8px;border-radius:6px;font-size:11px;margin-left:6px;">ALTO DY</span></span>
-</td>
-
-<td>Serviços Financeiros</td>
-
-<td>
-<span class="badge" style="
-background:#facc1520;
-color:#facc15;
-border:1px solid #facc15">
-Small Caps
-</span>
-</td>
-
-<td>5.5</td>
-<td>0.79</td>
-<td>14.74%</td>
-<td>10.1%</td>
-
-<td style="font-weight:600;color:#eab308">
-65
-</td>
-
-<td>
-<span style="font-size:15px;font-weight:700;color:#22c55e">
-63.36%
-</span>
-</td>
-
-<td>R$ 63.15</td>
-
-<td style="text-align:center;" aria-label="Risco: Baixo">
-<span style="font-size:18px;display:inline-block;" title="Baixo">
-🟢
-</span>
-</td>
-
-</tr>
-
-<tr onclick="window.location='acoes/OFSA3.html'"
-    tabindex="0"
-    onkeypress="if(event.key==='Enter') window.location='acoes/OFSA3.html'"
-    aria-label="Ver análise de OUROFINO S/A (OFSA3)"
-    data-setor="Saúde"
-    data-categoria="Small Caps"
-    data-score="60"
-    data-variacao="-2.326463459105593">
-
-<td>
-<span style="color:#cbd5e1;font-size:12px">#28 </span>
-<div style="display:flex;align-items:center;gap:8px">
-<img src="logos/OFSA3.png" loading="lazy"
-     alt="Logo OUROFINO S/A"
-     loading="lazy"
-     onerror="this.onerror=null;this.src='logos/default.svg';"
-     style="width:20px;height:20px;object-fit:contain">
-<a class="ticker" href="acoes/OFSA3.html" aria-label="Ver análise completa de OUROFINO S/A">
-OFSA3
-</a>
-</div>
-<span class="empresa">OUROFINO S/A </span>
-</td>
-
-<td>Saúde</td>
-
-<td>
-<span class="badge" style="
-background:#facc1520;
-color:#facc15;
-border:1px solid #facc15">
-Small Caps
-</span>
-</td>
-
-<td>5.59</td>
-<td>1.54</td>
-<td>30.68%</td>
-<td>5.04%</td>
-
-<td style="font-weight:600;color:#eab308">
-60
-</td>
-
-<td>
-<span style="font-size:15px;font-weight:700;color:#22c55e">
-62.72%
-</span>
-</td>
-
-<td>R$ 68.7</td>
-
-<td style="text-align:center;" aria-label="Risco: Baixo">
-<span style="font-size:18px;display:inline-block;" title="Baixo">
-🟢
-</span>
-</td>
-
-</tr>
-
-<tr onclick="window.location='acoes/GRND3.html'"
-    tabindex="0"
-    onkeypress="if(event.key==='Enter') window.location='acoes/GRND3.html'"
-    aria-label="Ver análise de GRENDENE (GRND3)"
-    data-setor="Consumo Cíclico"
-    data-categoria="Small Caps"
-    data-score="85"
-    data-variacao="0.0">
-
-<td>
-<span style="color:#cbd5e1;font-size:12px">#29 </span>
-<div style="display:flex;align-items:center;gap:8px">
-<img src="logos/GRND3.png" loading="lazy"
-     alt="Logo GRENDENE"
-     loading="lazy"
-     onerror="this.onerror=null;this.src='logos/default.svg';"
-     style="width:20px;height:20px;object-fit:contain">
-<a class="ticker" href="acoes/GRND3.html" aria-label="Ver análise completa de GRENDENE">
-GRND3
-</a>
-</div>
-<span class="empresa">GRENDENE </span>
-</td>
-
-<td>Consumo Cíclico</td>
-
-<td>
-<span class="badge" style="
-background:#facc1520;
-color:#facc15;
-border:1px solid #facc15">
-Small Caps
-</span>
-</td>
-
-<td>5.63</td>
-<td>0.96</td>
-<td>15.33%</td>
-<td>7.99%</td>
-
-<td style="font-weight:600;color:#22c55e">
-85
-</td>
-
-<td>
-<span style="font-size:15px;font-weight:700;color:#22c55e">
-62.47%
-</span>
-</td>
-
-<td>R$ 9.3</td>
 
 <td style="text-align:center;" aria-label="Risco: Baixo">
 <span style="font-size:18px;display:inline-block;" title="Baixo">
@@ -2406,7 +2166,7 @@ Small Caps
     data-variacao="0.0">
 
 <td>
-<span style="color:#cbd5e1;font-size:12px">#30 </span>
+<span style="color:#cbd5e1;font-size:12px">#26 </span>
 <div style="display:flex;align-items:center;gap:8px">
 <img src="logos/PGMN3.png" loading="lazy"
      alt="Logo PAGUE MENOS"
@@ -2431,8 +2191,8 @@ Small Caps
 </span>
 </td>
 
-<td>5.63</td>
-<td>0.57</td>
+<td>5.29</td>
+<td>0.55</td>
 <td>10.89%</td>
 <td>9.29%</td>
 
@@ -2442,11 +2202,191 @@ Small Caps
 
 <td>
 <span style="font-size:15px;font-weight:700;color:#22c55e">
-62.45%
+64.71%
 </span>
 </td>
 
-<td>R$ 7.35</td>
+<td>R$ 7.65</td>
+
+<td style="text-align:center;" aria-label="Risco: Baixo">
+<span style="font-size:18px;display:inline-block;" title="Baixo">
+🟢
+</span>
+</td>
+
+</tr>
+
+<tr onclick="window.location='acoes/ANIM3.html'"
+    tabindex="0"
+    onkeypress="if(event.key==='Enter') window.location='acoes/ANIM3.html'"
+    aria-label="Ver análise de ANIMA (ANIM3)"
+    data-setor="Consumo Defensivo"
+    data-categoria="Small Caps"
+    data-score="50"
+    data-variacao="0.0">
+
+<td>
+<span style="color:#cbd5e1;font-size:12px">#27 </span>
+<div style="display:flex;align-items:center;gap:8px">
+<img src="logos/ANIM3.png" loading="lazy"
+     alt="Logo ANIMA"
+     loading="lazy"
+     onerror="this.onerror=null;this.src='logos/default.svg';"
+     style="width:20px;height:20px;object-fit:contain">
+<a class="ticker" href="acoes/ANIM3.html" aria-label="Ver análise completa de ANIMA">
+ANIM3
+</a>
+</div>
+<span class="empresa">ANIMA </span>
+</td>
+
+<td>Consumo Defensivo</td>
+
+<td>
+<span class="badge" style="
+background:#facc1520;
+color:#facc15;
+border:1px solid #facc15">
+Small Caps
+</span>
+</td>
+
+<td>5.38</td>
+<td>0.42</td>
+<td>11.32%</td>
+<td>2.8%</td>
+
+<td style="font-weight:600;color:#eab308">
+50
+</td>
+
+<td>
+<span style="font-size:15px;font-weight:700;color:#22c55e">
+64.1%
+</span>
+</td>
+
+<td>R$ 7.8</td>
+
+<td style="text-align:center;" aria-label="Risco: Médio">
+<span style="font-size:18px;display:inline-block;" title="Médio">
+🟡
+</span>
+</td>
+
+</tr>
+
+<tr onclick="window.location='acoes/ABCB4.html'"
+    tabindex="0"
+    onkeypress="if(event.key==='Enter') window.location='acoes/ABCB4.html'"
+    aria-label="Ver análise de ABC BRASIL (ABCB4)"
+    data-setor="Serviços Financeiros"
+    data-categoria="Small Caps"
+    data-score="65"
+    data-variacao="-14.280410255423421">
+
+<td>
+<span style="color:#cbd5e1;font-size:12px">#28 </span>
+<div style="display:flex;align-items:center;gap:8px">
+<img src="logos/ABCB4.png" loading="lazy"
+     alt="Logo ABC BRASIL"
+     loading="lazy"
+     onerror="this.onerror=null;this.src='logos/default.svg';"
+     style="width:20px;height:20px;object-fit:contain">
+<a class="ticker" href="acoes/ABCB4.html" aria-label="Ver análise completa de ABC BRASIL">
+ABCB4
+</a>
+</div>
+<span class="empresa">ABC BRASIL <span style="background:#22c55e20;color:#22c55e;padding:2px 8px;border-radius:6px;font-size:11px;margin-left:6px;">ALTO DY</span></span>
+</td>
+
+<td>Serviços Financeiros</td>
+
+<td>
+<span class="badge" style="
+background:#facc1520;
+color:#facc15;
+border:1px solid #facc15">
+Small Caps
+</span>
+</td>
+
+<td>5.49</td>
+<td>0.79</td>
+<td>14.74%</td>
+<td>10.1%</td>
+
+<td style="font-weight:600;color:#eab308">
+65
+</td>
+
+<td>
+<span style="font-size:15px;font-weight:700;color:#22c55e">
+63.4%
+</span>
+</td>
+
+<td>R$ 63.15</td>
+
+<td style="text-align:center;" aria-label="Risco: Baixo">
+<span style="font-size:18px;display:inline-block;" title="Baixo">
+🟢
+</span>
+</td>
+
+</tr>
+
+<tr onclick="window.location='acoes/VBBR3.html'"
+    tabindex="0"
+    onkeypress="if(event.key==='Enter') window.location='acoes/VBBR3.html'"
+    aria-label="Ver análise de VIBRA (VBBR3)"
+    data-setor="Consumo Cíclico"
+    data-categoria="Mid Caps"
+    data-score="75"
+    data-variacao="0.0">
+
+<td>
+<span style="color:#cbd5e1;font-size:12px">#29 </span>
+<div style="display:flex;align-items:center;gap:8px">
+<img src="logos/VBBR3.png" loading="lazy"
+     alt="Logo VIBRA"
+     loading="lazy"
+     onerror="this.onerror=null;this.src='logos/default.svg';"
+     style="width:20px;height:20px;object-fit:contain">
+<a class="ticker" href="acoes/VBBR3.html" aria-label="Ver análise completa de VIBRA">
+VBBR3
+</a>
+</div>
+<span class="empresa">VIBRA </span>
+</td>
+
+<td>Consumo Cíclico</td>
+
+<td>
+<span class="badge" style="
+background:#22c55e20;
+color:#22c55e;
+border:1px solid #22c55e">
+Mid Caps
+</span>
+</td>
+
+<td>5.49</td>
+<td>1.56</td>
+<td>30.36%</td>
+<td>6.13%</td>
+
+<td style="font-weight:600;color:#22c55e">
+75
+</td>
+
+<td>
+<span style="font-size:15px;font-weight:700;color:#22c55e">
+63.39%
+</span>
+</td>
+
+<td>R$ 90.15</td>
 
 <td style="text-align:center;" aria-label="Risco: Baixo">
 <span style="font-size:18px;display:inline-block;" title="Baixo">
@@ -2463,10 +2403,10 @@ Small Caps
     data-setor="Consumo Cíclico"
     data-categoria="Small Caps"
     data-score="85"
-    data-variacao="-26.16822209167876">
+    data-variacao="-27.47663208215717">
 
 <td>
-<span style="color:#cbd5e1;font-size:12px">#31 </span>
+<span style="color:#cbd5e1;font-size:12px">#30 </span>
 <div style="display:flex;align-items:center;gap:8px">
 <img src="logos/SHUL4.png" loading="lazy"
      alt="Logo SCHULZ"
@@ -2491,8 +2431,8 @@ Small Caps
 </span>
 </td>
 
-<td>5.72</td>
-<td>0.9</td>
+<td>5.54</td>
+<td>0.87</td>
 <td>15.54%</td>
 <td>8.59%</td>
 
@@ -2502,11 +2442,11 @@ Small Caps
 
 <td>
 <span style="font-size:15px;font-weight:700;color:#22c55e">
-61.84%
+63.05%
 </span>
 </td>
 
-<td>R$ 10.35</td>
+<td>R$ 10.5</td>
 
 <td style="text-align:center;" aria-label="Risco: Baixo">
 <span style="font-size:18px;display:inline-block;" title="Baixo">
@@ -2516,91 +2456,31 @@ Small Caps
 
 </tr>
 
-<tr onclick="window.location='acoes/ISAE4.html'"
+<tr onclick="window.location='acoes/OFSA3.html'"
     tabindex="0"
-    onkeypress="if(event.key==='Enter') window.location='acoes/ISAE4.html'"
-    aria-label="Ver análise de ISA ENERGIA EJ (ISAE4)"
-    data-setor="Utilidades Públicas"
-    data-categoria="Mid Caps"
-    data-score="80"
-    data-variacao="-10.49704695763644">
-
-<td>
-<span style="color:#cbd5e1;font-size:12px">#32 </span>
-<div style="display:flex;align-items:center;gap:8px">
-<img src="logos/ISAE4.png" loading="lazy"
-     alt="Logo ISA ENERGIA EJ"
-     loading="lazy"
-     onerror="this.onerror=null;this.src='logos/default.svg';"
-     style="width:20px;height:20px;object-fit:contain">
-<a class="ticker" href="acoes/ISAE4.html" aria-label="Ver análise completa de ISA ENERGIA EJ">
-ISAE4
-</a>
-</div>
-<span class="empresa">ISA ENERGIA EJ <span style="background:#22c55e20;color:#22c55e;padding:2px 8px;border-radius:6px;font-size:11px;margin-left:6px;">ALTO DY</span></span>
-</td>
-
-<td>Utilidades Públicas</td>
-
-<td>
-<span class="badge" style="
-background:#22c55e20;
-color:#22c55e;
-border:1px solid #22c55e">
-Mid Caps
-</span>
-</td>
-
-<td>5.83</td>
-<td>0.76</td>
-<td>13.19%</td>
-<td>9.69%</td>
-
-<td style="font-weight:600;color:#22c55e">
-80
-</td>
-
-<td>
-<span style="font-size:15px;font-weight:700;color:#22c55e">
-61.16%
-</span>
-</td>
-
-<td>R$ 66.3</td>
-
-<td style="text-align:center;" aria-label="Risco: Baixo">
-<span style="font-size:18px;display:inline-block;" title="Baixo">
-🟢
-</span>
-</td>
-
-</tr>
-
-<tr onclick="window.location='acoes/DIRR3.html'"
-    tabindex="0"
-    onkeypress="if(event.key==='Enter') window.location='acoes/DIRR3.html'"
-    aria-label="Ver análise de DIRECIAL (DIRR3)"
-    data-setor="Imobiliário"
+    onkeypress="if(event.key==='Enter') window.location='acoes/OFSA3.html'"
+    aria-label="Ver análise de OUROFINO S/A (OFSA3)"
+    data-setor="Saúde"
     data-categoria="Small Caps"
     data-score="60"
-    data-variacao="-33.38268062527715">
+    data-variacao="-0.4958015414607192">
 
 <td>
-<span style="color:#cbd5e1;font-size:12px">#33 </span>
+<span style="color:#cbd5e1;font-size:12px">#31 </span>
 <div style="display:flex;align-items:center;gap:8px">
-<img src="logos/DIRR3.png" loading="lazy"
-     alt="Logo DIRECIAL"
+<img src="logos/OFSA3.png" loading="lazy"
+     alt="Logo OUROFINO S/A"
      loading="lazy"
      onerror="this.onerror=null;this.src='logos/default.svg';"
      style="width:20px;height:20px;object-fit:contain">
-<a class="ticker" href="acoes/DIRR3.html" aria-label="Ver análise completa de DIRECIAL">
-DIRR3
+<a class="ticker" href="acoes/OFSA3.html" aria-label="Ver análise completa de OUROFINO S/A">
+OFSA3
 </a>
 </div>
-<span class="empresa">DIRECIAL <span style="background:#22c55e20;color:#22c55e;padding:2px 8px;border-radius:6px;font-size:11px;margin-left:6px;">ALTO DY</span></span>
+<span class="empresa">OUROFINO S/A </span>
 </td>
 
-<td>Imobiliário</td>
+<td>Saúde</td>
 
 <td>
 <span class="badge" style="
@@ -2611,10 +2491,10 @@ Small Caps
 </span>
 </td>
 
-<td>5.96</td>
-<td>1.86</td>
-<td>37.91%</td>
-<td>17.22%</td>
+<td>5.55</td>
+<td>1.57</td>
+<td>30.68%</td>
+<td>5.04%</td>
 
 <td style="font-weight:600;color:#eab308">
 60
@@ -2622,11 +2502,71 @@ Small Caps
 
 <td>
 <span style="font-size:15px;font-weight:700;color:#22c55e">
-60.26%
+62.99%
 </span>
 </td>
 
-<td>R$ 22.65</td>
+<td>R$ 70.5</td>
+
+<td style="text-align:center;" aria-label="Risco: Baixo">
+<span style="font-size:18px;display:inline-block;" title="Baixo">
+🟢
+</span>
+</td>
+
+</tr>
+
+<tr onclick="window.location='acoes/GRND3.html'"
+    tabindex="0"
+    onkeypress="if(event.key==='Enter') window.location='acoes/GRND3.html'"
+    aria-label="Ver análise de GRENDENE (GRND3)"
+    data-setor="Consumo Cíclico"
+    data-categoria="Small Caps"
+    data-score="85"
+    data-variacao="0.0">
+
+<td>
+<span style="color:#cbd5e1;font-size:12px">#32 </span>
+<div style="display:flex;align-items:center;gap:8px">
+<img src="logos/GRND3.png" loading="lazy"
+     alt="Logo GRENDENE"
+     loading="lazy"
+     onerror="this.onerror=null;this.src='logos/default.svg';"
+     style="width:20px;height:20px;object-fit:contain">
+<a class="ticker" href="acoes/GRND3.html" aria-label="Ver análise completa de GRENDENE">
+GRND3
+</a>
+</div>
+<span class="empresa">GRENDENE </span>
+</td>
+
+<td>Consumo Cíclico</td>
+
+<td>
+<span class="badge" style="
+background:#facc1520;
+color:#facc15;
+border:1px solid #facc15">
+Small Caps
+</span>
+</td>
+
+<td>5.58</td>
+<td>0.95</td>
+<td>15.33%</td>
+<td>7.99%</td>
+
+<td style="font-weight:600;color:#22c55e">
+85
+</td>
+
+<td>
+<span style="font-size:15px;font-weight:700;color:#22c55e">
+62.8%
+</span>
+</td>
+
+<td>R$ 9.3</td>
 
 <td style="text-align:center;" aria-label="Risco: Baixo">
 <span style="font-size:18px;display:inline-block;" title="Baixo">
@@ -2643,10 +2583,10 @@ Small Caps
     data-setor="Consumo Cíclico"
     data-categoria="Small Caps"
     data-score="65"
-    data-variacao="-42.469298869381205">
+    data-variacao="-43.43891500345437">
 
 <td>
-<span style="color:#cbd5e1;font-size:12px">#34 </span>
+<span style="color:#cbd5e1;font-size:12px">#33 </span>
 <div style="display:flex;align-items:center;gap:8px">
 <img src="logos/LREN3.png" loading="lazy"
      alt="Logo LOJAS RENNER"
@@ -2671,8 +2611,8 @@ Small Caps
 </span>
 </td>
 
-<td>6.01</td>
-<td>0.82</td>
+<td>5.83</td>
+<td>0.81</td>
 <td>14.35%</td>
 <td>10.34%</td>
 
@@ -2682,11 +2622,11 @@ Small Caps
 
 <td>
 <span style="font-size:15px;font-weight:700;color:#22c55e">
-59.91%
+61.11%
 </span>
 </td>
 
-<td>R$ 22.2</td>
+<td>R$ 22.5</td>
 
 <td style="text-align:center;" aria-label="Risco: Baixo">
 <span style="font-size:18px;display:inline-block;" title="Baixo">
@@ -2696,31 +2636,31 @@ Small Caps
 
 </tr>
 
-<tr onclick="window.location='acoes/UGPA3.html'"
+<tr onclick="window.location='acoes/ISAE4.html'"
     tabindex="0"
-    onkeypress="if(event.key==='Enter') window.location='acoes/UGPA3.html'"
-    aria-label="Ver análise de ULTRAPAR (UGPA3)"
-    data-setor="Energia"
+    onkeypress="if(event.key==='Enter') window.location='acoes/ISAE4.html'"
+    aria-label="Ver análise de ISA ENERGIA EJ (ISAE4)"
+    data-setor="Utilidades Públicas"
     data-categoria="Mid Caps"
-    data-score="75"
-    data-variacao="14.616230661564899">
+    data-score="80"
+    data-variacao="-9.071951925003345">
 
 <td>
-<span style="color:#cbd5e1;font-size:12px">#35 </span>
+<span style="color:#cbd5e1;font-size:12px">#34 </span>
 <div style="display:flex;align-items:center;gap:8px">
-<img src="logos/UGPA3.png" loading="lazy"
-     alt="Logo ULTRAPAR"
+<img src="logos/ISAE4.png" loading="lazy"
+     alt="Logo ISA ENERGIA EJ"
      loading="lazy"
      onerror="this.onerror=null;this.src='logos/default.svg';"
      style="width:20px;height:20px;object-fit:contain">
-<a class="ticker" href="acoes/UGPA3.html" aria-label="Ver análise completa de ULTRAPAR">
-UGPA3
+<a class="ticker" href="acoes/ISAE4.html" aria-label="Ver análise completa de ISA ENERGIA EJ">
+ISAE4
 </a>
 </div>
-<span class="empresa">ULTRAPAR </span>
+<span class="empresa">ISA ENERGIA EJ <span style="background:#22c55e20;color:#22c55e;padding:2px 8px;border-radius:6px;font-size:11px;margin-left:6px;">ALTO DY</span></span>
 </td>
 
-<td>Energia</td>
+<td>Utilidades Públicas</td>
 
 <td>
 <span class="badge" style="
@@ -2731,22 +2671,22 @@ Mid Caps
 </span>
 </td>
 
-<td>6.33</td>
-<td>1.72</td>
-<td>28.55%</td>
-<td>6.41%</td>
+<td>5.92</td>
+<td>0.77</td>
+<td>13.19%</td>
+<td>9.69%</td>
 
 <td style="font-weight:600;color:#22c55e">
-75
+80
 </td>
 
 <td>
 <span style="font-size:15px;font-weight:700;color:#22c55e">
-57.8%
+60.54%
 </span>
 </td>
 
-<td>R$ 73.95</td>
+<td>R$ 66.3</td>
 
 <td style="text-align:center;" aria-label="Risco: Baixo">
 <span style="font-size:18px;display:inline-block;" title="Baixo">
@@ -2756,31 +2696,31 @@ Mid Caps
 
 </tr>
 
-<tr onclick="window.location='acoes/LEVE3.html'"
+<tr onclick="window.location='acoes/DIRR3.html'"
     tabindex="0"
-    onkeypress="if(event.key==='Enter') window.location='acoes/LEVE3.html'"
-    aria-label="Ver análise de METAL LEVE (LEVE3)"
-    data-setor="Consumo Cíclico"
+    onkeypress="if(event.key==='Enter') window.location='acoes/DIRR3.html'"
+    aria-label="Ver análise de DIRECIAL (DIRR3)"
+    data-setor="Imobiliário"
     data-categoria="Small Caps"
     data-score="60"
-    data-variacao="-12.55253492468244">
+    data-variacao="-29.08956505251703">
 
 <td>
-<span style="color:#cbd5e1;font-size:12px">#36 </span>
+<span style="color:#cbd5e1;font-size:12px">#35 </span>
 <div style="display:flex;align-items:center;gap:8px">
-<img src="logos/LEVE3.png" loading="lazy"
-     alt="Logo METAL LEVE"
+<img src="logos/DIRR3.png" loading="lazy"
+     alt="Logo DIRECIAL"
      loading="lazy"
      onerror="this.onerror=null;this.src='logos/default.svg';"
      style="width:20px;height:20px;object-fit:contain">
-<a class="ticker" href="acoes/LEVE3.html" aria-label="Ver análise completa de METAL LEVE">
-LEVE3
+<a class="ticker" href="acoes/DIRR3.html" aria-label="Ver análise completa de DIRECIAL">
+DIRR3
 </a>
 </div>
-<span class="empresa">METAL LEVE <span style="background:#22c55e20;color:#22c55e;padding:2px 8px;border-radius:6px;font-size:11px;margin-left:6px;">ALTO DY</span></span>
+<span class="empresa">DIRECIAL <span style="background:#22c55e20;color:#22c55e;padding:2px 8px;border-radius:6px;font-size:11px;margin-left:6px;">ALTO DY</span></span>
 </td>
 
-<td>Consumo Cíclico</td>
+<td>Imobiliário</td>
 
 <td>
 <span class="badge" style="
@@ -2791,10 +2731,10 @@ Small Caps
 </span>
 </td>
 
-<td>6.34</td>
-<td>3.8</td>
-<td>66.9%</td>
-<td>9.64%</td>
+<td>6.1</td>
+<td>1.98</td>
+<td>37.91%</td>
+<td>17.22%</td>
 
 <td style="font-weight:600;color:#eab308">
 60
@@ -2802,11 +2742,71 @@ Small Caps
 
 <td>
 <span style="font-size:15px;font-weight:700;color:#22c55e">
-57.71%
+59.32%
 </span>
 </td>
 
-<td>R$ 73.8</td>
+<td>R$ 23.55</td>
+
+<td style="text-align:center;" aria-label="Risco: Baixo">
+<span style="font-size:18px;display:inline-block;" title="Baixo">
+🟢
+</span>
+</td>
+
+</tr>
+
+<tr onclick="window.location='acoes/CLSC3.html'"
+    tabindex="0"
+    onkeypress="if(event.key==='Enter') window.location='acoes/CLSC3.html'"
+    aria-label="Ver análise de CELESC (CLSC3)"
+    data-setor="Utilidades Públicas"
+    data-categoria="Small Caps"
+    data-score="85"
+    data-variacao="20.240301622241436">
+
+<td>
+<span style="color:#cbd5e1;font-size:12px">#36 </span>
+<div style="display:flex;align-items:center;gap:8px">
+<img src="logos/CLSC3.png" loading="lazy"
+     alt="Logo CELESC"
+     loading="lazy"
+     onerror="this.onerror=null;this.src='logos/default.svg';"
+     style="width:20px;height:20px;object-fit:contain">
+<a class="ticker" href="acoes/CLSC3.html" aria-label="Ver análise completa de CELESC">
+CLSC3
+</a>
+</div>
+<span class="empresa">CELESC </span>
+</td>
+
+<td>Utilidades Públicas</td>
+
+<td>
+<span class="badge" style="
+background:#facc1520;
+color:#facc15;
+border:1px solid #facc15">
+Small Caps
+</span>
+</td>
+
+<td>6.2</td>
+<td>1.31</td>
+<td>23.58%</td>
+<td>5.19%</td>
+
+<td style="font-weight:600;color:#22c55e">
+85
+</td>
+
+<td>
+<span style="font-size:15px;font-weight:700;color:#22c55e">
+58.67%
+</span>
+</td>
+
+<td>R$ 360.75</td>
 
 <td style="text-align:center;" aria-label="Risco: Baixo">
 <span style="font-size:18px;display:inline-block;" title="Baixo">
@@ -2823,7 +2823,7 @@ Small Caps
     data-setor="Serviços Financeiros"
     data-categoria="Small Caps"
     data-score="60"
-    data-variacao="-40.72206163816261">
+    data-variacao="-41.08882346604137">
 
 <td>
 <span style="color:#cbd5e1;font-size:12px">#37 </span>
@@ -2851,8 +2851,8 @@ Small Caps
 </span>
 </td>
 
-<td>6.36</td>
-<td>1.91</td>
+<td>6.29</td>
+<td>1.9</td>
 <td>30.65%</td>
 <td>6.7%</td>
 
@@ -2862,11 +2862,131 @@ Small Caps
 
 <td>
 <span style="font-size:15px;font-weight:700;color:#22c55e">
-57.59%
+58.06%
 </span>
 </td>
 
-<td>R$ 121.95</td>
+<td>R$ 122.55</td>
+
+<td style="text-align:center;" aria-label="Risco: Baixo">
+<span style="font-size:18px;display:inline-block;" title="Baixo">
+🟢
+</span>
+</td>
+
+</tr>
+
+<tr onclick="window.location='acoes/LEVE3.html'"
+    tabindex="0"
+    onkeypress="if(event.key==='Enter') window.location='acoes/LEVE3.html'"
+    aria-label="Ver análise de METAL LEVE (LEVE3)"
+    data-setor="Consumo Cíclico"
+    data-categoria="Small Caps"
+    data-score="60"
+    data-variacao="-13.028853712820728">
+
+<td>
+<span style="color:#cbd5e1;font-size:12px">#38 </span>
+<div style="display:flex;align-items:center;gap:8px">
+<img src="logos/LEVE3.png" loading="lazy"
+     alt="Logo METAL LEVE"
+     loading="lazy"
+     onerror="this.onerror=null;this.src='logos/default.svg';"
+     style="width:20px;height:20px;object-fit:contain">
+<a class="ticker" href="acoes/LEVE3.html" aria-label="Ver análise completa de METAL LEVE">
+LEVE3
+</a>
+</div>
+<span class="empresa">METAL LEVE <span style="background:#22c55e20;color:#22c55e;padding:2px 8px;border-radius:6px;font-size:11px;margin-left:6px;">ALTO DY</span></span>
+</td>
+
+<td>Consumo Cíclico</td>
+
+<td>
+<span class="badge" style="
+background:#facc1520;
+color:#facc15;
+border:1px solid #facc15">
+Small Caps
+</span>
+</td>
+
+<td>6.31</td>
+<td>3.78</td>
+<td>66.9%</td>
+<td>9.64%</td>
+
+<td style="font-weight:600;color:#eab308">
+60
+</td>
+
+<td>
+<span style="font-size:15px;font-weight:700;color:#22c55e">
+57.94%
+</span>
+</td>
+
+<td>R$ 73.8</td>
+
+<td style="text-align:center;" aria-label="Risco: Baixo">
+<span style="font-size:18px;display:inline-block;" title="Baixo">
+🟢
+</span>
+</td>
+
+</tr>
+
+<tr onclick="window.location='acoes/UGPA3.html'"
+    tabindex="0"
+    onkeypress="if(event.key==='Enter') window.location='acoes/UGPA3.html'"
+    aria-label="Ver análise de ULTRAPAR (UGPA3)"
+    data-setor="Energia"
+    data-categoria="Mid Caps"
+    data-score="75"
+    data-variacao="17.994864518005357">
+
+<td>
+<span style="color:#cbd5e1;font-size:12px">#39 </span>
+<div style="display:flex;align-items:center;gap:8px">
+<img src="logos/UGPA3.png" loading="lazy"
+     alt="Logo ULTRAPAR"
+     loading="lazy"
+     onerror="this.onerror=null;this.src='logos/default.svg';"
+     style="width:20px;height:20px;object-fit:contain">
+<a class="ticker" href="acoes/UGPA3.html" aria-label="Ver análise completa de ULTRAPAR">
+UGPA3
+</a>
+</div>
+<span class="empresa">ULTRAPAR </span>
+</td>
+
+<td>Energia</td>
+
+<td>
+<span class="badge" style="
+background:#22c55e20;
+color:#22c55e;
+border:1px solid #22c55e">
+Mid Caps
+</span>
+</td>
+
+<td>6.38</td>
+<td>1.77</td>
+<td>28.55%</td>
+<td>6.41%</td>
+
+<td style="font-weight:600;color:#22c55e">
+75
+</td>
+
+<td>
+<span style="font-size:15px;font-weight:700;color:#22c55e">
+57.5%
+</span>
+</td>
+
+<td>R$ 75.6</td>
 
 <td style="text-align:center;" aria-label="Risco: Baixo">
 <span style="font-size:18px;display:inline-block;" title="Baixo">
@@ -2883,10 +3003,10 @@ Small Caps
     data-setor="Consumo Cíclico"
     data-categoria="Small Caps"
     data-score="70"
-    data-variacao="-49.47758768934067">
+    data-variacao="-51.2976077785367">
 
 <td>
-<span style="color:#cbd5e1;font-size:12px">#38 </span>
+<span style="color:#cbd5e1;font-size:12px">#40 </span>
 <div style="display:flex;align-items:center;gap:8px">
 <img src="logos/VIVA3.png" loading="lazy"
      alt="Logo VIVARA S.A."
@@ -2911,8 +3031,8 @@ Small Caps
 </span>
 </td>
 
-<td>6.81</td>
-<td>1.07</td>
+<td>6.57</td>
+<td>1.03</td>
 <td>16.6%</td>
 <td>4.65%</td>
 
@@ -2922,131 +3042,11 @@ Small Caps
 
 <td>
 <span style="font-size:15px;font-weight:700;color:#22c55e">
-54.58%
+56.21%
 </span>
 </td>
 
 <td>R$ 33.0</td>
-
-<td style="text-align:center;" aria-label="Risco: Baixo">
-<span style="font-size:18px;display:inline-block;" title="Baixo">
-🟢
-</span>
-</td>
-
-</tr>
-
-<tr onclick="window.location='acoes/CMIG4.html'"
-    tabindex="0"
-    onkeypress="if(event.key==='Enter') window.location='acoes/CMIG4.html'"
-    aria-label="Ver análise de CEMIG (CMIG4)"
-    data-setor="Utilidades Públicas"
-    data-categoria="Mid Caps"
-    data-score="100"
-    data-variacao="-6.705785165720293">
-
-<td>
-<span style="color:#cbd5e1;font-size:12px">#39 </span>
-<div style="display:flex;align-items:center;gap:8px">
-<img src="logos/CMIG4.png" loading="lazy"
-     alt="Logo CEMIG"
-     loading="lazy"
-     onerror="this.onerror=null;this.src='logos/default.svg';"
-     style="width:20px;height:20px;object-fit:contain">
-<a class="ticker" href="acoes/CMIG4.html" aria-label="Ver análise completa de CEMIG">
-CMIG4
-</a>
-</div>
-<span class="empresa">CEMIG <span style="background:#22c55e20;color:#22c55e;padding:2px 8px;border-radius:6px;font-size:11px;margin-left:6px;">ALTO DY</span></span>
-</td>
-
-<td>Utilidades Públicas</td>
-
-<td>
-<span class="badge" style="
-background:#22c55e20;
-color:#22c55e;
-border:1px solid #22c55e">
-Mid Caps
-</span>
-</td>
-
-<td>6.87</td>
-<td>1.04</td>
-<td>18.56%</td>
-<td>10.24%</td>
-
-<td style="font-weight:600;color:#22c55e">
-100
-</td>
-
-<td>
-<span style="font-size:15px;font-weight:700;color:#22c55e">
-54.2%
-</span>
-</td>
-
-<td>R$ 24.3</td>
-
-<td style="text-align:center;" aria-label="Risco: Baixo">
-<span style="font-size:18px;display:inline-block;" title="Baixo">
-🟢
-</span>
-</td>
-
-</tr>
-
-<tr onclick="window.location='acoes/EQPA3.html'"
-    tabindex="0"
-    onkeypress="if(event.key==='Enter') window.location='acoes/EQPA3.html'"
-    aria-label="Ver análise de EQTL PARA (EQPA3)"
-    data-setor="Utilidades Públicas"
-    data-categoria="Small Caps"
-    data-score="60"
-    data-variacao="-30.046950178575145">
-
-<td>
-<span style="color:#cbd5e1;font-size:12px">#40 </span>
-<div style="display:flex;align-items:center;gap:8px">
-<img src="logos/EQPA3.png" loading="lazy"
-     alt="Logo EQTL PARA"
-     loading="lazy"
-     onerror="this.onerror=null;this.src='logos/default.svg';"
-     style="width:20px;height:20px;object-fit:contain">
-<a class="ticker" href="acoes/EQPA3.html" aria-label="Ver análise completa de EQTL PARA">
-EQPA3
-</a>
-</div>
-<span class="empresa">EQTL PARA <span style="background:#22c55e20;color:#22c55e;padding:2px 8px;border-radius:6px;font-size:11px;margin-left:6px;">ALTO DY</span></span>
-</td>
-
-<td>Utilidades Públicas</td>
-
-<td>
-<span class="badge" style="
-background:#facc1520;
-color:#facc15;
-border:1px solid #facc15">
-Small Caps
-</span>
-</td>
-
-<td>6.88</td>
-<td>1.87</td>
-<td>27.7%</td>
-<td>12.24%</td>
-
-<td style="font-weight:600;color:#eab308">
-60
-</td>
-
-<td>
-<span style="font-size:15px;font-weight:700;color:#22c55e">
-54.15%
-</span>
-</td>
-
-<td>R$ 9.75</td>
 
 <td style="text-align:center;" aria-label="Risco: Baixo">
 <span style="font-size:18px;display:inline-block;" title="Baixo">
@@ -3063,7 +3063,7 @@ Small Caps
     data-setor="Utilidades Públicas"
     data-categoria="Small Caps"
     data-score="85"
-    data-variacao="12.047379392052665">
+    data-variacao="7.6818992240376485">
 
 <td>
 <span style="color:#cbd5e1;font-size:12px">#41 </span>
@@ -3091,8 +3091,8 @@ Small Caps
 </span>
 </td>
 
-<td>6.88</td>
-<td>1.46</td>
+<td>6.62</td>
+<td>1.4</td>
 <td>23.58%</td>
 <td>5.33%</td>
 
@@ -3102,7 +3102,7 @@ Small Caps
 
 <td>
 <span style="font-size:15px;font-weight:700;color:#22c55e">
-54.11%
+55.9%
 </span>
 </td>
 
@@ -3116,57 +3116,57 @@ Small Caps
 
 </tr>
 
-<tr onclick="window.location='acoes/BEES4.html'"
+<tr onclick="window.location='acoes/CMIG4.html'"
     tabindex="0"
-    onkeypress="if(event.key==='Enter') window.location='acoes/BEES4.html'"
-    aria-label="Ver análise de BANESTES EJ (BEES4)"
-    data-setor="Serviços Financeiros"
-    data-categoria="Small Caps"
-    data-score="50"
-    data-variacao="3.068176116332659">
+    onkeypress="if(event.key==='Enter') window.location='acoes/CMIG4.html'"
+    aria-label="Ver análise de CEMIG (CMIG4)"
+    data-setor="Utilidades Públicas"
+    data-categoria="Mid Caps"
+    data-score="100"
+    data-variacao="-5.86756701620335">
 
 <td>
 <span style="color:#cbd5e1;font-size:12px">#42 </span>
 <div style="display:flex;align-items:center;gap:8px">
-<img src="logos/BEES4.png" loading="lazy"
-     alt="Logo BANESTES EJ"
+<img src="logos/CMIG4.png" loading="lazy"
+     alt="Logo CEMIG"
      loading="lazy"
      onerror="this.onerror=null;this.src='logos/default.svg';"
      style="width:20px;height:20px;object-fit:contain">
-<a class="ticker" href="acoes/BEES4.html" aria-label="Ver análise completa de BANESTES EJ">
-BEES4
+<a class="ticker" href="acoes/CMIG4.html" aria-label="Ver análise completa de CEMIG">
+CMIG4
 </a>
 </div>
-<span class="empresa">BANESTES EJ </span>
+<span class="empresa">CEMIG <span style="background:#22c55e20;color:#22c55e;padding:2px 8px;border-radius:6px;font-size:11px;margin-left:6px;">ALTO DY</span></span>
 </td>
 
-<td>Serviços Financeiros</td>
+<td>Utilidades Públicas</td>
 
 <td>
 <span class="badge" style="
-background:#facc1520;
-color:#facc15;
-border:1px solid #facc15">
-Small Caps
+background:#22c55e20;
+color:#22c55e;
+border:1px solid #22c55e">
+Mid Caps
 </span>
 </td>
 
-<td>6.98</td>
-<td>1.23</td>
-<td>13.82%</td>
-<td>3.81%</td>
+<td>6.93</td>
+<td>1.05</td>
+<td>18.56%</td>
+<td>10.24%</td>
 
-<td style="font-weight:600;color:#eab308">
-50
+<td style="font-weight:600;color:#22c55e">
+100
 </td>
 
 <td>
 <span style="font-size:15px;font-weight:700;color:#22c55e">
-53.49%
+53.79%
 </span>
 </td>
 
-<td>R$ 19.5</td>
+<td>R$ 24.3</td>
 
 <td style="text-align:center;" aria-label="Risco: Baixo">
 <span style="font-size:18px;display:inline-block;" title="Baixo">
@@ -3176,31 +3176,31 @@ Small Caps
 
 </tr>
 
-<tr onclick="window.location='acoes/BEES3.html'"
+<tr onclick="window.location='acoes/EQPA3.html'"
     tabindex="0"
-    onkeypress="if(event.key==='Enter') window.location='acoes/BEES3.html'"
-    aria-label="Ver análise de BANESTES EJ (BEES3)"
-    data-setor="Serviços Financeiros"
+    onkeypress="if(event.key==='Enter') window.location='acoes/EQPA3.html'"
+    aria-label="Ver análise de EQTL PARA (EQPA3)"
+    data-setor="Utilidades Públicas"
     data-categoria="Small Caps"
-    data-score="50"
-    data-variacao="6.14136414765884">
+    data-score="60"
+    data-variacao="-29.420965209467703">
 
 <td>
 <span style="color:#cbd5e1;font-size:12px">#43 </span>
 <div style="display:flex;align-items:center;gap:8px">
-<img src="logos/BEES3.png" loading="lazy"
-     alt="Logo BANESTES EJ"
+<img src="logos/EQPA3.png" loading="lazy"
+     alt="Logo EQTL PARA"
      loading="lazy"
      onerror="this.onerror=null;this.src='logos/default.svg';"
      style="width:20px;height:20px;object-fit:contain">
-<a class="ticker" href="acoes/BEES3.html" aria-label="Ver análise completa de BANESTES EJ">
-BEES3
+<a class="ticker" href="acoes/EQPA3.html" aria-label="Ver análise completa de EQTL PARA">
+EQPA3
 </a>
 </div>
-<span class="empresa">BANESTES EJ </span>
+<span class="empresa">EQTL PARA <span style="background:#22c55e20;color:#22c55e;padding:2px 8px;border-radius:6px;font-size:11px;margin-left:6px;">ALTO DY</span></span>
 </td>
 
-<td>Serviços Financeiros</td>
+<td>Utilidades Públicas</td>
 
 <td>
 <span class="badge" style="
@@ -3211,82 +3211,22 @@ Small Caps
 </span>
 </td>
 
-<td>7.05</td>
-<td>1.25</td>
-<td>13.82%</td>
-<td>3.77%</td>
+<td>6.94</td>
+<td>1.88</td>
+<td>27.7%</td>
+<td>12.24%</td>
 
 <td style="font-weight:600;color:#eab308">
-50
+60
 </td>
 
 <td>
 <span style="font-size:15px;font-weight:700;color:#22c55e">
-53.03%
+53.74%
 </span>
 </td>
 
-<td>R$ 19.5</td>
-
-<td style="text-align:center;" aria-label="Risco: Baixo">
-<span style="font-size:18px;display:inline-block;" title="Baixo">
-🟢
-</span>
-</td>
-
-</tr>
-
-<tr onclick="window.location='acoes/VAMO3.html'"
-    tabindex="0"
-    onkeypress="if(event.key==='Enter') window.location='acoes/VAMO3.html'"
-    aria-label="Ver análise de VAMOS (VAMO3)"
-    data-setor="Indústria"
-    data-categoria="Small Caps"
-    data-score="65"
-    data-variacao="-35.78431532961369">
-
-<td>
-<span style="color:#cbd5e1;font-size:12px">#44 </span>
-<div style="display:flex;align-items:center;gap:8px">
-<img src="logos/VAMO3.png" loading="lazy"
-     alt="Logo VAMOS"
-     loading="lazy"
-     onerror="this.onerror=null;this.src='logos/default.svg';"
-     style="width:20px;height:20px;object-fit:contain">
-<a class="ticker" href="acoes/VAMO3.html" aria-label="Ver análise completa de VAMOS">
-VAMO3
-</a>
-</div>
-<span class="empresa">VAMOS </span>
-</td>
-
-<td>Indústria</td>
-
-<td>
-<span class="badge" style="
-background:#facc1520;
-color:#facc15;
-border:1px solid #facc15">
-Small Caps
-</span>
-</td>
-
-<td>7.08</td>
-<td>0.93</td>
-<td>13.69%</td>
-<td>5.35%</td>
-
-<td style="font-weight:600;color:#eab308">
-65
-</td>
-
-<td>
-<span style="font-size:15px;font-weight:700;color:#22c55e">
-52.79%
-</span>
-</td>
-
-<td>R$ 5.55</td>
+<td>R$ 9.75</td>
 
 <td style="text-align:center;" aria-label="Risco: Baixo">
 <span style="font-size:18px;display:inline-block;" title="Baixo">
@@ -3303,10 +3243,10 @@ Small Caps
     data-setor="Indústria"
     data-categoria="Small Caps"
     data-score="60"
-    data-variacao="-16.092262261534827">
+    data-variacao="-16.96064681533324">
 
 <td>
-<span style="color:#cbd5e1;font-size:12px">#45 </span>
+<span style="color:#cbd5e1;font-size:12px">#44 </span>
 <div style="display:flex;align-items:center;gap:8px">
 <img src="logos/TGMA3.png" loading="lazy"
      alt="Logo TEGMA"
@@ -3331,8 +3271,8 @@ Small Caps
 </span>
 </td>
 
-<td>7.09</td>
-<td>1.97</td>
+<td>6.94</td>
+<td>1.95</td>
 <td>28.82%</td>
 <td>7.15%</td>
 
@@ -3342,11 +3282,11 @@ Small Caps
 
 <td>
 <span style="font-size:15px;font-weight:700;color:#22c55e">
-52.72%
+53.74%
 </span>
 </td>
 
-<td>R$ 65.4</td>
+<td>R$ 66.15</td>
 
 <td style="text-align:center;" aria-label="Risco: Baixo">
 <span style="font-size:18px;display:inline-block;" title="Baixo">
@@ -3363,10 +3303,10 @@ Small Caps
     data-setor="Materiais Básicos"
     data-categoria="Blue Chips"
     data-score="85"
-    data-variacao="-14.152636275652677">
+    data-variacao="-16.391977025982175">
 
 <td>
-<span style="color:#cbd5e1;font-size:12px">#46 </span>
+<span style="color:#cbd5e1;font-size:12px">#45 </span>
 <div style="display:flex;align-items:center;gap:8px">
 <img src="logos/SUZB3.png" loading="lazy"
      alt="Logo SUZANO S.A."
@@ -3391,8 +3331,8 @@ Blue Chips
 </span>
 </td>
 
-<td>7.12</td>
-<td>1.14</td>
+<td>6.94</td>
+<td>1.11</td>
 <td>16.2%</td>
 <td>4.21%</td>
 
@@ -3402,71 +3342,11 @@ Blue Chips
 
 <td>
 <span style="font-size:15px;font-weight:700;color:#22c55e">
-52.53%
+53.7%
 </span>
 </td>
 
-<td>R$ 100.95</td>
-
-<td style="text-align:center;" aria-label="Risco: Baixo">
-<span style="font-size:18px;display:inline-block;" title="Baixo">
-🟢
-</span>
-</td>
-
-</tr>
-
-<tr onclick="window.location='acoes/RENT3.html'"
-    tabindex="0"
-    onkeypress="if(event.key==='Enter') window.location='acoes/RENT3.html'"
-    aria-label="Ver análise de LOCALIZA (RENT3)"
-    data-setor="Indústria"
-    data-categoria="Mid Caps"
-    data-score="100"
-    data-variacao="0.0">
-
-<td>
-<span style="color:#cbd5e1;font-size:12px">#47 </span>
-<div style="display:flex;align-items:center;gap:8px">
-<img src="logos/RENT3.png" loading="lazy"
-     alt="Logo LOCALIZA"
-     loading="lazy"
-     onerror="this.onerror=null;this.src='logos/default.svg';"
-     style="width:20px;height:20px;object-fit:contain">
-<a class="ticker" href="acoes/RENT3.html" aria-label="Ver análise completa de LOCALIZA">
-RENT3
-</a>
-</div>
-<span class="empresa">LOCALIZA </span>
-</td>
-
-<td>Indústria</td>
-
-<td>
-<span class="badge" style="
-background:#22c55e20;
-color:#22c55e;
-border:1px solid #22c55e">
-Mid Caps
-</span>
-</td>
-
-<td>7.16</td>
-<td>1.13</td>
-<td>16.28%</td>
-<td>7.92%</td>
-
-<td style="font-weight:600;color:#22c55e">
-100
-</td>
-
-<td>
-<span style="font-size:15px;font-weight:700;color:#22c55e">
-52.3%
-</span>
-</td>
-
-<td>R$ 58.95</td>
+<td>R$ 100.8</td>
 
 <td style="text-align:center;" aria-label="Risco: Baixo">
 <span style="font-size:18px;display:inline-block;" title="Baixo">
@@ -3483,10 +3363,10 @@ Mid Caps
     data-setor="Imobiliário"
     data-categoria="Small Caps"
     data-score="60"
-    data-variacao="-28.221858361260765">
+    data-variacao="-26.64491452505669">
 
 <td>
-<span style="color:#cbd5e1;font-size:12px">#48 </span>
+<span style="color:#cbd5e1;font-size:12px">#46 </span>
 <div style="display:flex;align-items:center;gap:8px">
 <img src="logos/CURY3.png" loading="lazy"
      alt="Logo CURY S/A"
@@ -3511,8 +3391,8 @@ Small Caps
 </span>
 </td>
 
-<td>7.33</td>
-<td>4.57</td>
+<td>7.1</td>
+<td>4.67</td>
 <td>69.49%</td>
 <td>15.53%</td>
 
@@ -3522,11 +3402,11 @@ Small Caps
 
 <td>
 <span style="font-size:15px;font-weight:700;color:#22c55e">
-51.11%
+52.67%
 </span>
 </td>
 
-<td>R$ 54.0</td>
+<td>R$ 57.0</td>
 
 <td style="text-align:center;" aria-label="Risco: Baixo">
 <span style="font-size:18px;display:inline-block;" title="Baixo">
@@ -3536,57 +3416,237 @@ Small Caps
 
 </tr>
 
-<tr onclick="window.location='acoes/SANB4.html'"
+<tr onclick="window.location='acoes/BEES4.html'"
     tabindex="0"
-    onkeypress="if(event.key==='Enter') window.location='acoes/SANB4.html'"
-    aria-label="Ver análise de SANTANDER BR (SANB4)"
+    onkeypress="if(event.key==='Enter') window.location='acoes/BEES4.html'"
+    aria-label="Ver análise de BANESTES EJ (BEES4)"
     data-setor="Serviços Financeiros"
-    data-categoria="Blue Chips"
-    data-score="80"
-    data-variacao="-23.81242283340239">
+    data-categoria="Small Caps"
+    data-score="50"
+    data-variacao="3.5227211275377894">
 
 <td>
-<span style="color:#cbd5e1;font-size:12px">#49 </span>
+<span style="color:#cbd5e1;font-size:12px">#47 </span>
 <div style="display:flex;align-items:center;gap:8px">
-<img src="logos/SANB4.png" loading="lazy"
-     alt="Logo SANTANDER BR"
+<img src="logos/BEES4.png" loading="lazy"
+     alt="Logo BANESTES EJ"
      loading="lazy"
      onerror="this.onerror=null;this.src='logos/default.svg';"
      style="width:20px;height:20px;object-fit:contain">
-<a class="ticker" href="acoes/SANB4.html" aria-label="Ver análise completa de SANTANDER BR">
-SANB4
+<a class="ticker" href="acoes/BEES4.html" aria-label="Ver análise completa de BANESTES EJ">
+BEES4
 </a>
 </div>
-<span class="empresa">SANTANDER BR <span style="background:#22c55e20;color:#22c55e;padding:2px 8px;border-radius:6px;font-size:11px;margin-left:6px;">ALTO DY</span></span>
+<span class="empresa">BANESTES EJ </span>
 </td>
 
 <td>Serviços Financeiros</td>
 
 <td>
 <span class="badge" style="
-background:#3b82f620;
-color:#3b82f6;
-border:1px solid #3b82f6">
-Blue Chips
+background:#facc1520;
+color:#facc15;
+border:1px solid #facc15">
+Small Caps
 </span>
 </td>
 
-<td>7.36</td>
-<td>0.37</td>
-<td>10.2%</td>
-<td>8.4%</td>
+<td>7.17</td>
+<td>1.24</td>
+<td>13.82%</td>
+<td>3.81%</td>
 
-<td style="font-weight:600;color:#22c55e">
-80
+<td style="font-weight:600;color:#eab308">
+50
 </td>
 
 <td>
 <span style="font-size:15px;font-weight:700;color:#22c55e">
-50.94%
+52.18%
 </span>
 </td>
 
-<td>R$ 25.5</td>
+<td>R$ 19.05</td>
+
+<td style="text-align:center;" aria-label="Risco: Baixo">
+<span style="font-size:18px;display:inline-block;" title="Baixo">
+🟢
+</span>
+</td>
+
+</tr>
+
+<tr onclick="window.location='acoes/VAMO3.html'"
+    tabindex="0"
+    onkeypress="if(event.key==='Enter') window.location='acoes/VAMO3.html'"
+    aria-label="Ver análise de VAMOS (VAMO3)"
+    data-setor="Indústria"
+    data-categoria="Small Caps"
+    data-score="65"
+    data-variacao="-34.55882043574503">
+
+<td>
+<span style="color:#cbd5e1;font-size:12px">#48 </span>
+<div style="display:flex;align-items:center;gap:8px">
+<img src="logos/VAMO3.png" loading="lazy"
+     alt="Logo VAMOS"
+     loading="lazy"
+     onerror="this.onerror=null;this.src='logos/default.svg';"
+     style="width:20px;height:20px;object-fit:contain">
+<a class="ticker" href="acoes/VAMO3.html" aria-label="Ver análise completa de VAMOS">
+VAMO3
+</a>
+</div>
+<span class="empresa">VAMOS </span>
+</td>
+
+<td>Indústria</td>
+
+<td>
+<span class="badge" style="
+background:#facc1520;
+color:#facc15;
+border:1px solid #facc15">
+Small Caps
+</span>
+</td>
+
+<td>7.22</td>
+<td>0.94</td>
+<td>13.69%</td>
+<td>5.35%</td>
+
+<td style="font-weight:600;color:#eab308">
+65
+</td>
+
+<td>
+<span style="font-size:15px;font-weight:700;color:#22c55e">
+51.89%
+</span>
+</td>
+
+<td>R$ 5.55</td>
+
+<td style="text-align:center;" aria-label="Risco: Baixo">
+<span style="font-size:18px;display:inline-block;" title="Baixo">
+🟢
+</span>
+</td>
+
+</tr>
+
+<tr onclick="window.location='acoes/RENT3.html'"
+    tabindex="0"
+    onkeypress="if(event.key==='Enter') window.location='acoes/RENT3.html'"
+    aria-label="Ver análise de LOCALIZA (RENT3)"
+    data-setor="Indústria"
+    data-categoria="Mid Caps"
+    data-score="100"
+    data-variacao="0.0">
+
+<td>
+<span style="color:#cbd5e1;font-size:12px">#49 </span>
+<div style="display:flex;align-items:center;gap:8px">
+<img src="logos/RENT3.png" loading="lazy"
+     alt="Logo LOCALIZA"
+     loading="lazy"
+     onerror="this.onerror=null;this.src='logos/default.svg';"
+     style="width:20px;height:20px;object-fit:contain">
+<a class="ticker" href="acoes/RENT3.html" aria-label="Ver análise completa de LOCALIZA">
+RENT3
+</a>
+</div>
+<span class="empresa">LOCALIZA </span>
+</td>
+
+<td>Indústria</td>
+
+<td>
+<span class="badge" style="
+background:#22c55e20;
+color:#22c55e;
+border:1px solid #22c55e">
+Mid Caps
+</span>
+</td>
+
+<td>7.23</td>
+<td>1.15</td>
+<td>16.28%</td>
+<td>7.92%</td>
+
+<td style="font-weight:600;color:#22c55e">
+100
+</td>
+
+<td>
+<span style="font-size:15px;font-weight:700;color:#22c55e">
+51.78%
+</span>
+</td>
+
+<td>R$ 59.25</td>
+
+<td style="text-align:center;" aria-label="Risco: Baixo">
+<span style="font-size:18px;display:inline-block;" title="Baixo">
+🟢
+</span>
+</td>
+
+</tr>
+
+<tr onclick="window.location='acoes/BEES3.html'"
+    tabindex="0"
+    onkeypress="if(event.key==='Enter') window.location='acoes/BEES3.html'"
+    aria-label="Ver análise de BANESTES EJ (BEES3)"
+    data-setor="Serviços Financeiros"
+    data-categoria="Small Caps"
+    data-score="50"
+    data-variacao="9.15411299393947">
+
+<td>
+<span style="color:#cbd5e1;font-size:12px">#50 </span>
+<div style="display:flex;align-items:center;gap:8px">
+<img src="logos/BEES3.png" loading="lazy"
+     alt="Logo BANESTES EJ"
+     loading="lazy"
+     onerror="this.onerror=null;this.src='logos/default.svg';"
+     style="width:20px;height:20px;object-fit:contain">
+<a class="ticker" href="acoes/BEES3.html" aria-label="Ver análise completa de BANESTES EJ">
+BEES3
+</a>
+</div>
+<span class="empresa">BANESTES EJ </span>
+</td>
+
+<td>Serviços Financeiros</td>
+
+<td>
+<span class="badge" style="
+background:#facc1520;
+color:#facc15;
+border:1px solid #facc15">
+Small Caps
+</span>
+</td>
+
+<td>7.42</td>
+<td>1.28</td>
+<td>13.82%</td>
+<td>3.77%</td>
+
+<td style="font-weight:600;color:#eab308">
+50
+</td>
+
+<td>
+<span style="font-size:15px;font-weight:700;color:#22c55e">
+50.55%
+</span>
+</td>
+
+<td>R$ 19.05</td>
 
 <td style="text-align:center;" aria-label="Risco: Baixo">
 <span style="font-size:18px;display:inline-block;" title="Baixo">
@@ -3603,10 +3663,10 @@ Blue Chips
     data-setor="Serviços Financeiros"
     data-categoria="Blue Chips"
     data-score="75"
-    data-variacao="1.2338603271248083">
+    data-variacao="1.9799210089453285">
 
 <td>
-<span style="color:#cbd5e1;font-size:12px">#50 </span>
+<span style="color:#cbd5e1;font-size:12px">#51 </span>
 <div style="display:flex;align-items:center;gap:8px">
 <img src="logos/BBSE3.png" loading="lazy"
      alt="Logo BBSEGURIDADE"
@@ -3631,8 +3691,8 @@ Blue Chips
 </span>
 </td>
 
-<td>7.44</td>
-<td>5.08</td>
+<td>7.5</td>
+<td>5.12</td>
 <td>69.75%</td>
 <td>13.01%</td>
 
@@ -3642,7 +3702,7 @@ Blue Chips
 
 <td>
 <span style="font-size:15px;font-weight:700;color:#22c55e">
-50.38%
+50.01%
 </span>
 </td>
 
@@ -3663,10 +3723,10 @@ Blue Chips
     data-setor="Indústria"
     data-categoria="Small Caps"
     data-score="60"
-    data-variacao="9.854502222685603">
+    data-variacao="10.119045929573547">
 
 <td>
-<span style="color:#cbd5e1;font-size:12px">#51 </span>
+<span style="color:#cbd5e1;font-size:12px">#52 </span>
 <div style="display:flex;align-items:center;gap:8px">
 <img src="logos/MILS3.png" loading="lazy"
      alt="Logo MILLS"
@@ -3691,8 +3751,8 @@ Small Caps
 </span>
 </td>
 
-<td>7.58</td>
-<td>1.87</td>
+<td>7.6</td>
+<td>1.88</td>
 <td>27.68%</td>
 <td>5.56%</td>
 
@@ -3702,131 +3762,11 @@ Small Caps
 
 <td>
 <span style="font-size:15px;font-weight:700;color:#22c55e">
-49.44%
+49.32%
 </span>
 </td>
 
 <td>R$ 32.85</td>
-
-<td style="text-align:center;" aria-label="Risco: Baixo">
-<span style="font-size:18px;display:inline-block;" title="Baixo">
-🟢
-</span>
-</td>
-
-</tr>
-
-<tr onclick="window.location='acoes/RENT4.html'"
-    tabindex="0"
-    onkeypress="if(event.key==='Enter') window.location='acoes/RENT4.html'"
-    aria-label="Ver análise de LOCALIZA (RENT4)"
-    data-setor="Indústria"
-    data-categoria="Mid Caps"
-    data-score="100"
-    data-variacao="0.0">
-
-<td>
-<span style="color:#cbd5e1;font-size:12px">#52 </span>
-<div style="display:flex;align-items:center;gap:8px">
-<img src="logos/RENT4.png" loading="lazy"
-     alt="Logo LOCALIZA"
-     loading="lazy"
-     onerror="this.onerror=null;this.src='logos/default.svg';"
-     style="width:20px;height:20px;object-fit:contain">
-<a class="ticker" href="acoes/RENT4.html" aria-label="Ver análise completa de LOCALIZA">
-RENT4
-</a>
-</div>
-<span class="empresa">LOCALIZA </span>
-</td>
-
-<td>Indústria</td>
-
-<td>
-<span class="badge" style="
-background:#22c55e20;
-color:#22c55e;
-border:1px solid #22c55e">
-Mid Caps
-</span>
-</td>
-
-<td>7.7</td>
-<td>1.09</td>
-<td>16.28%</td>
-<td>5.92%</td>
-
-<td style="font-weight:600;color:#22c55e">
-100
-</td>
-
-<td>
-<span style="font-size:15px;font-weight:700;color:#22c55e">
-48.68%
-</span>
-</td>
-
-<td>R$ 53.1</td>
-
-<td style="text-align:center;" aria-label="Risco: Baixo">
-<span style="font-size:18px;display:inline-block;" title="Baixo">
-🟢
-</span>
-</td>
-
-</tr>
-
-<tr onclick="window.location='acoes/GGPS3.html'"
-    tabindex="0"
-    onkeypress="if(event.key==='Enter') window.location='acoes/GGPS3.html'"
-    aria-label="Ver análise de GPS (GGPS3)"
-    data-setor="Indústria"
-    data-categoria="Small Caps"
-    data-score="45"
-    data-variacao="-44.05021740859614">
-
-<td>
-<span style="color:#cbd5e1;font-size:12px">#53 </span>
-<div style="display:flex;align-items:center;gap:8px">
-<img src="logos/GGPS3.png" loading="lazy"
-     alt="Logo GPS"
-     loading="lazy"
-     onerror="this.onerror=null;this.src='logos/default.svg';"
-     style="width:20px;height:20px;object-fit:contain">
-<a class="ticker" href="acoes/GGPS3.html" aria-label="Ver análise completa de GPS">
-GGPS3
-</a>
-</div>
-<span class="empresa">GPS </span>
-</td>
-
-<td>Indústria</td>
-
-<td>
-<span class="badge" style="
-background:#facc1520;
-color:#facc15;
-border:1px solid #facc15">
-Small Caps
-</span>
-</td>
-
-<td>7.71</td>
-<td>1.66</td>
-<td>21.65%</td>
-<td>3.17%</td>
-
-<td style="font-weight:600;color:#eab308">
-45
-</td>
-
-<td>
-<span style="font-size:15px;font-weight:700;color:#22c55e">
-48.62%
-</span>
-</td>
-
-<td>R$ 19.95</td>
 
 <td style="text-align:center;" aria-label="Risco: Baixo">
 <span style="font-size:18px;display:inline-block;" title="Baixo">
@@ -3846,7 +3786,7 @@ Small Caps
     data-variacao="0.0">
 
 <td>
-<span style="color:#cbd5e1;font-size:12px">#54 </span>
+<span style="color:#cbd5e1;font-size:12px">#53 </span>
 <div style="display:flex;align-items:center;gap:8px">
 <img src="logos/ITSA3.png" loading="lazy"
      alt="Logo ITAUSA"
@@ -3871,8 +3811,8 @@ Blue Chips
 </span>
 </td>
 
-<td>7.71</td>
-<td>1.49</td>
+<td>7.66</td>
+<td>1.48</td>
 <td>18.93%</td>
 <td>2.69%</td>
 
@@ -3882,7 +3822,7 @@ Blue Chips
 
 <td>
 <span style="font-size:15px;font-weight:700;color:#22c55e">
-48.6%
+48.92%
 </span>
 </td>
 
@@ -3896,28 +3836,28 @@ Blue Chips
 
 </tr>
 
-<tr onclick="window.location='acoes/SANB3.html'"
+<tr onclick="window.location='acoes/SANB4.html'"
     tabindex="0"
-    onkeypress="if(event.key==='Enter') window.location='acoes/SANB3.html'"
-    aria-label="Ver análise de SANTANDER BR (SANB3)"
+    onkeypress="if(event.key==='Enter') window.location='acoes/SANB4.html'"
+    aria-label="Ver análise de SANTANDER BR (SANB4)"
     data-setor="Serviços Financeiros"
     data-categoria="Blue Chips"
     data-score="80"
-    data-variacao="-19.110276838627012">
+    data-variacao="-22.655299937540722">
 
 <td>
-<span style="color:#cbd5e1;font-size:12px">#55 </span>
+<span style="color:#cbd5e1;font-size:12px">#54 </span>
 <div style="display:flex;align-items:center;gap:8px">
-<img src="logos/SANB3.png" loading="lazy"
+<img src="logos/SANB4.png" loading="lazy"
      alt="Logo SANTANDER BR"
      loading="lazy"
      onerror="this.onerror=null;this.src='logos/default.svg';"
      style="width:20px;height:20px;object-fit:contain">
-<a class="ticker" href="acoes/SANB3.html" aria-label="Ver análise completa de SANTANDER BR">
-SANB3
+<a class="ticker" href="acoes/SANB4.html" aria-label="Ver análise completa de SANTANDER BR">
+SANB4
 </a>
 </div>
-<span class="empresa">SANTANDER BR </span>
+<span class="empresa">SANTANDER BR <span style="background:#22c55e20;color:#22c55e;padding:2px 8px;border-radius:6px;font-size:11px;margin-left:6px;">ALTO DY</span></span>
 </td>
 
 <td>Serviços Financeiros</td>
@@ -3931,10 +3871,10 @@ Blue Chips
 </span>
 </td>
 
-<td>7.82</td>
-<td>0.38</td>
+<td>7.79</td>
+<td>0.37</td>
 <td>10.2%</td>
-<td>7.4%</td>
+<td>8.4%</td>
 
 <td style="font-weight:600;color:#22c55e">
 80
@@ -3942,11 +3882,131 @@ Blue Chips
 
 <td>
 <span style="font-size:15px;font-weight:700;color:#22c55e">
-47.84%
+48.06%
 </span>
 </td>
 
-<td>R$ 24.75</td>
+<td>R$ 24.45</td>
+
+<td style="text-align:center;" aria-label="Risco: Baixo">
+<span style="font-size:18px;display:inline-block;" title="Baixo">
+🟢
+</span>
+</td>
+
+</tr>
+
+<tr onclick="window.location='acoes/GGPS3.html'"
+    tabindex="0"
+    onkeypress="if(event.key==='Enter') window.location='acoes/GGPS3.html'"
+    aria-label="Ver análise de GPS (GGPS3)"
+    data-setor="Indústria"
+    data-categoria="Small Caps"
+    data-score="45"
+    data-variacao="-43.286023382095664">
+
+<td>
+<span style="color:#cbd5e1;font-size:12px">#55 </span>
+<div style="display:flex;align-items:center;gap:8px">
+<img src="logos/GGPS3.png" loading="lazy"
+     alt="Logo GPS"
+     loading="lazy"
+     onerror="this.onerror=null;this.src='logos/default.svg';"
+     style="width:20px;height:20px;object-fit:contain">
+<a class="ticker" href="acoes/GGPS3.html" aria-label="Ver análise completa de GPS">
+GGPS3
+</a>
+</div>
+<span class="empresa">GPS </span>
+</td>
+
+<td>Indústria</td>
+
+<td>
+<span class="badge" style="
+background:#facc1520;
+color:#facc15;
+border:1px solid #facc15">
+Small Caps
+</span>
+</td>
+
+<td>7.87</td>
+<td>1.68</td>
+<td>21.65%</td>
+<td>3.17%</td>
+
+<td style="font-weight:600;color:#eab308">
+45
+</td>
+
+<td>
+<span style="font-size:15px;font-weight:700;color:#22c55e">
+47.53%
+</span>
+</td>
+
+<td>R$ 19.8</td>
+
+<td style="text-align:center;" aria-label="Risco: Baixo">
+<span style="font-size:18px;display:inline-block;" title="Baixo">
+🟢
+</span>
+</td>
+
+</tr>
+
+<tr onclick="window.location='acoes/RENT4.html'"
+    tabindex="0"
+    onkeypress="if(event.key==='Enter') window.location='acoes/RENT4.html'"
+    aria-label="Ver análise de LOCALIZA (RENT4)"
+    data-setor="Indústria"
+    data-categoria="Mid Caps"
+    data-score="100"
+    data-variacao="0.0">
+
+<td>
+<span style="color:#cbd5e1;font-size:12px">#56 </span>
+<div style="display:flex;align-items:center;gap:8px">
+<img src="logos/RENT4.png" loading="lazy"
+     alt="Logo LOCALIZA"
+     loading="lazy"
+     onerror="this.onerror=null;this.src='logos/default.svg';"
+     style="width:20px;height:20px;object-fit:contain">
+<a class="ticker" href="acoes/RENT4.html" aria-label="Ver análise completa de LOCALIZA">
+RENT4
+</a>
+</div>
+<span class="empresa">LOCALIZA </span>
+</td>
+
+<td>Indústria</td>
+
+<td>
+<span class="badge" style="
+background:#22c55e20;
+color:#22c55e;
+border:1px solid #22c55e">
+Mid Caps
+</span>
+</td>
+
+<td>7.94</td>
+<td>1.13</td>
+<td>16.28%</td>
+<td>5.92%</td>
+
+<td style="font-weight:600;color:#22c55e">
+100
+</td>
+
+<td>
+<span style="font-size:15px;font-weight:700;color:#22c55e">
+47.06%
+</span>
+</td>
+
+<td>R$ 53.1</td>
 
 <td style="text-align:center;" aria-label="Risco: Baixo">
 <span style="font-size:18px;display:inline-block;" title="Baixo">
@@ -3963,10 +4023,10 @@ Blue Chips
     data-setor="Utilidades Públicas"
     data-categoria="Mid Caps"
     data-score="80"
-    data-variacao="9.996878883891739">
+    data-variacao="10.621686048610995">
 
 <td>
-<span style="color:#cbd5e1;font-size:12px">#56 </span>
+<span style="color:#cbd5e1;font-size:12px">#57 </span>
 <div style="display:flex;align-items:center;gap:8px">
 <img src="logos/ISAE3.png" loading="lazy"
      alt="Logo ISA ENERGIA EJ"
@@ -3991,7 +4051,7 @@ Mid Caps
 </span>
 </td>
 
-<td>7.97</td>
+<td>8.01</td>
 <td>1.04</td>
 <td>13.19%</td>
 <td>7.09%</td>
@@ -4002,11 +4062,71 @@ Mid Caps
 
 <td>
 <span style="font-size:15px;font-weight:700;color:#22c55e">
-46.89%
+46.59%
 </span>
 </td>
 
 <td>R$ 66.3</td>
+
+<td style="text-align:center;" aria-label="Risco: Baixo">
+<span style="font-size:18px;display:inline-block;" title="Baixo">
+🟢
+</span>
+</td>
+
+</tr>
+
+<tr onclick="window.location='acoes/SANB3.html'"
+    tabindex="0"
+    onkeypress="if(event.key==='Enter') window.location='acoes/SANB3.html'"
+    aria-label="Ver análise de SANTANDER BR (SANB3)"
+    data-setor="Serviços Financeiros"
+    data-categoria="Blue Chips"
+    data-score="80"
+    data-variacao="-17.418544651168823">
+
+<td>
+<span style="color:#cbd5e1;font-size:12px">#58 </span>
+<div style="display:flex;align-items:center;gap:8px">
+<img src="logos/SANB3.png" loading="lazy"
+     alt="Logo SANTANDER BR"
+     loading="lazy"
+     onerror="this.onerror=null;this.src='logos/default.svg';"
+     style="width:20px;height:20px;object-fit:contain">
+<a class="ticker" href="acoes/SANB3.html" aria-label="Ver análise completa de SANTANDER BR">
+SANB3
+</a>
+</div>
+<span class="empresa">SANTANDER BR </span>
+</td>
+
+<td>Serviços Financeiros</td>
+
+<td>
+<span class="badge" style="
+background:#3b82f620;
+color:#3b82f6;
+border:1px solid #3b82f6">
+Blue Chips
+</span>
+</td>
+
+<td>8.09</td>
+<td>0.38</td>
+<td>10.2%</td>
+<td>7.4%</td>
+
+<td style="font-weight:600;color:#22c55e">
+80
+</td>
+
+<td>
+<span style="font-size:15px;font-weight:700;color:#22c55e">
+46.09%
+</span>
+</td>
+
+<td>R$ 24.45</td>
 
 <td style="text-align:center;" aria-label="Risco: Baixo">
 <span style="font-size:18px;display:inline-block;" title="Baixo">
@@ -4023,10 +4143,10 @@ Mid Caps
     data-setor="Utilidades Públicas"
     data-categoria="Mid Caps"
     data-score="100"
-    data-variacao="-10.301333005417296">
+    data-variacao="-9.880874252665544">
 
 <td>
-<span style="color:#cbd5e1;font-size:12px">#57 </span>
+<span style="color:#cbd5e1;font-size:12px">#59 </span>
 <div style="display:flex;align-items:center;gap:8px">
 <img src="logos/TAEE3.png" loading="lazy"
      alt="Logo TAESA"
@@ -4051,7 +4171,7 @@ Mid Caps
 </span>
 </td>
 
-<td>8.05</td>
+<td>8.09</td>
 <td>0.54</td>
 <td>20.87%</td>
 <td>8.14%</td>
@@ -4062,7 +4182,7 @@ Mid Caps
 
 <td>
 <span style="font-size:15px;font-weight:700;color:#22c55e">
-46.33%
+46.08%
 </span>
 </td>
 
@@ -4076,6 +4196,66 @@ Mid Caps
 
 </tr>
 
+<tr onclick="window.location='acoes/TFCO4.html'"
+    tabindex="0"
+    onkeypress="if(event.key==='Enter') window.location='acoes/TFCO4.html'"
+    aria-label="Ver análise de TRACK FIELD (TFCO4)"
+    data-setor="Consumo Cíclico"
+    data-categoria="Small Caps"
+    data-score="45"
+    data-variacao="-45.26774437014441">
+
+<td>
+<span style="color:#cbd5e1;font-size:12px">#60 </span>
+<div style="display:flex;align-items:center;gap:8px">
+<img src="logos/TFCO4.png" loading="lazy"
+     alt="Logo TRACK FIELD"
+     loading="lazy"
+     onerror="this.onerror=null;this.src='logos/default.svg';"
+     style="width:20px;height:20px;object-fit:contain">
+<a class="ticker" href="acoes/TFCO4.html" aria-label="Ver análise completa de TRACK FIELD">
+TFCO4
+</a>
+</div>
+<span class="empresa">TRACK FIELD </span>
+</td>
+
+<td>Consumo Cíclico</td>
+
+<td>
+<span class="badge" style="
+background:#facc1520;
+color:#facc15;
+border:1px solid #facc15">
+Small Caps
+</span>
+</td>
+
+<td>8.14</td>
+<td>2.18</td>
+<td>25.7%</td>
+<td>2.96%</td>
+
+<td style="font-weight:600;color:#eab308">
+45
+</td>
+
+<td>
+<span style="font-size:15px;font-weight:700;color:#22c55e">
+45.74%
+</span>
+</td>
+
+<td>R$ 16.2</td>
+
+<td style="text-align:center;" aria-label="Risco: Médio">
+<span style="font-size:18px;display:inline-block;" title="Médio">
+🟡
+</span>
+</td>
+
+</tr>
+
 <tr onclick="window.location='acoes/TAEE4.html'"
     tabindex="0"
     onkeypress="if(event.key==='Enter') window.location='acoes/TAEE4.html'"
@@ -4083,10 +4263,10 @@ Mid Caps
     data-setor="Utilidades Públicas"
     data-categoria="Mid Caps"
     data-score="100"
-    data-variacao="-11.40110407448825">
+    data-variacao="-10.920330403601378">
 
 <td>
-<span style="color:#cbd5e1;font-size:12px">#58 </span>
+<span style="color:#cbd5e1;font-size:12px">#61 </span>
 <div style="display:flex;align-items:center;gap:8px">
 <img src="logos/TAEE4.png" loading="lazy"
      alt="Logo TAESA"
@@ -4122,11 +4302,11 @@ Mid Caps
 
 <td>
 <span style="font-size:15px;font-weight:700;color:#22c55e">
-45.57%
+45.62%
 </span>
 </td>
 
-<td>R$ 23.7</td>
+<td>R$ 23.85</td>
 
 <td style="text-align:center;" aria-label="Risco: Baixo">
 <span style="font-size:18px;display:inline-block;" title="Baixo">
@@ -4143,10 +4323,10 @@ Mid Caps
     data-setor="Indústria"
     data-categoria="Small Caps"
     data-score="45"
-    data-variacao="13.09949812975391">
+    data-variacao="12.741586964548915">
 
 <td>
-<span style="color:#cbd5e1;font-size:12px">#59 </span>
+<span style="color:#cbd5e1;font-size:12px">#62 </span>
 <div style="display:flex;align-items:center;gap:8px">
 <img src="logos/INTB3.png" loading="lazy"
      alt="Logo INTELBRAS"
@@ -4171,8 +4351,8 @@ Small Caps
 </span>
 </td>
 
-<td>8.27</td>
-<td>1.54</td>
+<td>8.25</td>
+<td>1.53</td>
 <td>19.08%</td>
 <td>2.19%</td>
 
@@ -4182,7 +4362,7 @@ Small Caps
 
 <td>
 <span style="font-size:15px;font-weight:700;color:#22c55e">
-44.85%
+45.03%
 </span>
 </td>
 
@@ -4196,194 +4376,14 @@ Small Caps
 
 </tr>
 
-<tr onclick="window.location='acoes/CPFE3.html'"
-    tabindex="0"
-    onkeypress="if(event.key==='Enter') window.location='acoes/CPFE3.html'"
-    aria-label="Ver análise de CPFL ENERGIA (CPFE3)"
-    data-setor="Utilidades Públicas"
-    data-categoria="Mid Caps"
-    data-score="75"
-    data-variacao="-14.998996796556844">
-
-<td>
-<span style="color:#cbd5e1;font-size:12px">#60 </span>
-<div style="display:flex;align-items:center;gap:8px">
-<img src="logos/CPFE3.png" loading="lazy"
-     alt="Logo CPFL ENERGIA"
-     loading="lazy"
-     onerror="this.onerror=null;this.src='logos/default.svg';"
-     style="width:20px;height:20px;object-fit:contain">
-<a class="ticker" href="acoes/CPFE3.html" aria-label="Ver análise completa de CPFL ENERGIA">
-CPFE3
-</a>
-</div>
-<span class="empresa">CPFL ENERGIA <span style="background:#22c55e20;color:#22c55e;padding:2px 8px;border-radius:6px;font-size:11px;margin-left:6px;">ALTO DY</span></span>
-</td>
-
-<td>Utilidades Públicas</td>
-
-<td>
-<span class="badge" style="
-background:#22c55e20;
-color:#22c55e;
-border:1px solid #22c55e">
-Mid Caps
-</span>
-</td>
-
-<td>8.28</td>
-<td>2.04</td>
-<td>25.51%</td>
-<td>8.8%</td>
-
-<td style="font-weight:600;color:#22c55e">
-75
-</td>
-
-<td>
-<span style="font-size:15px;font-weight:700;color:#22c55e">
-44.8%
-</span>
-</td>
-
-<td>R$ 76.8</td>
-
-<td style="text-align:center;" aria-label="Risco: Baixo">
-<span style="font-size:18px;display:inline-block;" title="Baixo">
-🟢
-</span>
-</td>
-
-</tr>
-
-<tr onclick="window.location='acoes/ECOR3.html'"
-    tabindex="0"
-    onkeypress="if(event.key==='Enter') window.location='acoes/ECOR3.html'"
-    aria-label="Ver análise de ECORODOVIAS (ECOR3)"
-    data-setor="Indústria"
-    data-categoria="Small Caps"
-    data-score="50"
-    data-variacao="-33.93574399091827">
-
-<td>
-<span style="color:#cbd5e1;font-size:12px">#61 </span>
-<div style="display:flex;align-items:center;gap:8px">
-<img src="logos/ECOR3.png" loading="lazy"
-     alt="Logo ECORODOVIAS"
-     loading="lazy"
-     onerror="this.onerror=null;this.src='logos/default.svg';"
-     style="width:20px;height:20px;object-fit:contain">
-<a class="ticker" href="acoes/ECOR3.html" aria-label="Ver análise completa de ECORODOVIAS">
-ECOR3
-</a>
-</div>
-<span class="empresa">ECORODOVIAS </span>
-</td>
-
-<td>Indústria</td>
-
-<td>
-<span class="badge" style="
-background:#facc1520;
-color:#facc15;
-border:1px solid #facc15">
-Small Caps
-</span>
-</td>
-
-<td>8.33</td>
-<td>1.01</td>
-<td>10.74%</td>
-<td>4.6%</td>
-
-<td style="font-weight:600;color:#eab308">
-50
-</td>
-
-<td>
-<span style="font-size:15px;font-weight:700;color:#22c55e">
-44.47%
-</span>
-</td>
-
-<td>R$ 11.85</td>
-
-<td style="text-align:center;" aria-label="Risco: Baixo">
-<span style="font-size:18px;display:inline-block;" title="Baixo">
-🟢
-</span>
-</td>
-
-</tr>
-
-<tr onclick="window.location='acoes/TFCO4.html'"
-    tabindex="0"
-    onkeypress="if(event.key==='Enter') window.location='acoes/TFCO4.html'"
-    aria-label="Ver análise de TRACK FIELD (TFCO4)"
-    data-setor="Consumo Cíclico"
-    data-categoria="Small Caps"
-    data-score="45"
-    data-variacao="-43.960147576057906">
-
-<td>
-<span style="color:#cbd5e1;font-size:12px">#62 </span>
-<div style="display:flex;align-items:center;gap:8px">
-<img src="logos/TFCO4.png" loading="lazy"
-     alt="Logo TRACK FIELD"
-     loading="lazy"
-     onerror="this.onerror=null;this.src='logos/default.svg';"
-     style="width:20px;height:20px;object-fit:contain">
-<a class="ticker" href="acoes/TFCO4.html" aria-label="Ver análise completa de TRACK FIELD">
-TFCO4
-</a>
-</div>
-<span class="empresa">TRACK FIELD </span>
-</td>
-
-<td>Consumo Cíclico</td>
-
-<td>
-<span class="badge" style="
-background:#facc1520;
-color:#facc15;
-border:1px solid #facc15">
-Small Caps
-</span>
-</td>
-
-<td>8.33</td>
-<td>2.23</td>
-<td>25.7%</td>
-<td>2.96%</td>
-
-<td style="font-weight:600;color:#eab308">
-45
-</td>
-
-<td>
-<span style="font-size:15px;font-weight:700;color:#22c55e">
-44.44%
-</span>
-</td>
-
-<td>R$ 16.2</td>
-
-<td style="text-align:center;" aria-label="Risco: Médio">
-<span style="font-size:18px;display:inline-block;" title="Médio">
-🟡
-</span>
-</td>
-
-</tr>
-
 <tr onclick="window.location='acoes/ALPA3.html'"
     tabindex="0"
     onkeypress="if(event.key==='Enter') window.location='acoes/ALPA3.html'"
     aria-label="Ver análise de ALPARGATAS (ALPA3)"
     data-setor="Consumo Cíclico"
     data-categoria="Small Caps"
-    data-score="60"
-    data-variacao="-22.323048420691165">
+    data-score="85"
+    data-variacao="-23.59346890623772">
 
 <td>
 <span style="color:#cbd5e1;font-size:12px">#63 </span>
@@ -4411,22 +4411,142 @@ Small Caps
 </span>
 </td>
 
-<td>8.39</td>
-<td>1.52</td>
+<td>8.25</td>
+<td>1.5</td>
 <td>17.38%</td>
 <td>5.75%</td>
 
-<td style="font-weight:600;color:#eab308">
-60
+<td style="font-weight:600;color:#22c55e">
+85
 </td>
 
 <td>
 <span style="font-size:15px;font-weight:700;color:#22c55e">
-44.05%
+44.97%
 </span>
 </td>
 
 <td>R$ 15.3</td>
+
+<td style="text-align:center;" aria-label="Risco: Baixo">
+<span style="font-size:18px;display:inline-block;" title="Baixo">
+🟢
+</span>
+</td>
+
+</tr>
+
+<tr onclick="window.location='acoes/CPFE3.html'"
+    tabindex="0"
+    onkeypress="if(event.key==='Enter') window.location='acoes/CPFE3.html'"
+    aria-label="Ver análise de CPFL ENERGIA (CPFE3)"
+    data-setor="Utilidades Públicas"
+    data-categoria="Mid Caps"
+    data-score="75"
+    data-variacao="-14.698211697115019">
+
+<td>
+<span style="color:#cbd5e1;font-size:12px">#64 </span>
+<div style="display:flex;align-items:center;gap:8px">
+<img src="logos/CPFE3.png" loading="lazy"
+     alt="Logo CPFL ENERGIA"
+     loading="lazy"
+     onerror="this.onerror=null;this.src='logos/default.svg';"
+     style="width:20px;height:20px;object-fit:contain">
+<a class="ticker" href="acoes/CPFE3.html" aria-label="Ver análise completa de CPFL ENERGIA">
+CPFE3
+</a>
+</div>
+<span class="empresa">CPFL ENERGIA <span style="background:#22c55e20;color:#22c55e;padding:2px 8px;border-radius:6px;font-size:11px;margin-left:6px;">ALTO DY</span></span>
+</td>
+
+<td>Utilidades Públicas</td>
+
+<td>
+<span class="badge" style="
+background:#22c55e20;
+color:#22c55e;
+border:1px solid #22c55e">
+Mid Caps
+</span>
+</td>
+
+<td>8.31</td>
+<td>2.05</td>
+<td>25.51%</td>
+<td>8.8%</td>
+
+<td style="font-weight:600;color:#22c55e">
+75
+</td>
+
+<td>
+<span style="font-size:15px;font-weight:700;color:#22c55e">
+44.61%
+</span>
+</td>
+
+<td>R$ 76.8</td>
+
+<td style="text-align:center;" aria-label="Risco: Baixo">
+<span style="font-size:18px;display:inline-block;" title="Baixo">
+🟢
+</span>
+</td>
+
+</tr>
+
+<tr onclick="window.location='acoes/ECOR3.html'"
+    tabindex="0"
+    onkeypress="if(event.key==='Enter') window.location='acoes/ECOR3.html'"
+    aria-label="Ver análise de ECORODOVIAS (ECOR3)"
+    data-setor="Indústria"
+    data-categoria="Small Caps"
+    data-score="50"
+    data-variacao="-33.032128004540866">
+
+<td>
+<span style="color:#cbd5e1;font-size:12px">#65 </span>
+<div style="display:flex;align-items:center;gap:8px">
+<img src="logos/ECOR3.png" loading="lazy"
+     alt="Logo ECORODOVIAS"
+     loading="lazy"
+     onerror="this.onerror=null;this.src='logos/default.svg';"
+     style="width:20px;height:20px;object-fit:contain">
+<a class="ticker" href="acoes/ECOR3.html" aria-label="Ver análise completa de ECORODOVIAS">
+ECOR3
+</a>
+</div>
+<span class="empresa">ECORODOVIAS </span>
+</td>
+
+<td>Indústria</td>
+
+<td>
+<span class="badge" style="
+background:#facc1520;
+color:#facc15;
+border:1px solid #facc15">
+Small Caps
+</span>
+</td>
+
+<td>8.44</td>
+<td>1.03</td>
+<td>10.74%</td>
+<td>4.6%</td>
+
+<td style="font-weight:600;color:#eab308">
+50
+</td>
+
+<td>
+<span style="font-size:15px;font-weight:700;color:#22c55e">
+43.71%
+</span>
+</td>
+
+<td>R$ 11.85</td>
 
 <td style="text-align:center;" aria-label="Risco: Baixo">
 <span style="font-size:18px;display:inline-block;" title="Baixo">
@@ -4446,7 +4566,7 @@ Small Caps
     data-variacao="0.0">
 
 <td>
-<span style="color:#cbd5e1;font-size:12px">#64 </span>
+<span style="color:#cbd5e1;font-size:12px">#66 </span>
 <div style="display:flex;align-items:center;gap:8px">
 <img src="logos/HYPE3.png" loading="lazy"
      alt="Logo HYPERA"
@@ -4471,7 +4591,7 @@ Mid Caps
 </span>
 </td>
 
-<td>8.63</td>
+<td>8.46</td>
 <td>1.09</td>
 <td>13.41%</td>
 <td>4.58%</td>
@@ -4482,71 +4602,11 @@ Mid Caps
 
 <td>
 <span style="font-size:15px;font-weight:700;color:#22c55e">
-42.46%
+43.57%
 </span>
 </td>
 
-<td>R$ 39.9</td>
-
-<td style="text-align:center;" aria-label="Risco: Baixo">
-<span style="font-size:18px;display:inline-block;" title="Baixo">
-🟢
-</span>
-</td>
-
-</tr>
-
-<tr onclick="window.location='acoes/CEEB3.html'"
-    tabindex="0"
-    onkeypress="if(event.key==='Enter') window.location='acoes/CEEB3.html'"
-    aria-label="Ver análise de COELBA (CEEB3)"
-    data-setor="Utilidades Públicas"
-    data-categoria="Mid Caps"
-    data-score="85"
-    data-variacao="-4.23404612439744">
-
-<td>
-<span style="color:#cbd5e1;font-size:12px">#65 </span>
-<div style="display:flex;align-items:center;gap:8px">
-<img src="logos/CEEB3.png" loading="lazy"
-     alt="Logo COELBA"
-     loading="lazy"
-     onerror="this.onerror=null;this.src='logos/default.svg';"
-     style="width:20px;height:20px;object-fit:contain">
-<a class="ticker" href="acoes/CEEB3.html" aria-label="Ver análise completa de COELBA">
-CEEB3
-</a>
-</div>
-<span class="empresa">COELBA </span>
-</td>
-
-<td>Utilidades Públicas</td>
-
-<td>
-<span class="badge" style="
-background:#22c55e20;
-color:#22c55e;
-border:1px solid #22c55e">
-Mid Caps
-</span>
-</td>
-
-<td>8.69</td>
-<td>1.41</td>
-<td>17.08%</td>
-<td>4.42%</td>
-
-<td style="font-weight:600;color:#22c55e">
-85
-</td>
-
-<td>
-<span style="font-size:15px;font-weight:700;color:#22c55e">
-42.07%
-</span>
-</td>
-
-<td>R$ 77.7</td>
+<td>R$ 40.35</td>
 
 <td style="text-align:center;" aria-label="Risco: Baixo">
 <span style="font-size:18px;display:inline-block;" title="Baixo">
@@ -4563,10 +4623,10 @@ Mid Caps
     data-setor="Imobiliário"
     data-categoria="Mid Caps"
     data-score="60"
-    data-variacao="-15.60519715351974">
+    data-variacao="-15.665561022430948">
 
 <td>
-<span style="color:#cbd5e1;font-size:12px">#66 </span>
+<span style="color:#cbd5e1;font-size:12px">#67 </span>
 <div style="display:flex;align-items:center;gap:8px">
 <img src="logos/MULT3.png" loading="lazy"
      alt="Logo MULTIPLAN"
@@ -4591,7 +4651,7 @@ Mid Caps
 </span>
 </td>
 
-<td>8.88</td>
+<td>8.93</td>
 <td>1.96</td>
 <td>23.85%</td>
 <td>4.06%</td>
@@ -4602,71 +4662,11 @@ Mid Caps
 
 <td>
 <span style="font-size:15px;font-weight:700;color:#22c55e">
-40.83%
+40.49%
 </span>
 </td>
 
-<td>R$ 47.25</td>
-
-<td style="text-align:center;" aria-label="Risco: Baixo">
-<span style="font-size:18px;display:inline-block;" title="Baixo">
-🟢
-</span>
-</td>
-
-</tr>
-
-<tr onclick="window.location='acoes/CMIG3.html'"
-    tabindex="0"
-    onkeypress="if(event.key==='Enter') window.location='acoes/CMIG3.html'"
-    aria-label="Ver análise de CEMIG (CMIG3)"
-    data-setor="Utilidades Públicas"
-    data-categoria="Mid Caps"
-    data-score="50"
-    data-variacao="9.342775855818212">
-
-<td>
-<span style="color:#cbd5e1;font-size:12px">#67 </span>
-<div style="display:flex;align-items:center;gap:8px">
-<img src="logos/CMIG3.png" loading="lazy"
-     alt="Logo CEMIG"
-     loading="lazy"
-     onerror="this.onerror=null;this.src='logos/default.svg';"
-     style="width:20px;height:20px;object-fit:contain">
-<a class="ticker" href="acoes/CMIG3.html" aria-label="Ver análise completa de CEMIG">
-CMIG3
-</a>
-</div>
-<span class="empresa">CEMIG </span>
-</td>
-
-<td>Utilidades Públicas</td>
-
-<td>
-<span class="badge" style="
-background:#22c55e20;
-color:#22c55e;
-border:1px solid #22c55e">
-Mid Caps
-</span>
-</td>
-
-<td>10.28</td>
-<td>1.58</td>
-<td>18.56%</td>
-<td>7.39%</td>
-
-<td style="font-weight:600;color:#eab308">
-50
-</td>
-
-<td>
-<span style="font-size:15px;font-weight:700;color:#22c55e">
-31.43%
-</span>
-</td>
-
-<td>R$ 24.75</td>
+<td>R$ 46.95</td>
 
 <td style="text-align:center;" aria-label="Risco: Baixo">
 <span style="font-size:18px;display:inline-block;" title="Baixo">
@@ -4683,7 +4683,7 @@ Mid Caps
     data-setor="Utilidades Públicas"
     data-categoria="Mid Caps"
     data-score="40"
-    data-variacao="-1.4558676136881337">
+    data-variacao="-2.63876221922361">
 
 <td>
 <span style="color:#cbd5e1;font-size:12px">#68 </span>
@@ -4711,8 +4711,8 @@ Mid Caps
 </span>
 </td>
 
-<td>10.41</td>
-<td>1.11</td>
+<td>10.29</td>
+<td>1.09</td>
 <td>13.18%</td>
 <td>2.59%</td>
 
@@ -4722,11 +4722,71 @@ Mid Caps
 
 <td>
 <span style="font-size:15px;font-weight:700;color:#22c55e">
-30.58%
+31.41%
 </span>
 </td>
 
 <td>R$ 15.6</td>
+
+<td style="text-align:center;" aria-label="Risco: Baixo">
+<span style="font-size:18px;display:inline-block;" title="Baixo">
+🟢
+</span>
+</td>
+
+</tr>
+
+<tr onclick="window.location='acoes/CMIG3.html'"
+    tabindex="0"
+    onkeypress="if(event.key==='Enter') window.location='acoes/CMIG3.html'"
+    aria-label="Ver análise de CEMIG (CMIG3)"
+    data-setor="Utilidades Públicas"
+    data-categoria="Mid Caps"
+    data-score="50"
+    data-variacao="8.054123473783175">
+
+<td>
+<span style="color:#cbd5e1;font-size:12px">#69 </span>
+<div style="display:flex;align-items:center;gap:8px">
+<img src="logos/CMIG3.png" loading="lazy"
+     alt="Logo CEMIG"
+     loading="lazy"
+     onerror="this.onerror=null;this.src='logos/default.svg';"
+     style="width:20px;height:20px;object-fit:contain">
+<a class="ticker" href="acoes/CMIG3.html" aria-label="Ver análise completa de CEMIG">
+CMIG3
+</a>
+</div>
+<span class="empresa">CEMIG </span>
+</td>
+
+<td>Utilidades Públicas</td>
+
+<td>
+<span class="badge" style="
+background:#22c55e20;
+color:#22c55e;
+border:1px solid #22c55e">
+Mid Caps
+</span>
+</td>
+
+<td>10.35</td>
+<td>1.56</td>
+<td>18.56%</td>
+<td>7.39%</td>
+
+<td style="font-weight:600;color:#eab308">
+50
+</td>
+
+<td>
+<span style="font-size:15px;font-weight:700;color:#22c55e">
+30.99%
+</span>
+</td>
+
+<td>R$ 24.3</td>
 
 <td style="text-align:center;" aria-label="Risco: Baixo">
 <span style="font-size:18px;display:inline-block;" title="Baixo">
@@ -4743,10 +4803,10 @@ Mid Caps
     data-setor="Consumo Cíclico"
     data-categoria="Small Caps"
     data-score="35"
-    data-variacao="-7.068066465274396">
+    data-variacao="-6.631764627853565">
 
 <td>
-<span style="color:#cbd5e1;font-size:12px">#69 </span>
+<span style="color:#cbd5e1;font-size:12px">#70 </span>
 <div style="display:flex;align-items:center;gap:8px">
 <img src="logos/ALPA4.png" loading="lazy"
      alt="Logo ALPARGATAS"
@@ -4771,8 +4831,8 @@ Small Caps
 </span>
 </td>
 
-<td>10.44</td>
-<td>1.9</td>
+<td>10.49</td>
+<td>1.91</td>
 <td>17.38%</td>
 <td>5.08%</td>
 
@@ -4782,7 +4842,7 @@ Small Caps
 
 <td>
 <span style="font-size:15px;font-weight:700;color:#22c55e">
-30.39%
+30.07%
 </span>
 </td>
 
@@ -4803,10 +4863,10 @@ Small Caps
     data-setor="Utilidades Públicas"
     data-categoria="Small Caps"
     data-score="35"
-    data-variacao="-24.50947458158213">
+    data-variacao="-23.511805010231303">
 
 <td>
-<span style="color:#cbd5e1;font-size:12px">#70 </span>
+<span style="color:#cbd5e1;font-size:12px">#71 </span>
 <div style="display:flex;align-items:center;gap:8px">
 <img src="logos/CEBR5.png" loading="lazy"
      alt="Logo CEB A"
@@ -4831,7 +4891,7 @@ Small Caps
 </span>
 </td>
 
-<td>10.64</td>
+<td>10.65</td>
 <td>1.79</td>
 <td>17.95%</td>
 <td>14.43%</td>
@@ -4842,71 +4902,11 @@ Small Caps
 
 <td>
 <span style="font-size:15px;font-weight:700;color:#22c55e">
-29.07%
+29.01%
 </span>
 </td>
 
-<td>R$ 32.0</td>
-
-<td style="text-align:center;" aria-label="Risco: Baixo">
-<span style="font-size:18px;display:inline-block;" title="Baixo">
-🟢
-</span>
-</td>
-
-</tr>
-
-<tr onclick="window.location='acoes/SAUD3.html'"
-    tabindex="0"
-    onkeypress="if(event.key==='Enter') window.location='acoes/SAUD3.html'"
-    aria-label="Ver análise de BRADSAUDE (SAUD3)"
-    data-setor="Saúde"
-    data-categoria="Mid Caps"
-    data-score="35"
-    data-variacao="0.0">
-
-<td>
-<span style="color:#cbd5e1;font-size:12px">#71 </span>
-<div style="display:flex;align-items:center;gap:8px">
-<img src="logos/SAUD3.png" loading="lazy"
-     alt="Logo BRADSAUDE"
-     loading="lazy"
-     onerror="this.onerror=null;this.src='logos/default.svg';"
-     style="width:20px;height:20px;object-fit:contain">
-<a class="ticker" href="acoes/SAUD3.html" aria-label="Ver análise completa de BRADSAUDE">
-SAUD3
-</a>
-</div>
-<span class="empresa">BRADSAUDE </span>
-</td>
-
-<td>Saúde</td>
-
-<td>
-<span class="badge" style="
-background:#22c55e20;
-color:#22c55e;
-border:1px solid #22c55e">
-Mid Caps
-</span>
-</td>
-
-<td>10.68</td>
-<td>2.26</td>
-<td>19.98%</td>
-<td>4.94%</td>
-
-<td style="font-weight:600;color:#eab308">
-35
-</td>
-
-<td>
-<span style="font-size:15px;font-weight:700;color:#22c55e">
-28.78%
-</span>
-</td>
-
-<td>R$ 21.3</td>
+<td>R$ 32.4</td>
 
 <td style="text-align:center;" aria-label="Risco: Baixo">
 <span style="font-size:18px;display:inline-block;" title="Baixo">
@@ -4923,7 +4923,7 @@ Mid Caps
     data-setor="Utilidades Públicas"
     data-categoria="Small Caps"
     data-score="35"
-    data-variacao="-26.84010427968605">
+    data-variacao="-26.269037329934637">
 
 <td>
 <span style="color:#cbd5e1;font-size:12px">#72 </span>
@@ -4951,8 +4951,8 @@ Small Caps
 </span>
 </td>
 
-<td>10.78</td>
-<td>1.82</td>
+<td>10.81</td>
+<td>1.81</td>
 <td>17.95%</td>
 <td>14.2%</td>
 
@@ -4962,11 +4962,71 @@ Small Caps
 
 <td>
 <span style="font-size:15px;font-weight:700;color:#22c55e">
-28.16%
+27.94%
 </span>
 </td>
 
-<td>R$ 32.1</td>
+<td>R$ 32.25</td>
+
+<td style="text-align:center;" aria-label="Risco: Baixo">
+<span style="font-size:18px;display:inline-block;" title="Baixo">
+🟢
+</span>
+</td>
+
+</tr>
+
+<tr onclick="window.location='acoes/SAUD3.html'"
+    tabindex="0"
+    onkeypress="if(event.key==='Enter') window.location='acoes/SAUD3.html'"
+    aria-label="Ver análise de BRADSAUDE (SAUD3)"
+    data-setor="Saúde"
+    data-categoria="Mid Caps"
+    data-score="35"
+    data-variacao="0.0">
+
+<td>
+<span style="color:#cbd5e1;font-size:12px">#73 </span>
+<div style="display:flex;align-items:center;gap:8px">
+<img src="logos/SAUD3.png" loading="lazy"
+     alt="Logo BRADSAUDE"
+     loading="lazy"
+     onerror="this.onerror=null;this.src='logos/default.svg';"
+     style="width:20px;height:20px;object-fit:contain">
+<a class="ticker" href="acoes/SAUD3.html" aria-label="Ver análise completa de BRADSAUDE">
+SAUD3
+</a>
+</div>
+<span class="empresa">BRADSAUDE </span>
+</td>
+
+<td>Saúde</td>
+
+<td>
+<span class="badge" style="
+background:#22c55e20;
+color:#22c55e;
+border:1px solid #22c55e">
+Mid Caps
+</span>
+</td>
+
+<td>10.96</td>
+<td>2.31</td>
+<td>19.98%</td>
+<td>4.94%</td>
+
+<td style="font-weight:600;color:#eab308">
+35
+</td>
+
+<td>
+<span style="font-size:15px;font-weight:700;color:#22c55e">
+26.95%
+</span>
+</td>
+
+<td>R$ 21.3</td>
 
 <td style="text-align:center;" aria-label="Risco: Baixo">
 <span style="font-size:18px;display:inline-block;" title="Baixo">
@@ -4983,10 +5043,10 @@ Small Caps
     data-setor="Utilidades Públicas"
     data-categoria="Mid Caps"
     data-score="35"
-    data-variacao="-20.508743556065056">
+    data-variacao="-19.713827959274923">
 
 <td>
-<span style="color:#cbd5e1;font-size:12px">#73 </span>
+<span style="color:#cbd5e1;font-size:12px">#74 </span>
 <div style="display:flex;align-items:center;gap:8px">
 <img src="logos/REDE3.png" loading="lazy"
      alt="Logo REDE ENERGIA"
@@ -5011,8 +5071,8 @@ Mid Caps
 </span>
 </td>
 
-<td>10.87</td>
-<td>1.87</td>
+<td>10.98</td>
+<td>1.89</td>
 <td>19.95%</td>
 <td>3.09%</td>
 
@@ -5022,7 +5082,7 @@ Mid Caps
 
 <td>
 <span style="font-size:15px;font-weight:700;color:#22c55e">
-27.54%
+26.81%
 </span>
 </td>
 
@@ -5043,10 +5103,10 @@ Mid Caps
     data-setor="Comunicação"
     data-categoria="Small Caps"
     data-score="35"
-    data-variacao="27.404713054814287">
+    data-variacao="27.7676891001088">
 
 <td>
-<span style="color:#cbd5e1;font-size:12px">#74 </span>
+<span style="color:#cbd5e1;font-size:12px">#75 </span>
 <div style="display:flex;align-items:center;gap:8px">
 <img src="logos/FIQE3.png" loading="lazy"
      alt="Logo UNIFIQUE"
@@ -5071,8 +5131,8 @@ Small Caps
 </span>
 </td>
 
-<td>11.14</td>
-<td>2.18</td>
+<td>11.17</td>
+<td>2.19</td>
 <td>18.02%</td>
 <td>9.71%</td>
 
@@ -5082,7 +5142,7 @@ Small Caps
 
 <td>
 <span style="font-size:15px;font-weight:700;color:#22c55e">
-25.71%
+25.5%
 </span>
 </td>
 
@@ -5103,10 +5163,10 @@ Small Caps
     data-setor="Utilidades Públicas"
     data-categoria="Mid Caps"
     data-score="40"
-    data-variacao="-9.799386219332582">
+    data-variacao="-9.259257760285571">
 
 <td>
-<span style="color:#cbd5e1;font-size:12px">#75 </span>
+<span style="color:#cbd5e1;font-size:12px">#76 </span>
 <div style="display:flex;align-items:center;gap:8px">
 <img src="logos/ALUP3.png" loading="lazy"
      alt="Logo ALUPAR"
@@ -5131,7 +5191,7 @@ Mid Caps
 </span>
 </td>
 
-<td>11.24</td>
+<td>11.31</td>
 <td>1.2</td>
 <td>13.18%</td>
 <td>2.4%</td>
@@ -5142,7 +5202,7 @@ Mid Caps
 
 <td>
 <span style="font-size:15px;font-weight:700;color:#22c55e">
-25.06%
+24.62%
 </span>
 </td>
 
@@ -5163,10 +5223,10 @@ Mid Caps
     data-setor="Consumo Cíclico"
     data-categoria="Small Caps"
     data-score="25"
-    data-variacao="-24.45140804984857">
+    data-variacao="-24.973876099266636">
 
 <td>
-<span style="color:#cbd5e1;font-size:12px">#76 </span>
+<span style="color:#cbd5e1;font-size:12px">#77 </span>
 <div style="display:flex;align-items:center;gap:8px">
 <img src="logos/RANI3.png" loading="lazy"
      alt="Logo IRANI"
@@ -5191,8 +5251,8 @@ Small Caps
 </span>
 </td>
 
-<td>11.48</td>
-<td>1.12</td>
+<td>11.4</td>
+<td>1.11</td>
 <td>10.03%</td>
 <td>3.38%</td>
 
@@ -5202,131 +5262,11 @@ Small Caps
 
 <td>
 <span style="font-size:15px;font-weight:700;color:#22c55e">
-23.49%
+24.02%
 </span>
 </td>
 
 <td>R$ 9.45</td>
-
-<td style="text-align:center;" aria-label="Risco: Baixo">
-<span style="font-size:18px;display:inline-block;" title="Baixo">
-🟢
-</span>
-</td>
-
-</tr>
-
-<tr onclick="window.location='acoes/CEBR6.html'"
-    tabindex="0"
-    onkeypress="if(event.key==='Enter') window.location='acoes/CEBR6.html'"
-    aria-label="Ver análise de CEB B (CEBR6)"
-    data-setor="Utilidades Públicas"
-    data-categoria="Small Caps"
-    data-score="35"
-    data-variacao="-20.865384838755073">
-
-<td>
-<span style="color:#cbd5e1;font-size:12px">#77 </span>
-<div style="display:flex;align-items:center;gap:8px">
-<img src="logos/CEBR6.png" loading="lazy"
-     alt="Logo CEB B"
-     loading="lazy"
-     onerror="this.onerror=null;this.src='logos/default.svg';"
-     style="width:20px;height:20px;object-fit:contain">
-<a class="ticker" href="acoes/CEBR6.html" aria-label="Ver análise completa de CEB B">
-CEBR6
-</a>
-</div>
-<span class="empresa">CEB B <span style="background:#22c55e20;color:#22c55e;padding:2px 8px;border-radius:6px;font-size:11px;margin-left:6px;">ALTO DY</span></span>
-</td>
-
-<td>Utilidades Públicas</td>
-
-<td>
-<span class="badge" style="
-background:#facc1520;
-color:#facc15;
-border:1px solid #facc15">
-Small Caps
-</span>
-</td>
-
-<td>11.54</td>
-<td>1.95</td>
-<td>17.95%</td>
-<td>14.59%</td>
-
-<td style="font-weight:600;color:#eab308">
-35
-</td>
-
-<td>
-<span style="font-size:15px;font-weight:700;color:#22c55e">
-23.05%
-</span>
-</td>
-
-<td>R$ 32.09</td>
-
-<td style="text-align:center;" aria-label="Risco: Baixo">
-<span style="font-size:18px;display:inline-block;" title="Baixo">
-🟢
-</span>
-</td>
-
-</tr>
-
-<tr onclick="window.location='acoes/ENMT4.html'"
-    tabindex="0"
-    onkeypress="if(event.key==='Enter') window.location='acoes/ENMT4.html'"
-    aria-label="Ver análise de ENERGISA MT (ENMT4)"
-    data-setor="Utilidades Públicas"
-    data-categoria="Small Caps"
-    data-score="40"
-    data-variacao="-46.557690547062805">
-
-<td>
-<span style="color:#cbd5e1;font-size:12px">#78 </span>
-<div style="display:flex;align-items:center;gap:8px">
-<img src="logos/ENMT4.png" loading="lazy"
-     alt="Logo ENERGISA MT"
-     loading="lazy"
-     onerror="this.onerror=null;this.src='logos/default.svg';"
-     style="width:20px;height:20px;object-fit:contain">
-<a class="ticker" href="acoes/ENMT4.html" aria-label="Ver análise completa de ENERGISA MT">
-ENMT4
-</a>
-</div>
-<span class="empresa">ENERGISA MT <span style="background:#22c55e20;color:#22c55e;padding:2px 8px;border-radius:6px;font-size:11px;margin-left:6px;">ALTO DY</span></span>
-</td>
-
-<td>Utilidades Públicas</td>
-
-<td>
-<span class="badge" style="
-background:#facc1520;
-color:#facc15;
-border:1px solid #facc15">
-Small Caps
-</span>
-</td>
-
-<td>11.7</td>
-<td>1.37</td>
-<td>14.11%</td>
-<td>10.97%</td>
-
-<td style="font-weight:600;color:#eab308">
-40
-</td>
-
-<td>
-<span style="font-size:15px;font-weight:700;color:#22c55e">
-22.01%
-</span>
-</td>
-
-<td>R$ 35.63</td>
 
 <td style="text-align:center;" aria-label="Risco: Baixo">
 <span style="font-size:18px;display:inline-block;" title="Baixo">
@@ -5346,7 +5286,7 @@ Small Caps
     data-variacao="0.0">
 
 <td>
-<span style="color:#cbd5e1;font-size:12px">#79 </span>
+<span style="color:#cbd5e1;font-size:12px">#78 </span>
 <div style="display:flex;align-items:center;gap:8px">
 <img src="logos/PASS3.png" loading="lazy"
      alt="Logo COMPASS"
@@ -5371,8 +5311,8 @@ Mid Caps
 </span>
 </td>
 
-<td>11.76</td>
-<td>2.39</td>
+<td>11.6</td>
+<td>2.36</td>
 <td>18.32%</td>
 <td>8.93%</td>
 
@@ -5382,11 +5322,131 @@ Mid Caps
 
 <td>
 <span style="font-size:15px;font-weight:700;color:#22c55e">
-21.57%
+22.64%
 </span>
 </td>
 
 <td>R$ 28.05</td>
+
+<td style="text-align:center;" aria-label="Risco: Baixo">
+<span style="font-size:18px;display:inline-block;" title="Baixo">
+🟢
+</span>
+</td>
+
+</tr>
+
+<tr onclick="window.location='acoes/CEBR6.html'"
+    tabindex="0"
+    onkeypress="if(event.key==='Enter') window.location='acoes/CEBR6.html'"
+    aria-label="Ver análise de CEB B (CEBR6)"
+    data-setor="Utilidades Públicas"
+    data-categoria="Small Caps"
+    data-score="35"
+    data-variacao="-20.16025885165633">
+
+<td>
+<span style="color:#cbd5e1;font-size:12px">#79 </span>
+<div style="display:flex;align-items:center;gap:8px">
+<img src="logos/CEBR6.png" loading="lazy"
+     alt="Logo CEB B"
+     loading="lazy"
+     onerror="this.onerror=null;this.src='logos/default.svg';"
+     style="width:20px;height:20px;object-fit:contain">
+<a class="ticker" href="acoes/CEBR6.html" aria-label="Ver análise completa de CEB B">
+CEBR6
+</a>
+</div>
+<span class="empresa">CEB B <span style="background:#22c55e20;color:#22c55e;padding:2px 8px;border-radius:6px;font-size:11px;margin-left:6px;">ALTO DY</span></span>
+</td>
+
+<td>Utilidades Públicas</td>
+
+<td>
+<span class="badge" style="
+background:#facc1520;
+color:#facc15;
+border:1px solid #facc15">
+Small Caps
+</span>
+</td>
+
+<td>11.64</td>
+<td>1.94</td>
+<td>17.95%</td>
+<td>14.59%</td>
+
+<td style="font-weight:600;color:#eab308">
+35
+</td>
+
+<td>
+<span style="font-size:15px;font-weight:700;color:#22c55e">
+22.4%
+</span>
+</td>
+
+<td>R$ 32.1</td>
+
+<td style="text-align:center;" aria-label="Risco: Baixo">
+<span style="font-size:18px;display:inline-block;" title="Baixo">
+🟢
+</span>
+</td>
+
+</tr>
+
+<tr onclick="window.location='acoes/ENMT4.html'"
+    tabindex="0"
+    onkeypress="if(event.key==='Enter') window.location='acoes/ENMT4.html'"
+    aria-label="Ver análise de ENERGISA MT (ENMT4)"
+    data-setor="Utilidades Públicas"
+    data-categoria="Small Caps"
+    data-score="40"
+    data-variacao="-49.32692234332745">
+
+<td>
+<span style="color:#cbd5e1;font-size:12px">#80 </span>
+<div style="display:flex;align-items:center;gap:8px">
+<img src="logos/ENMT4.png" loading="lazy"
+     alt="Logo ENERGISA MT"
+     loading="lazy"
+     onerror="this.onerror=null;this.src='logos/default.svg';"
+     style="width:20px;height:20px;object-fit:contain">
+<a class="ticker" href="acoes/ENMT4.html" aria-label="Ver análise completa de ENERGISA MT">
+ENMT4
+</a>
+</div>
+<span class="empresa">ENERGISA MT <span style="background:#22c55e20;color:#22c55e;padding:2px 8px;border-radius:6px;font-size:11px;margin-left:6px;">ALTO DY</span></span>
+</td>
+
+<td>Utilidades Públicas</td>
+
+<td>
+<span class="badge" style="
+background:#facc1520;
+color:#facc15;
+border:1px solid #facc15">
+Small Caps
+</span>
+</td>
+
+<td>11.71</td>
+<td>1.38</td>
+<td>14.11%</td>
+<td>10.97%</td>
+
+<td style="font-weight:600;color:#eab308">
+40
+</td>
+
+<td>
+<span style="font-size:15px;font-weight:700;color:#22c55e">
+21.93%
+</span>
+</td>
+
+<td>R$ 33.75</td>
 
 <td style="text-align:center;" aria-label="Risco: Baixo">
 <span style="font-size:18px;display:inline-block;" title="Baixo">
@@ -5403,10 +5463,10 @@ Mid Caps
     data-setor="Utilidades Públicas"
     data-categoria="Small Caps"
     data-score="40"
-    data-variacao="-46.02000045776367">
+    data-variacao="-46.79999923706055">
 
 <td>
-<span style="color:#cbd5e1;font-size:12px">#80 </span>
+<span style="color:#cbd5e1;font-size:12px">#81 </span>
 <div style="display:flex;align-items:center;gap:8px">
 <img src="logos/ENMT3.png" loading="lazy"
      alt="Logo ENERGISA MT"
@@ -5431,8 +5491,8 @@ Small Caps
 </span>
 </td>
 
-<td>12.0</td>
-<td>1.41</td>
+<td>11.82</td>
+<td>1.39</td>
 <td>14.11%</td>
 <td>11.3%</td>
 
@@ -5442,71 +5502,11 @@ Small Caps
 
 <td>
 <span style="font-size:15px;font-weight:700;color:#22c55e">
-20.03%
+21.19%
 </span>
 </td>
 
 <td>R$ 33.75</td>
-
-<td style="text-align:center;" aria-label="Risco: Baixo">
-<span style="font-size:18px;display:inline-block;" title="Baixo">
-🟢
-</span>
-</td>
-
-</tr>
-
-<tr onclick="window.location='acoes/TIMS3.html'"
-    tabindex="0"
-    onkeypress="if(event.key==='Enter') window.location='acoes/TIMS3.html'"
-    aria-label="Ver análise de TIM (TIMS3)"
-    data-setor="Comunicação"
-    data-categoria="Blue Chips"
-    data-score="50"
-    data-variacao="-22.23037202883749">
-
-<td>
-<span style="color:#cbd5e1;font-size:12px">#81 </span>
-<div style="display:flex;align-items:center;gap:8px">
-<img src="logos/TIMS3.png" loading="lazy"
-     alt="Logo TIM"
-     loading="lazy"
-     onerror="this.onerror=null;this.src='logos/default.svg';"
-     style="width:20px;height:20px;object-fit:contain">
-<a class="ticker" href="acoes/TIMS3.html" aria-label="Ver análise completa de TIM">
-TIMS3
-</a>
-</div>
-<span class="empresa">TIM </span>
-</td>
-
-<td>Comunicação</td>
-
-<td>
-<span class="badge" style="
-background:#3b82f620;
-color:#3b82f6;
-border:1px solid #3b82f6">
-Blue Chips
-</span>
-</td>
-
-<td>12.33</td>
-<td>2.0</td>
-<td>16.29%</td>
-<td>6.94%</td>
-
-<td style="font-weight:600;color:#eab308">
-50
-</td>
-
-<td>
-<span style="font-size:15px;font-weight:700;color:#22c55e">
-17.83%
-</span>
-</td>
-
-<td>R$ 25.8</td>
 
 <td style="text-align:center;" aria-label="Risco: Baixo">
 <span style="font-size:18px;display:inline-block;" title="Baixo">
@@ -5551,8 +5551,8 @@ Small Caps
 </span>
 </td>
 
-<td>12.43</td>
-<td>1.35</td>
+<td>12.1</td>
+<td>1.32</td>
 <td>11.4%</td>
 <td>3.91%</td>
 
@@ -5562,71 +5562,11 @@ Small Caps
 
 <td>
 <span style="font-size:15px;font-weight:700;color:#22c55e">
-17.14%
+19.32%
 </span>
 </td>
 
 <td>R$ 14.7</td>
-
-<td style="text-align:center;" aria-label="Risco: Baixo">
-<span style="font-size:18px;display:inline-block;" title="Baixo">
-🟢
-</span>
-</td>
-
-</tr>
-
-<tr onclick="window.location='acoes/CPLE3.html'"
-    tabindex="0"
-    onkeypress="if(event.key==='Enter') window.location='acoes/CPLE3.html'"
-    aria-label="Ver análise de COPEL (CPLE3)"
-    data-setor="Utilidades Públicas"
-    data-categoria="Mid Caps"
-    data-score="15"
-    data-variacao="-2.050261033655558">
-
-<td>
-<span style="color:#cbd5e1;font-size:12px">#83 </span>
-<div style="display:flex;align-items:center;gap:8px">
-<img src="logos/CPLE3.png" loading="lazy"
-     alt="Logo COPEL"
-     loading="lazy"
-     onerror="this.onerror=null;this.src='logos/default.svg';"
-     style="width:20px;height:20px;object-fit:contain">
-<a class="ticker" href="acoes/CPLE3.html" aria-label="Ver análise completa de COPEL">
-CPLE3
-</a>
-</div>
-<span class="empresa">COPEL </span>
-</td>
-
-<td>Utilidades Públicas</td>
-
-<td>
-<span class="badge" style="
-background:#22c55e20;
-color:#22c55e;
-border:1px solid #22c55e">
-Mid Caps
-</span>
-</td>
-
-<td>12.55</td>
-<td>1.77</td>
-<td>13.77%</td>
-<td>3.59%</td>
-
-<td style="font-weight:600;color:#eab308">
-15
-</td>
-
-<td>
-<span style="font-size:15px;font-weight:700;color:#22c55e">
-16.33%
-</span>
-</td>
-
-<td>R$ 17.7</td>
 
 <td style="text-align:center;" aria-label="Risco: Baixo">
 <span style="font-size:18px;display:inline-block;" title="Baixo">
@@ -5643,10 +5583,10 @@ Mid Caps
     data-setor="Serviços Financeiros"
     data-categoria="Blue Chips"
     data-score="50"
-    data-variacao="3.209739532381862">
+    data-variacao="3.5417786411571006">
 
 <td>
-<span style="color:#cbd5e1;font-size:12px">#84 </span>
+<span style="color:#cbd5e1;font-size:12px">#83 </span>
 <div style="display:flex;align-items:center;gap:8px">
 <img src="logos/CXSE3.png" loading="lazy"
      alt="Logo CAIXA SEGURI"
@@ -5671,8 +5611,8 @@ Blue Chips
 </span>
 </td>
 
-<td>12.6</td>
-<td>3.99</td>
+<td>12.31</td>
+<td>4.01</td>
 <td>33.16%</td>
 <td>7.72%</td>
 
@@ -5682,11 +5622,251 @@ Blue Chips
 
 <td>
 <span style="font-size:15px;font-weight:700;color:#22c55e">
-15.99%
+17.94%
 </span>
 </td>
 
-<td>R$ 22.2</td>
+<td>R$ 22.8</td>
+
+<td style="text-align:center;" aria-label="Risco: Baixo">
+<span style="font-size:18px;display:inline-block;" title="Baixo">
+🟢
+</span>
+</td>
+
+</tr>
+
+<tr onclick="window.location='acoes/TIMS3.html'"
+    tabindex="0"
+    onkeypress="if(event.key==='Enter') window.location='acoes/TIMS3.html'"
+    aria-label="Ver análise de TIM (TIMS3)"
+    data-setor="Comunicação"
+    data-categoria="Blue Chips"
+    data-score="50"
+    data-variacao="-21.203230513995468">
+
+<td>
+<span style="color:#cbd5e1;font-size:12px">#84 </span>
+<div style="display:flex;align-items:center;gap:8px">
+<img src="logos/TIMS3.png" loading="lazy"
+     alt="Logo TIM"
+     loading="lazy"
+     onerror="this.onerror=null;this.src='logos/default.svg';"
+     style="width:20px;height:20px;object-fit:contain">
+<a class="ticker" href="acoes/TIMS3.html" aria-label="Ver análise completa de TIM">
+TIMS3
+</a>
+</div>
+<span class="empresa">TIM </span>
+</td>
+
+<td>Comunicação</td>
+
+<td>
+<span class="badge" style="
+background:#3b82f620;
+color:#3b82f6;
+border:1px solid #3b82f6">
+Blue Chips
+</span>
+</td>
+
+<td>12.56</td>
+<td>2.02</td>
+<td>16.29%</td>
+<td>6.94%</td>
+
+<td style="font-weight:600;color:#eab308">
+50
+</td>
+
+<td>
+<span style="font-size:15px;font-weight:700;color:#22c55e">
+16.26%
+</span>
+</td>
+
+<td>R$ 25.65</td>
+
+<td style="text-align:center;" aria-label="Risco: Baixo">
+<span style="font-size:18px;display:inline-block;" title="Baixo">
+🟢
+</span>
+</td>
+
+</tr>
+
+<tr onclick="window.location='acoes/IGTI4.html'"
+    tabindex="0"
+    onkeypress="if(event.key==='Enter') window.location='acoes/IGTI4.html'"
+    aria-label="Ver análise de IGUATEMI S.A (IGTI4)"
+    data-setor="Imobiliário"
+    data-categoria="Mid Caps"
+    data-score="60"
+    data-variacao="-15.966383860816757">
+
+<td>
+<span style="color:#cbd5e1;font-size:12px">#85 </span>
+<div style="display:flex;align-items:center;gap:8px">
+<img src="logos/IGTI4.png" loading="lazy"
+     alt="Logo IGUATEMI S.A"
+     loading="lazy"
+     onerror="this.onerror=null;this.src='logos/default.svg';"
+     style="width:20px;height:20px;object-fit:contain">
+<a class="ticker" href="acoes/IGTI4.html" aria-label="Ver análise completa de IGUATEMI S.A">
+IGTI4
+</a>
+</div>
+<span class="empresa">IGUATEMI S.A </span>
+</td>
+
+<td>Imobiliário</td>
+
+<td>
+<span class="badge" style="
+background:#22c55e20;
+color:#22c55e;
+border:1px solid #22c55e">
+Mid Caps
+</span>
+</td>
+
+<td>12.66</td>
+<td>0.55</td>
+<td>19.04%</td>
+<td>2.76%</td>
+
+<td style="font-weight:600;color:#eab308">
+60
+</td>
+
+<td>
+<span style="font-size:15px;font-weight:700;color:#22c55e">
+15.61%
+</span>
+</td>
+
+<td>R$ 11.85</td>
+
+<td style="text-align:center;" aria-label="Risco: Baixo">
+<span style="font-size:18px;display:inline-block;" title="Baixo">
+🟢
+</span>
+</td>
+
+</tr>
+
+<tr onclick="window.location='acoes/CPLE3.html'"
+    tabindex="0"
+    onkeypress="if(event.key==='Enter') window.location='acoes/CPLE3.html'"
+    aria-label="Ver análise de COPEL (CPLE3)"
+    data-setor="Utilidades Públicas"
+    data-categoria="Mid Caps"
+    data-score="15"
+    data-variacao="-1.124339137438157">
+
+<td>
+<span style="color:#cbd5e1;font-size:12px">#86 </span>
+<div style="display:flex;align-items:center;gap:8px">
+<img src="logos/CPLE3.png" loading="lazy"
+     alt="Logo COPEL"
+     loading="lazy"
+     onerror="this.onerror=null;this.src='logos/default.svg';"
+     style="width:20px;height:20px;object-fit:contain">
+<a class="ticker" href="acoes/CPLE3.html" aria-label="Ver análise completa de COPEL">
+CPLE3
+</a>
+</div>
+<span class="empresa">COPEL </span>
+</td>
+
+<td>Utilidades Públicas</td>
+
+<td>
+<span class="badge" style="
+background:#22c55e20;
+color:#22c55e;
+border:1px solid #22c55e">
+Mid Caps
+</span>
+</td>
+
+<td>12.67</td>
+<td>1.79</td>
+<td>13.77%</td>
+<td>3.59%</td>
+
+<td style="font-weight:600;color:#eab308">
+15
+</td>
+
+<td>
+<span style="font-size:15px;font-weight:700;color:#22c55e">
+15.54%
+</span>
+</td>
+
+<td>R$ 17.7</td>
+
+<td style="text-align:center;" aria-label="Risco: Baixo">
+<span style="font-size:18px;display:inline-block;" title="Baixo">
+🟢
+</span>
+</td>
+
+</tr>
+
+<tr onclick="window.location='acoes/KEPL3.html'"
+    tabindex="0"
+    onkeypress="if(event.key==='Enter') window.location='acoes/KEPL3.html'"
+    aria-label="Ver análise de KEPLER WEBER (KEPL3)"
+    data-setor="Indústria"
+    data-categoria="Small Caps"
+    data-score="0"
+    data-variacao="-11.469534662757628">
+
+<td>
+<span style="color:#cbd5e1;font-size:12px">#87 </span>
+<div style="display:flex;align-items:center;gap:8px">
+<img src="logos/KEPL3.png" loading="lazy"
+     alt="Logo KEPLER WEBER"
+     loading="lazy"
+     onerror="this.onerror=null;this.src='logos/default.svg';"
+     style="width:20px;height:20px;object-fit:contain">
+<a class="ticker" href="acoes/KEPL3.html" aria-label="Ver análise completa de KEPLER WEBER">
+KEPL3
+</a>
+</div>
+<span class="empresa">KEPLER WEBER </span>
+</td>
+
+<td>Indústria</td>
+
+<td>
+<span class="badge" style="
+background:#facc1520;
+color:#facc15;
+border:1px solid #facc15">
+Small Caps
+</span>
+</td>
+
+<td>12.78</td>
+<td>1.58</td>
+<td>12.96%</td>
+<td>3.75%</td>
+
+<td style="font-weight:600;color:#eab308">
+0
+</td>
+
+<td>
+<span style="font-size:15px;font-weight:700;color:#22c55e">
+14.83%
+</span>
+</td>
+
+<td>R$ 8.7</td>
 
 <td style="text-align:center;" aria-label="Risco: Baixo">
 <span style="font-size:18px;display:inline-block;" title="Baixo">
@@ -5706,7 +5886,7 @@ Blue Chips
     data-variacao="-81.39472655753362">
 
 <td>
-<span style="color:#cbd5e1;font-size:12px">#85 </span>
+<span style="color:#cbd5e1;font-size:12px">#88 </span>
 <div style="display:flex;align-items:center;gap:8px">
 <img src="logos/SBSP3.png" loading="lazy"
      alt="Logo SABESP"
@@ -5756,186 +5936,6 @@ Blue Chips
 
 </tr>
 
-<tr onclick="window.location='acoes/KEPL3.html'"
-    tabindex="0"
-    onkeypress="if(event.key==='Enter') window.location='acoes/KEPL3.html'"
-    aria-label="Ver análise de KEPLER WEBER (KEPL3)"
-    data-setor="Indústria"
-    data-categoria="Small Caps"
-    data-score="0"
-    data-variacao="-8.004779993484934">
-
-<td>
-<span style="color:#cbd5e1;font-size:12px">#86 </span>
-<div style="display:flex;align-items:center;gap:8px">
-<img src="logos/KEPL3.png" loading="lazy"
-     alt="Logo KEPLER WEBER"
-     loading="lazy"
-     onerror="this.onerror=null;this.src='logos/default.svg';"
-     style="width:20px;height:20px;object-fit:contain">
-<a class="ticker" href="acoes/KEPL3.html" aria-label="Ver análise completa de KEPLER WEBER">
-KEPL3
-</a>
-</div>
-<span class="empresa">KEPLER WEBER </span>
-</td>
-
-<td>Indústria</td>
-
-<td>
-<span class="badge" style="
-background:#facc1520;
-color:#facc15;
-border:1px solid #facc15">
-Small Caps
-</span>
-</td>
-
-<td>13.28</td>
-<td>1.64</td>
-<td>12.96%</td>
-<td>3.75%</td>
-
-<td style="font-weight:600;color:#eab308">
-0
-</td>
-
-<td>
-<span style="font-size:15px;font-weight:700;color:#22c55e">
-11.49%
-</span>
-</td>
-
-<td>R$ 8.7</td>
-
-<td style="text-align:center;" aria-label="Risco: Baixo">
-<span style="font-size:18px;display:inline-block;" title="Baixo">
-🟢
-</span>
-</td>
-
-</tr>
-
-<tr onclick="window.location='acoes/IGTI4.html'"
-    tabindex="0"
-    onkeypress="if(event.key==='Enter') window.location='acoes/IGTI4.html'"
-    aria-label="Ver análise de IGUATEMI S.A (IGTI4)"
-    data-setor="Imobiliário"
-    data-categoria="Mid Caps"
-    data-score="60"
-    data-variacao="-11.764703053857597">
-
-<td>
-<span style="color:#cbd5e1;font-size:12px">#87 </span>
-<div style="display:flex;align-items:center;gap:8px">
-<img src="logos/IGTI4.png" loading="lazy"
-     alt="Logo IGUATEMI S.A"
-     loading="lazy"
-     onerror="this.onerror=null;this.src='logos/default.svg';"
-     style="width:20px;height:20px;object-fit:contain">
-<a class="ticker" href="acoes/IGTI4.html" aria-label="Ver análise completa de IGUATEMI S.A">
-IGTI4
-</a>
-</div>
-<span class="empresa">IGUATEMI S.A </span>
-</td>
-
-<td>Imobiliário</td>
-
-<td>
-<span class="badge" style="
-background:#22c55e20;
-color:#22c55e;
-border:1px solid #22c55e">
-Mid Caps
-</span>
-</td>
-
-<td>13.29</td>
-<td>0.58</td>
-<td>19.04%</td>
-<td>2.76%</td>
-
-<td style="font-weight:600;color:#eab308">
-60
-</td>
-
-<td>
-<span style="font-size:15px;font-weight:700;color:#22c55e">
-11.39%
-</span>
-</td>
-
-<td>R$ 11.85</td>
-
-<td style="text-align:center;" aria-label="Risco: Baixo">
-<span style="font-size:18px;display:inline-block;" title="Baixo">
-🟢
-</span>
-</td>
-
-</tr>
-
-<tr onclick="window.location='acoes/B3SA3.html'"
-    tabindex="0"
-    onkeypress="if(event.key==='Enter') window.location='acoes/B3SA3.html'"
-    aria-label="Ver análise de B3 (B3SA3)"
-    data-setor="Serviços Financeiros"
-    data-categoria="Blue Chips"
-    data-score="35"
-    data-variacao="-17.930658884628752">
-
-<td>
-<span style="color:#cbd5e1;font-size:12px">#88 </span>
-<div style="display:flex;align-items:center;gap:8px">
-<img src="logos/B3SA3.png" loading="lazy"
-     alt="Logo B3"
-     loading="lazy"
-     onerror="this.onerror=null;this.src='logos/default.svg';"
-     style="width:20px;height:20px;object-fit:contain">
-<a class="ticker" href="acoes/B3SA3.html" aria-label="Ver análise completa de B3">
-B3SA3
-</a>
-</div>
-<span class="empresa">B3 </span>
-</td>
-
-<td>Serviços Financeiros</td>
-
-<td>
-<span class="badge" style="
-background:#3b82f620;
-color:#3b82f6;
-border:1px solid #3b82f6">
-Blue Chips
-</span>
-</td>
-
-<td>14.03</td>
-<td>3.99</td>
-<td>29.52%</td>
-<td>4.96%</td>
-
-<td style="font-weight:600;color:#eab308">
-35
-</td>
-
-<td>
-<span style="font-size:15px;font-weight:700;color:#22c55e">
-6.48%
-</span>
-</td>
-
-<td>R$ 16.2</td>
-
-<td style="text-align:center;" aria-label="Risco: Baixo">
-<span style="font-size:18px;display:inline-block;" title="Baixo">
-🟢
-</span>
-</td>
-
-</tr>
-
 <tr onclick="window.location='acoes/BMOB3.html'"
     tabindex="0"
     onkeypress="if(event.key==='Enter') window.location='acoes/BMOB3.html'"
@@ -5943,7 +5943,7 @@ Blue Chips
     data-setor="Comunicação"
     data-categoria="Small Caps"
     data-score="20"
-    data-variacao="7.905454581631564">
+    data-variacao="5.501216070725168">
 
 <td>
 <span style="color:#cbd5e1;font-size:12px">#89 </span>
@@ -5971,8 +5971,8 @@ Small Caps
 </span>
 </td>
 
-<td>14.24</td>
-<td>2.27</td>
+<td>13.77</td>
+<td>2.22</td>
 <td>16.46%</td>
 <td>2.16%</td>
 
@@ -5982,15 +5982,75 @@ Small Caps
 
 <td>
 <span style="font-size:15px;font-weight:700;color:#22c55e">
-5.09%
+8.19%
 </span>
 </td>
 
-<td>R$ 27.9</td>
+<td>R$ 28.2</td>
 
 <td style="text-align:center;" aria-label="Risco: Médio">
 <span style="font-size:18px;display:inline-block;" title="Médio">
 🟡
+</span>
+</td>
+
+</tr>
+
+<tr onclick="window.location='acoes/B3SA3.html'"
+    tabindex="0"
+    onkeypress="if(event.key==='Enter') window.location='acoes/B3SA3.html'"
+    aria-label="Ver análise de B3 (B3SA3)"
+    data-setor="Serviços Financeiros"
+    data-categoria="Blue Chips"
+    data-score="35"
+    data-variacao="-18.309855516784047">
+
+<td>
+<span style="color:#cbd5e1;font-size:12px">#90 </span>
+<div style="display:flex;align-items:center;gap:8px">
+<img src="logos/B3SA3.png" loading="lazy"
+     alt="Logo B3"
+     loading="lazy"
+     onerror="this.onerror=null;this.src='logos/default.svg';"
+     style="width:20px;height:20px;object-fit:contain">
+<a class="ticker" href="acoes/B3SA3.html" aria-label="Ver análise completa de B3">
+B3SA3
+</a>
+</div>
+<span class="empresa">B3 </span>
+</td>
+
+<td>Serviços Financeiros</td>
+
+<td>
+<span class="badge" style="
+background:#3b82f620;
+color:#3b82f6;
+border:1px solid #3b82f6">
+Blue Chips
+</span>
+</td>
+
+<td>13.96</td>
+<td>3.97</td>
+<td>29.52%</td>
+<td>4.96%</td>
+
+<td style="font-weight:600;color:#eab308">
+35
+</td>
+
+<td>
+<span style="font-size:15px;font-weight:700;color:#22c55e">
+6.91%
+</span>
+</td>
+
+<td>R$ 16.2</td>
+
+<td style="text-align:center;" aria-label="Risco: Baixo">
+<span style="font-size:18px;display:inline-block;" title="Baixo">
+🟢
 </span>
 </td>
 
@@ -6003,10 +6063,10 @@ Small Caps
     data-setor="Saúde"
     data-categoria="Mid Caps"
     data-score="15"
-    data-variacao="30.642202519823304">
+    data-variacao="32.11009099394326">
 
 <td>
-<span style="color:#cbd5e1;font-size:12px">#90 </span>
+<span style="color:#cbd5e1;font-size:12px">#91 </span>
 <div style="display:flex;align-items:center;gap:8px">
 <img src="logos/FLRY3.png" loading="lazy"
      alt="Logo FLEURY EJ"
@@ -6031,8 +6091,8 @@ Mid Caps
 </span>
 </td>
 
-<td>15.15</td>
-<td>2.12</td>
+<td>15.1</td>
+<td>2.15</td>
 <td>14.04%</td>
 <td>3.38%</td>
 
@@ -6042,11 +6102,11 @@ Mid Caps
 
 <td>
 <span style="font-size:15px;font-weight:700;color:#ef4444">
--0.99%
+-0.7%
 </span>
 </td>
 
-<td>R$ 21.15</td>
+<td>R$ 21.45</td>
 
 <td style="text-align:center;" aria-label="Risco: Baixo">
 <span style="font-size:18px;display:inline-block;" title="Baixo">
@@ -6063,10 +6123,10 @@ Mid Caps
     data-setor="Consumo Defensivo"
     data-categoria="Blue Chips"
     data-score="35"
-    data-variacao="-0.8945648118909357">
+    data-variacao="-2.0447265343401373">
 
 <td>
-<span style="color:#cbd5e1;font-size:12px">#91 </span>
+<span style="color:#cbd5e1;font-size:12px">#92 </span>
 <div style="display:flex;align-items:center;gap:8px">
 <img src="logos/ABEV3.png" loading="lazy"
      alt="Logo AMBEV S/A"
@@ -6091,8 +6151,8 @@ Blue Chips
 </span>
 </td>
 
-<td>15.36</td>
-<td>2.63</td>
+<td>15.18</td>
+<td>2.6</td>
 <td>17.65%</td>
 <td>4.71%</td>
 
@@ -6102,7 +6162,7 @@ Blue Chips
 
 <td>
 <span style="font-size:15px;font-weight:700;color:#ef4444">
--2.38%
+-1.19%
 </span>
 </td>
 
@@ -6126,7 +6186,7 @@ Blue Chips
     data-variacao="0.0">
 
 <td>
-<span style="color:#cbd5e1;font-size:12px">#92 </span>
+<span style="color:#cbd5e1;font-size:12px">#93 </span>
 <div style="display:flex;align-items:center;gap:8px">
 <img src="logos/VIVT3.png" loading="lazy"
      alt="Logo TELEF BRASIL"
@@ -6151,8 +6211,8 @@ Blue Chips
 </span>
 </td>
 
-<td>15.67</td>
-<td>1.67</td>
+<td>15.74</td>
+<td>1.69</td>
 <td>10.61%</td>
 <td>7.35%</td>
 
@@ -6162,11 +6222,11 @@ Blue Chips
 
 <td>
 <span style="font-size:15px;font-weight:700;color:#ef4444">
--4.48%
+-4.94%
 </span>
 </td>
 
-<td>R$ 33.45</td>
+<td>R$ 33.6</td>
 
 <td style="text-align:center;" aria-label="Risco: Baixo">
 <span style="font-size:18px;display:inline-block;" title="Baixo">
@@ -6183,10 +6243,10 @@ Blue Chips
     data-setor="Consumo Cíclico"
     data-categoria="Mid Caps"
     data-score="30"
-    data-variacao="2.3060824728355267">
+    data-variacao="2.4633087800516122">
 
 <td>
-<span style="color:#cbd5e1;font-size:12px">#93 </span>
+<span style="color:#cbd5e1;font-size:12px">#94 </span>
 <div style="display:flex;align-items:center;gap:8px">
 <img src="logos/SMFT3.png" loading="lazy"
      alt="Logo SMART FIT EJS"
@@ -6211,8 +6271,8 @@ Mid Caps
 </span>
 </td>
 
-<td>16.4</td>
-<td>1.96</td>
+<td>16.43</td>
+<td>1.97</td>
 <td>12.72%</td>
 <td>5.55%</td>
 
@@ -6222,7 +6282,7 @@ Mid Caps
 
 <td>
 <span style="font-size:15px;font-weight:700;color:#ef4444">
--9.36%
+-9.52%
 </span>
 </td>
 
@@ -6243,10 +6303,10 @@ Mid Caps
     data-setor="Saúde"
     data-categoria="Blue Chips"
     data-score="50"
-    data-variacao="-8.449279675508505">
+    data-variacao="-8.702248249272959">
 
 <td>
-<span style="color:#cbd5e1;font-size:12px">#94 </span>
+<span style="color:#cbd5e1;font-size:12px">#95 </span>
 <div style="display:flex;align-items:center;gap:8px">
 <img src="logos/RDOR3.png" loading="lazy"
      alt="Logo REDE D OR"
@@ -6271,8 +6331,8 @@ Blue Chips
 </span>
 </td>
 
-<td>17.07</td>
-<td>3.68</td>
+<td>17.02</td>
+<td>3.67</td>
 <td>18.51%</td>
 <td>9.0%</td>
 
@@ -6282,7 +6342,7 @@ Blue Chips
 
 <td>
 <span style="font-size:15px;font-weight:700;color:#ef4444">
--13.81%
+-13.49%
 </span>
 </td>
 
@@ -6303,10 +6363,10 @@ Blue Chips
     data-setor="Consumo Cíclico"
     data-categoria="Small Caps"
     data-score="0"
-    data-variacao="-17.86148137716285">
+    data-variacao="-19.36006716586308">
 
 <td>
-<span style="color:#cbd5e1;font-size:12px">#95 </span>
+<span style="color:#cbd5e1;font-size:12px">#96 </span>
 <div style="display:flex;align-items:center;gap:8px">
 <img src="logos/FRAS3.png" loading="lazy"
      alt="Logo FRAS,LE"
@@ -6331,8 +6391,8 @@ Small Caps
 </span>
 </td>
 
-<td>19.13</td>
-<td>2.25</td>
+<td>18.78</td>
+<td>2.2</td>
 <td>11.88%</td>
 <td>2.71%</td>
 
@@ -6342,131 +6402,11 @@ Small Caps
 
 <td>
 <span style="font-size:15px;font-weight:700;color:#ef4444">
--27.55%
+-25.22%
 </span>
 </td>
 
 <td>R$ 15.9</td>
-
-<td style="text-align:center;" aria-label="Risco: Médio">
-<span style="font-size:18px;display:inline-block;" title="Médio">
-🟡
-</span>
-</td>
-
-</tr>
-
-<tr onclick="window.location='acoes/RADL3.html'"
-    tabindex="0"
-    onkeypress="if(event.key==='Enter') window.location='acoes/RADL3.html'"
-    aria-label="Ver análise de RAIADROGASIL EJ (RADL3)"
-    data-setor="Saúde"
-    data-categoria="Mid Caps"
-    data-score="35"
-    data-variacao="0.0">
-
-<td>
-<span style="color:#cbd5e1;font-size:12px">#96 </span>
-<div style="display:flex;align-items:center;gap:8px">
-<img src="logos/RADL3.png" loading="lazy"
-     alt="Logo RAIADROGASIL EJ"
-     loading="lazy"
-     onerror="this.onerror=null;this.src='logos/default.svg';"
-     style="width:20px;height:20px;object-fit:contain">
-<a class="ticker" href="acoes/RADL3.html" aria-label="Ver análise completa de RAIADROGASIL EJ">
-RADL3
-</a>
-</div>
-<span class="empresa">RAIADROGASIL EJ </span>
-</td>
-
-<td>Saúde</td>
-
-<td>
-<span class="badge" style="
-background:#22c55e20;
-color:#22c55e;
-border:1px solid #22c55e">
-Mid Caps
-</span>
-</td>
-
-<td>21.36</td>
-<td>3.86</td>
-<td>19.73%</td>
-<td>2.33%</td>
-
-<td style="font-weight:600;color:#eab308">
-35
-</td>
-
-<td>
-<span style="font-size:15px;font-weight:700;color:#ef4444">
--42.39%
-</span>
-</td>
-
-<td>R$ 11.7</td>
-
-<td style="text-align:center;" aria-label="Risco: Médio">
-<span style="font-size:18px;display:inline-block;" title="Médio">
-🟡
-</span>
-</td>
-
-</tr>
-
-<tr onclick="window.location='acoes/TOTS3.html'"
-    tabindex="0"
-    onkeypress="if(event.key==='Enter') window.location='acoes/TOTS3.html'"
-    aria-label="Ver análise de TOTVS (TOTS3)"
-    data-setor="Tecnologia"
-    data-categoria="Mid Caps"
-    data-score="35"
-    data-variacao="-0.4748325983087572">
-
-<td>
-<span style="color:#cbd5e1;font-size:12px">#97 </span>
-<div style="display:flex;align-items:center;gap:8px">
-<img src="logos/TOTS3.png" loading="lazy"
-     alt="Logo TOTVS"
-     loading="lazy"
-     onerror="this.onerror=null;this.src='logos/default.svg';"
-     style="width:20px;height:20px;object-fit:contain">
-<a class="ticker" href="acoes/TOTS3.html" aria-label="Ver análise completa de TOTVS">
-TOTS3
-</a>
-</div>
-<span class="empresa">TOTVS </span>
-</td>
-
-<td>Tecnologia</td>
-
-<td>
-<span class="badge" style="
-background:#22c55e20;
-color:#22c55e;
-border:1px solid #22c55e">
-Mid Caps
-</span>
-</td>
-
-<td>21.83</td>
-<td>3.33</td>
-<td>16.66%</td>
-<td>2.04%</td>
-
-<td style="font-weight:600;color:#eab308">
-35
-</td>
-
-<td>
-<span style="font-size:15px;font-weight:700;color:#ef4444">
--45.56%
-</span>
-</td>
-
-<td>R$ 21.6</td>
 
 <td style="text-align:center;" aria-label="Risco: Médio">
 <span style="font-size:18px;display:inline-block;" title="Médio">
@@ -6483,10 +6423,10 @@ Mid Caps
     data-setor="Materiais Básicos"
     data-categoria="Mid Caps"
     data-score="35"
-    data-variacao="-4.364326753432934">
+    data-variacao="-4.9335816505822345">
 
 <td>
-<span style="color:#cbd5e1;font-size:12px">#98 </span>
+<span style="color:#cbd5e1;font-size:12px">#97 </span>
 <div style="display:flex;align-items:center;gap:8px">
 <img src="logos/CMIN3.png" loading="lazy"
      alt="Logo CSINERACAO"
@@ -6511,8 +6451,8 @@ Mid Caps
 </span>
 </td>
 
-<td>21.91</td>
-<td>4.1</td>
+<td>21.78</td>
+<td>4.04</td>
 <td>15.28%</td>
 <td>4.36%</td>
 
@@ -6522,11 +6462,131 @@ Mid Caps
 
 <td>
 <span style="font-size:15px;font-weight:700;color:#ef4444">
--46.09%
+-45.22%
 </span>
 </td>
 
 <td>R$ 3.45</td>
+
+<td style="text-align:center;" aria-label="Risco: Médio">
+<span style="font-size:18px;display:inline-block;" title="Médio">
+🟡
+</span>
+</td>
+
+</tr>
+
+<tr onclick="window.location='acoes/TOTS3.html'"
+    tabindex="0"
+    onkeypress="if(event.key==='Enter') window.location='acoes/TOTS3.html'"
+    aria-label="Ver análise de TOTVS (TOTS3)"
+    data-setor="Tecnologia"
+    data-categoria="Mid Caps"
+    data-score="35"
+    data-variacao="0.5064889099058836">
+
+<td>
+<span style="color:#cbd5e1;font-size:12px">#98 </span>
+<div style="display:flex;align-items:center;gap:8px">
+<img src="logos/TOTS3.png" loading="lazy"
+     alt="Logo TOTVS"
+     loading="lazy"
+     onerror="this.onerror=null;this.src='logos/default.svg';"
+     style="width:20px;height:20px;object-fit:contain">
+<a class="ticker" href="acoes/TOTS3.html" aria-label="Ver análise completa de TOTVS">
+TOTS3
+</a>
+</div>
+<span class="empresa">TOTVS </span>
+</td>
+
+<td>Tecnologia</td>
+
+<td>
+<span class="badge" style="
+background:#22c55e20;
+color:#22c55e;
+border:1px solid #22c55e">
+Mid Caps
+</span>
+</td>
+
+<td>21.9</td>
+<td>3.36</td>
+<td>16.66%</td>
+<td>2.04%</td>
+
+<td style="font-weight:600;color:#eab308">
+35
+</td>
+
+<td>
+<span style="font-size:15px;font-weight:700;color:#ef4444">
+-45.98%
+</span>
+</td>
+
+<td>R$ 21.75</td>
+
+<td style="text-align:center;" aria-label="Risco: Médio">
+<span style="font-size:18px;display:inline-block;" title="Médio">
+🟡
+</span>
+</td>
+
+</tr>
+
+<tr onclick="window.location='acoes/RADL3.html'"
+    tabindex="0"
+    onkeypress="if(event.key==='Enter') window.location='acoes/RADL3.html'"
+    aria-label="Ver análise de RAIADROGASIL EJ (RADL3)"
+    data-setor="Saúde"
+    data-categoria="Mid Caps"
+    data-score="35"
+    data-variacao="0.0">
+
+<td>
+<span style="color:#cbd5e1;font-size:12px">#99 </span>
+<div style="display:flex;align-items:center;gap:8px">
+<img src="logos/RADL3.png" loading="lazy"
+     alt="Logo RAIADROGASIL EJ"
+     loading="lazy"
+     onerror="this.onerror=null;this.src='logos/default.svg';"
+     style="width:20px;height:20px;object-fit:contain">
+<a class="ticker" href="acoes/RADL3.html" aria-label="Ver análise completa de RAIADROGASIL EJ">
+RADL3
+</a>
+</div>
+<span class="empresa">RAIADROGASIL EJ </span>
+</td>
+
+<td>Saúde</td>
+
+<td>
+<span class="badge" style="
+background:#22c55e20;
+color:#22c55e;
+border:1px solid #22c55e">
+Mid Caps
+</span>
+</td>
+
+<td>22.04</td>
+<td>3.83</td>
+<td>19.73%</td>
+<td>2.33%</td>
+
+<td style="font-weight:600;color:#eab308">
+35
+</td>
+
+<td>
+<span style="font-size:15px;font-weight:700;color:#ef4444">
+-46.93%
+</span>
+</td>
+
+<td>R$ 11.25</td>
 
 <td style="text-align:center;" aria-label="Risco: Médio">
 <span style="font-size:18px;display:inline-block;" title="Médio">
@@ -6543,10 +6603,10 @@ Mid Caps
     data-setor="Consumo Defensivo"
     data-categoria="Small Caps"
     data-score="0"
-    data-variacao="3.514940786153922">
+    data-variacao="2.4018737829059544">
 
 <td>
-<span style="color:#cbd5e1;font-size:12px">#99 </span>
+<span style="color:#cbd5e1;font-size:12px">#100 </span>
 <div style="display:flex;align-items:center;gap:8px">
 <img src="logos/SLCE3.png" loading="lazy"
      alt="Logo SLC AGRICOLA"
@@ -6571,8 +6631,8 @@ Small Caps
 </span>
 </td>
 
-<td>23.25</td>
-<td>1.57</td>
+<td>22.41</td>
+<td>1.56</td>
 <td>10.42%</td>
 <td>4.56%</td>
 
@@ -6582,11 +6642,11 @@ Small Caps
 
 <td>
 <span style="font-size:15px;font-weight:700;color:#ef4444">
--55.0%
+-49.4%
 </span>
 </td>
 
-<td>R$ 11.4</td>
+<td>R$ 11.7</td>
 
 <td style="text-align:center;" aria-label="Risco: Médio">
 <span style="font-size:18px;display:inline-block;" title="Médio">
