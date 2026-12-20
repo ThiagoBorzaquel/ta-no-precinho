@@ -412,10 +412,10 @@ function ordenarTabela(coluna) {
 let dados = { top: [], blue: [], mid: [], small: [] };
 try {
     dados = {
-        top:   [{"ticker": "PSSA3", "empresa": "PORTO SEGURO EJ", "desconto": 100.0}, {"ticker": "VTRU3", "empresa": "VITRUEDUCA", "desconto": 88.2}, {"ticker": "JHSF3", "empresa": "JHSF PART", "desconto": 79.9}, {"ticker": "BRSR6", "empresa": "BANRISUL B EJ", "desconto": 77.9}, {"ticker": "PINE3", "empresa": "PINE", "desconto": 76.6}],
-        blue:  [{"ticker": "PETR4", "empresa": "PETROBRAS", "desconto": 75.8}, {"ticker": "PETR3", "empresa": "PETROBRAS", "desconto": 72.8}, {"ticker": "SUZB3", "empresa": "SUZANO S.A. EJ", "desconto": 52.9}, {"ticker": "BBSE3", "empresa": "BBSEGURIDADE", "desconto": 49.6}, {"ticker": "ITSA3", "empresa": "ITAUSA", "desconto": 49.0}],
+        top:   [{"ticker": "PSSA3", "empresa": "PORTO SEGURO EJ", "desconto": 100.0}, {"ticker": "VTRU3", "empresa": "VITRUEDUCA", "desconto": 88.2}, {"ticker": "JHSF3", "empresa": "JHSF PART", "desconto": 80.0}, {"ticker": "BRSR6", "empresa": "BANRISUL B EJ", "desconto": 77.9}, {"ticker": "PINE3", "empresa": "PINE", "desconto": 76.6}],
+        blue:  [{"ticker": "PETR4", "empresa": "PETROBRAS", "desconto": 75.8}, {"ticker": "PETR3", "empresa": "PETROBRAS", "desconto": 72.8}, {"ticker": "SUZB3", "empresa": "SUZANO S.A. EJ", "desconto": 52.9}, {"ticker": "BBSE3", "empresa": "BBSEGURIDADE", "desconto": 49.6}, {"ticker": "ITSA3", "empresa": "ITAUSA", "desconto": 48.7}],
         mid:   [{"ticker": "PSSA3", "empresa": "PORTO SEGURO EJ", "desconto": 100.0}, {"ticker": "VBBR3", "empresa": "VIBRA", "desconto": 63.4}, {"ticker": "ISAE4", "empresa": "ISA ENERGIA EJ", "desconto": 60.9}, {"ticker": "UGPA3", "empresa": "ULTRAPAR", "desconto": 57.5}, {"ticker": "CMIG4", "empresa": "CEMIG", "desconto": 53.8}],
-        small: [{"ticker": "VTRU3", "empresa": "VITRUEDUCA", "desconto": 88.2}, {"ticker": "JHSF3", "empresa": "JHSF PART", "desconto": 79.9}, {"ticker": "BRSR6", "empresa": "BANRISUL B EJ", "desconto": 77.9}, {"ticker": "PINE3", "empresa": "PINE", "desconto": 76.6}, {"ticker": "CEAB3", "empresa": "CEA MODAS", "desconto": 75.8}]
+        small: [{"ticker": "VTRU3", "empresa": "VITRUEDUCA", "desconto": 88.2}, {"ticker": "JHSF3", "empresa": "JHSF PART", "desconto": 80.0}, {"ticker": "BRSR6", "empresa": "BANRISUL B EJ", "desconto": 77.9}, {"ticker": "PINE3", "empresa": "PINE", "desconto": 76.6}, {"ticker": "CEAB3", "empresa": "CEA MODAS", "desconto": 75.8}]
     };
 } catch(e) {
     console.error("Erro ao carregar dados dos gráficos:", e);
@@ -504,7 +504,7 @@ document.addEventListener("DOMContentLoaded", () => {
 Criamos este site com um objetivo simples: tornar a análise de ações acessível para qualquer pessoa.
 A informação aqui é gratuita e sempre será.<br>
 Atualizado automaticamente todos os dias.<br><br>
-Atualizado em 19/12/2026
+Atualizado em 20/12/2026
 </p>
 </header>
 
@@ -811,7 +811,7 @@ Small Caps
 </span>
 </td>
 
-<td>3.01</td>
+<td>3.0</td>
 <td>0.81</td>
 <td>29.12%</td>
 <td>8.52%</td>
@@ -822,11 +822,11 @@ Small Caps
 
 <td>
 <span style="font-size:15px;font-weight:700;color:#22c55e">
-79.92%
+79.98%
 </span>
 </td>
 
-<td>R$ 47.25</td>
+<td>R$ 47.4</td>
 
 <td style="text-align:center;" aria-label="Risco: Baixo">
 <span style="font-size:18px;display:inline-block;" title="Baixo">
@@ -3811,7 +3811,7 @@ Blue Chips
 </span>
 </td>
 
-<td>7.64</td>
+<td>7.69</td>
 <td>1.48</td>
 <td>18.93%</td>
 <td>2.71%</td>
@@ -3822,11 +3822,11 @@ Blue Chips
 
 <td>
 <span style="font-size:15px;font-weight:700;color:#22c55e">
-49.03%
+48.73%
 </span>
 </td>
 
-<td>R$ 25.35</td>
+<td>R$ 25.2</td>
 
 <td style="text-align:center;" aria-label="Risco: Baixo">
 <span style="font-size:18px;display:inline-block;" title="Baixo">
@@ -5156,66 +5156,6 @@ Mid Caps
 
 </tr>
 
-<tr onclick="window.location='acoes/PASS3.html'"
-    tabindex="0"
-    onkeypress="if(event.key==='Enter') window.location='acoes/PASS3.html'"
-    aria-label="Ver análise de COMPASS (PASS3)"
-    data-setor="Utilidades Públicas"
-    data-categoria="Mid Caps"
-    data-score="50"
-    data-variacao="0.0">
-
-<td>
-<span style="color:#cbd5e1;font-size:12px">#76 </span>
-<div style="display:flex;align-items:center;gap:8px">
-<img src="logos/PASS3.png" loading="lazy"
-     alt="Logo COMPASS"
-     loading="lazy"
-     onerror="this.onerror=null;this.src='logos/default.svg';"
-     style="width:20px;height:20px;object-fit:contain">
-<a class="ticker" href="acoes/PASS3.html" aria-label="Ver análise completa de COMPASS">
-PASS3
-</a>
-</div>
-<span class="empresa">COMPASS <span style="background:#22c55e20;color:#22c55e;padding:2px 8px;border-radius:6px;font-size:11px;margin-left:6px;">ALTO DY</span></span>
-</td>
-
-<td>Utilidades Públicas</td>
-
-<td>
-<span class="badge" style="
-background:#22c55e20;
-color:#22c55e;
-border:1px solid #22c55e">
-Mid Caps
-</span>
-</td>
-
-<td>11.16</td>
-<td>2.29</td>
-<td>18.32%</td>
-<td>9.05%</td>
-
-<td style="font-weight:600;color:#eab308">
-50
-</td>
-
-<td>
-<span style="font-size:15px;font-weight:700;color:#22c55e">
-25.61%
-</span>
-</td>
-
-<td>R$ 28.35</td>
-
-<td style="text-align:center;" aria-label="Risco: Baixo">
-<span style="font-size:18px;display:inline-block;" title="Baixo">
-🟢
-</span>
-</td>
-
-</tr>
-
 <tr onclick="window.location='acoes/ALUP3.html'"
     tabindex="0"
     onkeypress="if(event.key==='Enter') window.location='acoes/ALUP3.html'"
@@ -5226,7 +5166,7 @@ Mid Caps
     data-variacao="-10.339507319781493">
 
 <td>
-<span style="color:#cbd5e1;font-size:12px">#77 </span>
+<span style="color:#cbd5e1;font-size:12px">#76 </span>
 <div style="display:flex;align-items:center;gap:8px">
 <img src="logos/ALUP3.png" loading="lazy"
      alt="Logo ALUPAR"
@@ -5286,7 +5226,7 @@ Mid Caps
     data-variacao="27.7676891001088">
 
 <td>
-<span style="color:#cbd5e1;font-size:12px">#78 </span>
+<span style="color:#cbd5e1;font-size:12px">#77 </span>
 <div style="display:flex;align-items:center;gap:8px">
 <img src="logos/FIQE3.png" loading="lazy"
      alt="Logo UNIFIQUE"
@@ -5346,7 +5286,7 @@ Small Caps
     data-variacao="-25.287352942817805">
 
 <td>
-<span style="color:#cbd5e1;font-size:12px">#79 </span>
+<span style="color:#cbd5e1;font-size:12px">#78 </span>
 <div style="display:flex;align-items:center;gap:8px">
 <img src="logos/RANI3.png" loading="lazy"
      alt="Logo IRANI"
@@ -5406,7 +5346,7 @@ Small Caps
     data-variacao="-50.86538608257587">
 
 <td>
-<span style="color:#cbd5e1;font-size:12px">#80 </span>
+<span style="color:#cbd5e1;font-size:12px">#79 </span>
 <div style="display:flex;align-items:center;gap:8px">
 <img src="logos/ENMT4.png" loading="lazy"
      alt="Logo ENERGISA MT"
@@ -5466,7 +5406,7 @@ Small Caps
     data-variacao="-17.05128676949313">
 
 <td>
-<span style="color:#cbd5e1;font-size:12px">#81 </span>
+<span style="color:#cbd5e1;font-size:12px">#80 </span>
 <div style="display:flex;align-items:center;gap:8px">
 <img src="logos/CEBR6.png" loading="lazy"
      alt="Logo CEB B"
@@ -5507,6 +5447,66 @@ Small Caps
 </td>
 
 <td>R$ 33.45</td>
+
+<td style="text-align:center;" aria-label="Risco: Baixo">
+<span style="font-size:18px;display:inline-block;" title="Baixo">
+🟢
+</span>
+</td>
+
+</tr>
+
+<tr onclick="window.location='acoes/PASS3.html'"
+    tabindex="0"
+    onkeypress="if(event.key==='Enter') window.location='acoes/PASS3.html'"
+    aria-label="Ver análise de COMPASS (PASS3)"
+    data-setor="Utilidades Públicas"
+    data-categoria="Mid Caps"
+    data-score="50"
+    data-variacao="0.0">
+
+<td>
+<span style="color:#cbd5e1;font-size:12px">#81 </span>
+<div style="display:flex;align-items:center;gap:8px">
+<img src="logos/PASS3.png" loading="lazy"
+     alt="Logo COMPASS"
+     loading="lazy"
+     onerror="this.onerror=null;this.src='logos/default.svg';"
+     style="width:20px;height:20px;object-fit:contain">
+<a class="ticker" href="acoes/PASS3.html" aria-label="Ver análise completa de COMPASS">
+PASS3
+</a>
+</div>
+<span class="empresa">COMPASS <span style="background:#22c55e20;color:#22c55e;padding:2px 8px;border-radius:6px;font-size:11px;margin-left:6px;">ALTO DY</span></span>
+</td>
+
+<td>Utilidades Públicas</td>
+
+<td>
+<span class="badge" style="
+background:#22c55e20;
+color:#22c55e;
+border:1px solid #22c55e">
+Mid Caps
+</span>
+</td>
+
+<td>11.65</td>
+<td>2.29</td>
+<td>18.32%</td>
+<td>9.05%</td>
+
+<td style="font-weight:600;color:#eab308">
+50
+</td>
+
+<td>
+<span style="font-size:15px;font-weight:700;color:#22c55e">
+22.32%
+</span>
+</td>
+
+<td>R$ 27.15</td>
 
 <td style="text-align:center;" aria-label="Risco: Baixo">
 <span style="font-size:18px;display:inline-block;" title="Baixo">
